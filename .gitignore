@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.key
