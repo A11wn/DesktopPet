@@ -1,0 +1,7 @@
+PASS: 15 placement and hit-geometry checks
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.033s
+
+OK
+PASS: 28 accepted movies, hashes and geometry bindings match

@@ -1,0 +1,61 @@
+{
+  "app_active" : false,
+  "dragging" : false,
+  "events" : [
+    {
+      "action" : "launch",
+      "hidden" : false,
+      "paused" : false,
+      "pinned" : false,
+      "time" : 1796245101.85288
+    }
+  ],
+  "frame" : [
+    1450,
+    440,
+    156,
+    117
+  ],
+  "frontmost_bundle" : "com.openai.codex",
+  "hidden" : false,
+  "ignores_mouse" : true,
+  "is_key" : false,
+  "level" : -2147483602,
+  "loops" : 19,
+  "occlusion_visible" : true,
+  "on_active_space" : true,
+  "on_screen_window_order" : [
+    11,
+    1137,
+    3375,
+    3562,
+    3366,
+    2459,
+    3561,
+    3297,
+    3050,
+    3560,
+    3098,
+    47,
+    46,
+    45,
+    12,
+    3489,
+    22,
+    15,
+    27
+  ],
+  "paused" : false,
+  "pinned" : false,
+  "screens" : [
+    [
+      0,
+      0,
+      1728,
+      1117
+    ]
+  ],
+  "timestamp" : 1796245202.8737822,
+  "visible" : true,
+  "window_number" : 3489
+}

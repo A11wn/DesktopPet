@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="referrer" content="no-referrer">
+  <title>雪糕的回忆手账</title>
+  <link rel="stylesheet" href="/assets/memory/memory.css">
+  <script src="/assets/memory/memory.js" defer></script>
+</head>
+{% set journal_page = journal_page|default('home', true) %}
+{% set base = '/preview' if preview else '' %}
+<body data-mode="{{ 'preview' if preview else ('album' if authenticated else 'gate') }}" data-page="{{ journal_page }}"
+      {% if preview %}data-media-base="/api/admin/media/"{% else %}data-media-base="/api/memory/media/" data-role="{{ memory_role|default('', true) }}"{% endif %}>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead shell">
+    <a class="brand" href="{{ base or '/' }}"><span class="brand-book" aria-hidden="true"><i class="paw"></i></span>雪糕手记</a>
+    {% if authenticated or preview %}
+    <nav aria-label="手账章节" class="top-nav">
+      <a href="{{ base or '/' }}" {% if journal_page == 'home' %}aria-current="page"{% endif %}>首页</a>
+      <a href="{{ base }}/timeline" id="timeline-link" {% if journal_page == 'timeline' %}aria-current="page"{% endif %}>成长月轴</a>
+      <a href="{{ base }}/keepsakes" id="keepsakes-link" {% if journal_page == 'keepsakes' %}aria-current="page"{% endif %} hidden>手账珍藏</a>
+    </nav>
+    <button id="music-toggle" class="text-action music-button" type="button" aria-pressed="false" hidden><span aria-hidden="true">♫</span> <span id="music-label">播放音乐</span></button>
+    <audio id="soundtrack" preload="none" muted hidden></audio>
+    {% if not preview %}<button id="logout" class="text-action" type="button">退出手账</button>{% endif %}
+    {% else %}
+    <span class="gate-meta"><i class="lock" aria-hidden="true"></i>私人手账</span>
+    {% endif %}
+  </header>
+
+  {% macro cover() %}
+  <figure class="portrait">
+    <div class="photo-frame">
+      <div class="photo-image"><img id="cover-image" src="/assets/memory/xuegao.webp" alt="幼年雪糕的桌宠动画形象" width="635" height="699"></div>
+      <figcaption><span id="photo-name" class="photo-name">Xuegao</span><span id="photo-caption">雪糕 · 幼年期</span></figcaption>
+    </div>
+  </figure>
+  {% endmacro %}
+
+  {% if not authenticated and not preview %}
+  <main id="main" class="shell album-spread gate-sheet">
+    {{ cover() }}
+    <div class="gate-heading">
+      <h1>雪糕的<br><em>回忆手账<span class="title-dot">。</span></em></h1>
+      <p>这里藏着雪糕的专属回忆。<br>输入小暗号，一起翻开这本手账。</p>
+    </div>
+    <form id="gate-form" class="gate-form">
+      <label for="passphrase">小暗号</label>
+      <div class="field-wrap">
+        <input id="passphrase" type="password" required autocomplete="current-password" maxlength="512" placeholder="输入小暗号" aria-describedby="gate-status">
+        <button id="reveal" type="button" aria-controls="passphrase" aria-pressed="false">显示</button>
+      </div>
+      <button class="primary" type="submit" disabled>翻开手账</button>
+      <p id="gate-status" role="status" class="form-status"></p>
+    </form>
+  </main>
+  {% else %}
+  <main id="main" class="shell journal">
+    <div id="load-status" role="status" class="load-status">正在翻开手账…</div>
+    <button class="text-action" id="retry-content" type="button" hidden>重新加载手账</button>
+    <div id="chapters" hidden>
+      {% if journal_page == 'home' %}
+      <section class="album-spread opening" id="opening" aria-labelledby="journal-title">
+        <figure class="portrait film-print">
+          <div class="photo-frame">
+            <div class="film-well" id="film-viewer" role="group" aria-label="雪糕影片播放器">
+              <video id="home-film" muted playsinline loop preload="metadata" aria-label="雪糕的首页影片"></video>
+              <div class="film-tools" role="group" aria-label="影片控制">
+                <button type="button" id="film-control" class="film-tool" aria-controls="home-film" title="播放视频" aria-label="播放视频" aria-pressed="false" data-icon="play">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-play" d="m8 5 11 7-11 7z" fill="currentColor" stroke="none"/><path class="icon-pause" d="M8.5 5v14m7-14v14" stroke-width="3.3"/><path class="icon-retry" d="M6.2 8.5A7 7 0 1 1 5 14m1-10v5h5"/></svg>
+                </button>
+                <button type="button" id="film-sound" class="film-tool" aria-controls="home-film" title="开启视频原声" aria-label="开启视频原声" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9h4L13 4.5v15l-5.5-4.5h-4z"/><path class="icon-no-sound" d="m16 9 5.5 6m0-6-5.5 6"/><path class="icon-sound" d="M16 8.8a5 5 0 0 1 0 6.4m2.8-9.3a9 9 0 0 1 0 12.2"/></svg>
+                </button>
+                <button type="button" id="film-expand" class="film-tool" aria-controls="film-viewer" title="放大观看" aria-label="放大观看" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-expand" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><path class="icon-contract" d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></svg>
+                </button>
+              </div>
+            </div>
+            <figcaption><span class="photo-name">Xuegao</span><span id="film-caption">雪糕影像</span></figcaption>
+          </div>
+        </figure>
+        <div class="opening-copy">
+          <h1 id="journal-title">雪糕的回忆手账</h1>
+          <p id="journal-intro" class="prose" hidden></p>
+          <dl class="milestones">
+            <div><dt>雪糕到家的日子</dt><dd><strong id="arrival-days"></strong><span id="arrival-unit"></span><time id="arrival-date"></time></dd></div>
+            <div><dt>雪糕破壳的日子</dt><dd><strong id="birth-days"></strong><span id="birth-unit"></span><time id="birth-date"></time></dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="chapter month-chapter" id="timeline" aria-labelledby="timeline-heading">
+        <a class="month-cover" href="{{ base }}/timeline">
+          <span class="calendar-mark" aria-hidden="true"><small id="mark-year"></small><b id="mark-month"></b></span>
+          <div><h2 id="timeline-heading">成长月轴</h2><p id="month-span"></p></div>
+          <span class="month-open">翻开月度相册</span>
+        </a>
+      </section>
+      <section class="chapter" id="album" aria-labelledby="album-heading">
+        <h2 id="album-heading">雪糕的四种模样</h2>
+        <div id="category-grid" class="category-grid"></div>
+      </section>
+      {% elif journal_page == 'timeline' %}
+      <header class="subhead"><a href="{{ base or '/' }}">返回首页</a><h1>成长月轴</h1><p id="month-intro"></p></header>
+      <div id="month-list"></div>
+      {% else %}
+      <header class="subhead"><a href="{{ base or '/' }}">返回首页</a><h1>手账珍藏</h1></header>
+      <p id="keepsakes-empty" class="empty" hidden>这里还没有发布的珍藏。</p>
+      <section class="chapter" id="timeline" aria-labelledby="timeline-heading">
+        <h2 id="timeline-heading">成长故事</h2>
+        <div id="timeline-list"></div>
+      </section>
+      <section class="chapter" id="album" aria-labelledby="album-heading">
+        <h2 id="album-heading">历史相册</h2>
+        <div id="gallery" class="gallery"></div>
+      </section>
+      <div id="extra-sections"></div>
+      <section class="chapter mail-chapter" id="letter" aria-labelledby="letter-heading">
+        <h2 id="letter-heading">手账信箱</h2>
+        <div id="mailbox"></div>
+      </section>
+      {% endif %}
+    </div>
+  </main>
+  <dialog id="category-dialog" aria-labelledby="category-title">
+    <div class="modal-bar"><h2 id="category-title">雪糕的四种模样</h2><button class="close" type="button" data-close>合上分类</button></div>
+    <div id="category-items" class="gallery category-items"></div>
+  </dialog>
+  <dialog id="lightbox" aria-labelledby="light-title">
+    <div class="modal-bar"><h2 id="light-title">相册</h2><button class="close" type="button" data-close>关闭</button></div>
+    <div class="light-media" id="light-media"></div>
+    <div class="light-tools"><button id="previous" type="button">上一张</button><span id="light-count" aria-live="polite"></span><button id="next" type="button">下一张</button></div>
+  </dialog>
+  <dialog id="letter-dialog" class="letter-dialog" aria-labelledby="opened-title">
+    <div class="modal-bar"><h2 id="opened-title">一封来信</h2><button class="close" type="button" data-close>收起信纸</button></div>
+    <p class="letter-body prose" id="opened-body"></p><p class="signature" id="opened-signature"></p>
+    <div id="receipt-area" class="receipt" hidden>
+      <p>只有点击下方按钮，才会向主人分享这封信的收件回执。</p>
+      <button type="button" class="secondary" id="send-receipt">告诉主人，我收到这封信了</button>
+      <p id="receipt-status" role="status"></p>
+    </div>
+  </dialog>
+  <p id="page-status" class="shell form-status" role="status"></p>
+  <p id="version-status" class="version-status" role="status" hidden></p>
+  {% endif %}
+
+  <footer class="shell footer"><i class="paw" aria-hidden="true"></i><span>雪糕的回忆手账</span></footer>
+  <noscript><p class="shell">请启用 JavaScript 以打开手账和查看相册。</p></noscript>
+</body>
+</html>

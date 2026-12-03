@@ -1,0 +1,787 @@
+2026-12-03 05:15:35.214 xcodebuild[47622:739469]  DVTFilePathFSEvents: Failed to start fs event stream.
+2026-12-03 05:15:35.456 xcodebuild[47622:739467] [MT] DVTDeveloperPaths: Failed to get length of DARWIN_USER_CACHE_DIR from confstr(3), error = Error Domain=NSPOSIXErrorDomain Code=5 "Input/output error". Using NSCachesDirectory instead.
+2026-12-03 05:15:35.877 xcodebuild[47622:739470] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project client/DesktopPet.xcodeproj -scheme DesktopPet -configuration Release -derivedDataPath client/.build/XcodeDerivedData build
+
+2026-12-03 05:15:35.961 xcodebuild[47622:739467] [MT] DVTAssertions: Warning in DVTFrameworks/DVTFoundation/FileTypes/DVTFileDataTypeDetection.m:80
+Details:  detectedTypeIdentifier (com.apple.xml-property-list) does not conform to matchedTypeIdentifier in MagicFileDataTypeDetector extenson com.apple.property-list. When both are specified, this conformance is required unless overridden by setting allowNonInheritance. extension.identifier:Xcode.MagicFileDataTypeDetector.XMLPlist
+Object:   <DVTFileDataTypeDetectionMagicCache: 0x7587d7b750>
+Method:   -initWithExtension:
+Thread:   <_NSMainThread: 0x102c59320>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-03 05:15:35.964 xcodebuild[47622:739470] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1e5f2a600> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x1e5f2a740> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+}>
+2026-12-03 05:15:35.964 xcodebuild[47622:739470] Error opening log file (/Users/allwn/Library/Logs/CoreSimulator/CoreSimulator.com.apple.dt.xcodebuild.log): Operation not permitted
+[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 "Software caused connection abort" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}
+[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=410 "The service used to manage runtime disk images (simdiskimaged) crashed or is not responding" UserInfo={NSLocalizedDescription=The service used to manage runtime disk images (simdiskimaged) crashed or is not responding}
+[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.
+[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.
+[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({
+    request = "notification_subscription";
+    "set_path" = "/Users/allwn/Library/Developer/CoreSimulator/Devices";
+}) because we are not connected to CoreSimulatorService.
+2026-12-03 05:15:35.965 xcodebuild[47622:739501] Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}
+[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({
+    request = "notification_subscription";
+    "set_path" = "/Users/allwn/Library/Developer/CoreSimulator/Devices";
+}) because we are not connected to CoreSimulatorService.
+2026-12-03 05:15:35.966 xcodebuild[47622:739501]  iOSSimulator: [SimServiceContext defaultDeviceSetWithError:] returned nil (Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedFailureReason=Failed to subscribe to notifications from CoreSimulatorService., NSLocalizedDescription=Failed to initialize simulator device set., NSUnderlyingError=0x7587d7a550 {Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}}}). Simulator device support disabled.
+2026-12-03 05:15:35.966 xcodebuild[47622:739467] [MT] DVTAssertions: Warning in DVTFrameworks/DVTFoundation/FileTypes/DVTFileDataTypeDetection.m:80
+Details:  detectedTypeIdentifier (com.apple.binary-property-list) does not conform to matchedTypeIdentifier in MagicFileDataTypeDetector extenson com.apple.property-list. When both are specified, this conformance is required unless overridden by setting allowNonInheritance. extension.identifier:Xcode.MagicFileDataTypeDetector.BinaryPlist
+Object:   <DVTFileDataTypeDetectionMagicCache: 0x7587d7bb10>
+Method:   -initWithExtension:
+Thread:   <_NSMainThread: 0x102c59320>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+2026-12-03 05:15:35.966 xcodebuild[47622:739469] Error Domain=NSPOSIXErrorDomain Code=61 "Connection refused" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}
+2026-12-03 05:15:35.967 xcodebuild[47622:739469]  IDESimulatorAvailability: startObservingSimulatorUpdates() FAILED to register SimDeviceSet observer
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:macOS, arch:arm64, id:00006001-000270900E69401E, name:My Mac }
+{ platform:macOS, arch:x86_64, id:00006001-000270900E69401E, name:My Mac }
+{ platform:macOS, name:Any Mac }
+2026-12-03 05:15:36.098 xcodebuild[47622:739467] [MT] IDESchemeActionsInvocationRecord: Device <DVTLocalComputer: 0x758a837100 (My Mac | arm64e)> is missing modelName.
+2026-12-03 05:15:36.101 xcodebuild[47622:739467] [MT] IDESchemeActionsInvocationRecord: Device <DVTLocalComputer: 0x758a837100 (My Mac | arm64e)> is missing modelName.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'DesktopPet' in project 'DesktopPet' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 9796b94cbdb076bf65931b363ea9e465
+Build description path: /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/XCBuildData/9796b94cbdb076bf65931b363ea9e465.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache
+    cd /Users/allwn/Desktop/DesktopPet/client/DesktopPet.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -o /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache
+Failed to create FS event stream. Considering the cache up-to-date.
+
+WriteAuxiliaryFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.LinkFileList (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    write-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.LinkFileList
+
+WriteAuxiliaryFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.LinkFileList (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    write-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.LinkFileList
+
+WriteAuxiliaryFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftFileList (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    write-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftFileList
+
+WriteAuxiliaryFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-OutputFileMap.json (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    write-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-OutputFileMap.json (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    write-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftFileList (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    write-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftFileList
+
+SwiftDriver DesktopPet normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DesktopPet -O -whole-module-optimization @/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target x86_64-apple-macos13.0 -g -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -c -num-threads 10 -Xcc -ivfsstatcache -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet_const_extract_protocols.json -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-generated-files.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-own-target-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-all-target-headers.hmap -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-project-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/include -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources-normal/x86_64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources/x86_64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-Swift.h -working-directory /Users/allwn/Desktop/DesktopPet/client -no-emit-module-separately-wmo
+
+SwiftDriver DesktopPet normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DesktopPet -O -whole-module-optimization @/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -c -num-threads 10 -Xcc -ivfsstatcache -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet_const_extract_protocols.json -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-generated-files.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-own-target-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-all-target-headers.hmap -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-project-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/include -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources-normal/arm64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources/arm64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-Swift.h -working-directory /Users/allwn/Desktop/DesktopPet/client -no-emit-module-separately-wmo
+
+SwiftCompile normal x86_64 Compiling\ LifecycleRuntimeCheck.swift,\ PetLifecycleController.swift,\ PetLifecycleStore.swift,\ PetLifecycle.swift,\ AnimationCatalog.swift,\ AppDelegate.swift,\ DesktopPetController.swift,\ PetVideoView.swift,\ WindowPlacement.swift,\ main.swift /Users/allwn/Desktop/DesktopPet/client/Sources/LifecycleRuntimeCheck.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetLifecycleController.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetLifecycleStore.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetLifecycle.swift /Users/allwn/Desktop/DesktopPet/client/Sources/AnimationCatalog.swift /Users/allwn/Desktop/DesktopPet/client/Sources/AppDelegate.swift /Users/allwn/Desktop/DesktopPet/client/Sources/DesktopPetController.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetVideoView.swift /Users/allwn/Desktop/DesktopPet/client/Sources/WindowPlacement.swift /Users/allwn/Desktop/DesktopPet/client/Sources/main.swift /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/SwiftUICore.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_Builtin_float.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AppKit.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreMedia.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AudioToolbox.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreTransferable.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Swift.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreVideo.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/IOKit.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AVFoundation.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_Concurrency.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_DarwinFoundation3.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/ObjectiveC.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreMIDI.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/XPC.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreImage.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_StringProcessing.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/simd.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_DarwinFoundation2.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Synchronization.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreAudio.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/MediaToolbox.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/DataDetection.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Foundation.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/VideoToolbox.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Spatial.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/ColorSync.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_DarwinFoundation1.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/System.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/DeveloperToolsSupport.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreGraphics.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Metal.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/UniformTypeIdentifiers.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreFoundation.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/ImageIO.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/QuartzCore.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Observation.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Symbols.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreText.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Darwin.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/OSLog.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Combine.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/os.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Dispatch.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AVFAudio.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreData.swiftmodule/x86_64-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Accessibility.swiftmodule/x86_64-apple-macos.swiftmodule /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Accessibility-E9I7CNLGJC6GTQGQ8BJFHJ6I4.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Symbols-AMY3VW7HDK5V7L64OMKP1A19Y.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/OpenGL-B8R5QNSEAQNQWMZSLNYQEBQGA.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-74NU9XFIPD00JAQCKC9KZH6HV.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-B2V07UM8MT7YSDDWN63E0WWRX.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreFoundation-AELS1M0OBRITUT70LUEW1BFHA.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/IOKit-EUZA5I6L57ICXN57RY3X7T8FY.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-EEODIUBE7IN715LC6SVTPDVFE.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/sys_types-EVSIH5IZ5TWQKQ36VOYXJKSS0.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Security-DAYNLL44R6WP8YXKE0DMU8N50.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreMedia-3SJDH5Q102KEUAXSHMU04FHLA.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Darwin-1PUX3QG1W9N8JC2TU83YUG0RC.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AppKit-3I550LL58JLLRJ37BNKFV9ZQK.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ImageIO-BM078PR3L8DUTFI25ZKRAQDHC.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/SwiftUICore-CRDHU8N9T0WDS2871F2OAP1LL.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-6ILXRKHGVNLDZQHOA5LBZHELR.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Carbon-5X1J8YGILF8MFHZBDTOJDKSA9.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/MediaToolbox-E7AOAR34H4JUPU8AQEVH9UKLG.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/DiskArbitration-3QL9BT5EG58Z93I7LEEOTTWPX.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreServices-JWO2AQPP7QHAETM7ODWZ5MK1.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreVideo-6G7ZG6JYZLTS6Y3EM8J1516ZJ.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/os-5WV0C1FRSJ4MGR2N27V18HVVW.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CUPS-84637Y21W807IKCSN4U12Q4ZN.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Spatial-BEC4ZDG73KEEPRXKNJ5E4EP0V.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/MachO-163MQJJ6R013PRH7FCX458FV8.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/os_object-5NGG80Y9LXYJ5VJIKCZMBNFSQ.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/IOSurface-7KT4TSQK6G6A649F1KV97QXA2.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/simd-E8VQ22IKWC49102HE6WFTW5QP.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-8U969DKUKJDKKZB5RLBR9KAE0.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/VideoToolbox-73FXJSDFLMUJAW7HQPEN76DU2.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-6T9XORB1F9PAE6XZR3M5PB2GD.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-ACXQ5SP43DI2Q7K5VNHXTWZL5.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreData-EC5TJNTYA1BTZR57PNDTIUNSV.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreTransferable-32UH1BOEASYFGG0C2ZXLS0FHC.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreMIDI-A3XGVX3D3YUNXTCESIKP4C119.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/DataDetection-38U6GL4R4NJVX5OGVKNPVC1TD.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/XPC-CHRDEJDW8T9ZZKG7C4Q0V7ZMN.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ColorSync-BDAT6D9E26BVUC34BW06QTR0S.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-D1K97LZ5B39GTWXPZ2OSB55JV.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/OSLog-4DJ35AO8I5N8DFWXPGLHPHUJ3.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/SwiftShims-8MAK4KM4AFDQQ8BMNFPX2WQTY.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_float-4333B3O1Z9IBFFZSQBOQ3AD6M.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreAudio-8X5HXK58UNJML9H7Y5RDRBEG4.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Dispatch-A0XMETECQFNDXSEYFVMWU2TX8.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-4R73QO8FY0TVJIHFMYDIUDNLA.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreText-E4BUE4PWVLGOYAZ4X51E0UC0V.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AudioToolbox-F5GG0S78AZPRXW7ZOLGR10M5X.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-28371CE519LG49PHXY5J6GNPR.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-CH1CDCUHC3SBRE51S4HK67XQ2.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-2JEIYBNYRB07WUTUCKL5S1808.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ObjectiveC-EB9AKCSZ6O2JT0OTKD9TNHTX5.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreGraphics-DWBIBM5YC8CZPB62FR6JPNGM4.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/launch-4P9WDXJ1UJG0VU0978H3Y6VKF.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-3GHNM8CXDJZ3K24I1WDA6FZ5H.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-DX4QZLGE8TI0D89H2BK4NI3QD.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Metal-6TYITIXTHTOEAQJKSAA39O49U.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-9SC4RIROVI8ZYRO5WQCLY15KZ.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AVFAudio-ESGITGELHQTT9UN1LEZN8WLBT.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ptrcheck-5JNM1NI5KEBFIA9LS019ODGR4.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CFNetwork-J5R11JO84VR89W232MR5P01I.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/QuartzCore-CL6I5FGTV83073PL1J3TADSGG.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/libkern-30YM0XPF2T0WVRTNRMO6R2STC.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AVFoundation-CMEONXX3IGOU7AJVZB2KDS6VM.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-F4NAQHMBTJW0GVIMCU3X2JYGK.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/libDER-8CFU32CTXFV586U3KMFT0NFIA.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/os_workgroup-67FJ5MGA8DHXMO3AV93AMC8UK.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Foundation-3ZJ1LPSXGPWU9A3J9ZC0LAN04.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-9ZY7PKS9K8WYDYS5ZBD3SVFXC.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreImage-DLA4LXGP4LRP12BMPEW4GNXH0.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ApplicationServices-AMKD094JK4DT1JB98QMAO5L9V.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ptrauth-4DTHVSL3CVCGZ7PQ1Z6HYV53A.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/string_h-A1GCM3OB36HW7SD86FMFCY1BC.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-dependencies-2.json (in target 'DesktopPet' from project 'DesktopPet')
+
+SwiftCompile normal x86_64 (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    
+
+SwiftCompile normal arm64 Compiling\ LifecycleRuntimeCheck.swift,\ PetLifecycleController.swift,\ PetLifecycleStore.swift,\ PetLifecycle.swift,\ AnimationCatalog.swift,\ AppDelegate.swift,\ DesktopPetController.swift,\ PetVideoView.swift,\ WindowPlacement.swift,\ main.swift /Users/allwn/Desktop/DesktopPet/client/Sources/LifecycleRuntimeCheck.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetLifecycleController.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetLifecycleStore.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetLifecycle.swift /Users/allwn/Desktop/DesktopPet/client/Sources/AnimationCatalog.swift /Users/allwn/Desktop/DesktopPet/client/Sources/AppDelegate.swift /Users/allwn/Desktop/DesktopPet/client/Sources/DesktopPetController.swift /Users/allwn/Desktop/DesktopPet/client/Sources/PetVideoView.swift /Users/allwn/Desktop/DesktopPet/client/Sources/WindowPlacement.swift /Users/allwn/Desktop/DesktopPet/client/Sources/main.swift /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Dispatch.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreMIDI.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Combine.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreImage.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/ObjectiveC.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AVFAudio.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/System.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/DataDetection.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_Concurrency.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/VideoToolbox.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreData.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreTransferable.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_StringProcessing.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Darwin.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreGraphics.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Swift.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/simd.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_DarwinFoundation2.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/os.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreFoundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreVideo.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AppKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_Builtin_float.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Metal.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/OSLog.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Synchronization.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Foundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/UniformTypeIdentifiers.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Symbols.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_DarwinFoundation1.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/_DarwinFoundation3.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Accessibility.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/ImageIO.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/MediaToolbox.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Spatial.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/QuartzCore.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/IOKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreText.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AudioToolbox.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreMedia.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/XPC.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/Observation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/DeveloperToolsSupport.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/ColorSync.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/SwiftUICore.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/AVFoundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/27.2/CoreAudio.swiftmodule/arm64e-apple-macos.swiftmodule /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/DiskArbitration-F4X07X2Y21XY7ZUWTF3UMYPB2.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreServices-71H2HYIYA83ETXQEVSIFFWY8C.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/os-A9FO9PUTG9DVU3LIR9Z9RCQS1.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Symbols-7WVW9EDDECP2D1OK6IWN18NRC.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/MachO-5XOI9PVCNZY2XZSRLKW1EZZSX.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AVFAudio-3ZJI3KA18IVUJGN8C3GX9TT80.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-1EKL04Q6NGPKO5Q9DZJOQETSW.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/SwiftUICore-8FAR3W8GSUUEYAX3POPP4YKVE.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Carbon-3HLRXFK9NKPKBK55JP6GA16K4.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-272TBJTSY3WB89EMAQ2ZPYAVA.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-83M8B2675NG0G2HU56T6WB4DQ.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Foundation-8CL7BRQW0KETIK9FITBNVKPDG.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreData-9LSATQ0XTYSDQCU9GAC184AQB.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/OSLog-28LH8TV9W7NJSGUI2HSY0HRYG.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreFoundation-A9B5UVJ899DZJU5G3FCDIPQKK.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AVFoundation-37AD3A61D4OZI3ZJWRS7TIDBU.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/IOSurface-AH17VVTIV5ZFPKTUAJYOTGWW5.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/SwiftShims-EM23R3JEKFVZCR1ASNFXDXJ89.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ImageIO-AXRXUKXVGZXMPXFZXXFWOTOU2.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/sys_types-F5GCMXRHC81VEDL26UWDII8QV.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-15W9O28THIENVDEH2SLGWNQT7.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-DS2LY1DU6WMCZSOIA37U1RGF3.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/DataDetection-8XUQ2W35IOAVNN89LVXXQ3U5X.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AppKit-EWW1KDOPKRVA7C3BU4QYKZ8BW.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/VideoToolbox-25X80792VVQL6TC68GW28NPIV.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ColorSync-DEIT0N6RZ8QMZB7W3J3MOCKW3.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/string_h-ARF1MWS2H787D6YTADYEKWM9J.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreMedia-4D8CGCQFO1D4FS4END8J3SU4.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/XPC-CGQ61OXVCX3TI98ROIMYA1FZJ.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/launch-8MQO7DCKVAZMW02SVXYEWR92R.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/os_workgroup-A8K0JDT8NRQ7E7XOFONLNSWAA.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ptrauth-8L4CCEBKY85J3IITIEFACITGX.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-2PE9DT13VKXC0K3I21CUPPE89.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/os_object-3HZU8QOQ7BP8RAFDDIAAY6GTE.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-8RRSW560TPZV1I2U22K7XWIVQ.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreMIDI-95MF56Q897EW97FABULRMQE0T.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreText-9QF6UEIRPVVFUSZ6KMNTLU7GS.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Darwin-CBGVG7AG6HFSSK511DRF9J0IF.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreAudio-45CN1T8QTZB97OW783CFKKFW0.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/QuartzCore-97WSK1KH3T0ICACKTS47K7NB9.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-EP1F913RGC0VJ2C3TG3X8CAY3.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Dispatch-36IVQIQLGOZVJTC3LK0DA38FG.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/IOKit-7YJ5X96L3MR295S8L6M6YZF6L.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-E2TJ9ZK6PCQTUDT32Z6ZR4JWF.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CUPS-DIDIHQGHAE95VWGGYR28NQEA3.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/MediaToolbox-8UE31GMP0GEUOU4E2AXO1ZKYJ.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-5E9KC95JT1PFRZUGCSGMBTWW4.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ObjectiveC-4W7CBB5K8UEFGWHZZSYOZ30VN.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreImage-3YCH2L2HGFRGC64M7AFLBSKQ5.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ApplicationServices-F298BUNUH36QWET9A6N84EWO5.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-7Q1JIEJZ1X8915R48XZQJZE5F.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Accessibility-81M5F7QRH3FQ970VSO2Z8ZQY.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreVideo-USCFXAIX0F819XH0BNRFXBW6.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-80V38DBFPZQH0JWJX1ICP6M72.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Metal-5ORYX1BF3GH0QX02OYSF33L5A.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/OpenGL-EDLX7UA4UR0V0BQ2RC020GI8F.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_float-88XJED228U6YGZWZSZB1WSDIT.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/libkern-77RU6RKAAQSE5X2L1XUS9YOM.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/ptrcheck-68KHIQXI2BRYFM8OVMB7NIWEV.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-8D8Z7QDF2D0W3DWMX3OM1EXTR.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/AudioToolbox-7OYYBNIPYQYDMETLNW9Y3GDXK.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-4WLF6A25FTGYBEXKO2YC7DWNR.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Spatial-A7HJHIC0FMTTTOR41260IU8KD.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/libDER-CJGAXLUI3EK3AATC79053S45W.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-1646U9OI98W4GJHWRY8IPJ4XG.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/simd-AUV1YSF3CE2L09GVD9O3RUL9G.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-DVH8DH95Y5FQZGM2HNNWW0SQK.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreGraphics-8LBLRMDTL8FLA60MRDU8QQUE2.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-27AZXH8SZAEA4K9FORMAEIV0P.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CFNetwork-5P2SEUARDDKVTOXOJJGAHSI1T.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/Security-C55RE9U5SQRE4ZVX8MDUTRL0O.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules/CoreTransferable-CZD5Y06V7MSLOHBFQUIR4AHA9.pcm /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-dependencies-1.json (in target 'DesktopPet' from project 'DesktopPet')
+
+SwiftCompile normal arm64 (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    
+
+SwiftDriver\ Compilation DesktopPet normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DesktopPet -O -whole-module-optimization @/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target x86_64-apple-macos13.0 -g -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -c -num-threads 10 -Xcc -ivfsstatcache -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet_const_extract_protocols.json -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-generated-files.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-own-target-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-all-target-headers.hmap -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-project-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/include -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources-normal/x86_64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources/x86_64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-Swift.h -working-directory /Users/allwn/Desktop/DesktopPet/client -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation DesktopPet normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DesktopPet -O -whole-module-optimization @/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -c -num-threads 10 -Xcc -ivfsstatcache -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet_const_extract_protocols.json -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-generated-files.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-own-target-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-all-target-headers.hmap -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-project-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/include -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources-normal/arm64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources/arm64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-Swift.h -working-directory /Users/allwn/Desktop/DesktopPet/client -no-emit-module-separately-wmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling LifecycleRuntimeCheck.swift, PetLifecycleController.swift, PetLifecycleStore.swift, PetLifecycle.swift, AnimationCatalog.swift, AppDelegate.swift, DesktopPetController.swift, PetVideoView.swift, WindowPlacement.swift, main.swift (in target 'DesktopPet' from project 'DesktopPet')
+
+SwiftDriver\ Compilation\ Requirements DesktopPet normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DesktopPet -O -whole-module-optimization @/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target x86_64-apple-macos13.0 -g -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -c -num-threads 10 -Xcc -ivfsstatcache -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet_const_extract_protocols.json -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-generated-files.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-own-target-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-all-target-headers.hmap -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-project-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/include -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources-normal/x86_64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources/x86_64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet-Swift.h -working-directory /Users/allwn/Desktop/DesktopPet/client -no-emit-module-separately-wmo
+
+Copy /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/x86_64-apple-macos.swiftmodule /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftmodule (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftmodule /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/x86_64-apple-macos.swiftmodule
+
+Copy /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/Project/x86_64-apple-macos.swiftsourceinfo /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftsourceinfo (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftsourceinfo /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/Project/x86_64-apple-macos.swiftsourceinfo
+
+Copy /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/x86_64-apple-macos.abi.json /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.abi.json (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.abi.json /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/x86_64-apple-macos.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling LifecycleRuntimeCheck.swift, PetLifecycleController.swift, PetLifecycleStore.swift, PetLifecycle.swift, AnimationCatalog.swift, AppDelegate.swift, DesktopPetController.swift, PetVideoView.swift, WindowPlacement.swift, main.swift (in target 'DesktopPet' from project 'DesktopPet')
+
+SwiftDriver\ Compilation\ Requirements DesktopPet normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DesktopPet -O -whole-module-optimization @/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -c -num-threads 10 -Xcc -ivfsstatcache -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache -output-file-map /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet_const_extract_protocols.json -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-generated-files.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-own-target-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-all-target-headers.hmap -Xcc -iquote -Xcc /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-project-headers.hmap -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/include -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources-normal/arm64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources/arm64 -Xcc -I/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet-Swift.h -working-directory /Users/allwn/Desktop/DesktopPet/client -no-emit-module-separately-wmo
+
+Copy /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/arm64-apple-macos.abi.json /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.abi.json (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.abi.json /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/arm64-apple-macos.abi.json
+
+Copy /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftsourceinfo (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftsourceinfo /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Copy /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/arm64-apple-macos.swiftmodule /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftmodule (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftmodule /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.swiftmodule/arm64-apple-macos.swiftmodule
+
+Ld /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/Binary/DesktopPet normal x86_64 (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-macos13.0 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -L/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -F/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -filelist /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet_lto.o -Xlinker -dependency_info -Xlinker /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.swiftmodule -Xlinker -no_adhoc_codesign -o /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/Binary/DesktopPet
+
+Ld /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/Binary/DesktopPet normal arm64 (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -L/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -F/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Release -F/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release -filelist /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet_lto.o -Xlinker -dependency_info -Xlinker /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.swiftmodule -Xlinker -no_adhoc_codesign -o /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/Binary/DesktopPet
+
+CreateUniversalBinary /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/MacOS/DesktopPet normal arm64\ x86_64 (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/Binary/DesktopPet /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/Binary/DesktopPet -output /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/MacOS/DesktopPet
+
+PhaseScriptExecution Validate\ and\ sync\ accepted\ animations /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Script-3685E330EC5277A9DD5661C6.sh (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    export ACTION\=build
+    export AD_HOC_CODE_SIGNING_ALLOWED\=YES
+    export AGGREGATE_TRACKED_DOMAINS\=YES
+    export ALLOW_BUILD_REQUEST_OVERRIDES\=NO
+    export ALLOW_TARGET_PLATFORM_SPECIALIZATION\=NO
+    export ALTERNATE_GROUP\=staff
+    export ALTERNATE_MODE\=u+w,go-w,a+rX
+    export ALTERNATE_OWNER\=allwn
+    export ALTERNATIVE_DISTRIBUTION_WEB\=NO
+    export ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES\=NO
+    export ALWAYS_SEARCH_USER_PATHS\=YES
+    export ALWAYS_USE_SEPARATE_HEADERMAPS\=NO
+    export APPLICATION_EXTENSION_API_ONLY\=NO
+    export APPLY_RULES_IN_COPY_FILES\=NO
+    export APPLY_RULES_IN_COPY_HEADERS\=NO
+    export APP_SHORTCUTS_ENABLE_FLEXIBLE_MATCHING\=YES
+    export ARCHS\=arm64\ x86_64
+    export ARCHS_BASE\=arm64\ x86_64
+    export ARCHS_STANDARD\=arm64\ x86_64
+    export ARCHS_STANDARD_32_64_BIT\=arm64\ x86_64\ i386
+    export ARCHS_STANDARD_32_BIT\=i386
+    export ARCHS_STANDARD_64_BIT\=arm64\ x86_64
+    export ARCHS_STANDARD_INCLUDING_64_BIT\=arm64\ x86_64
+    export ARCH_COHORT_arm64e\=arm64e\ arm64e.x1
+    export AUTOMATICALLY_MERGE_DEPENDENCIES\=NO
+    export AUTOMATION_APPLE_EVENTS\=NO
+    export AVAILABLE_PLATFORMS\=android\ appletvos\ appletvsimulator\ driverkit\ freebsd\ iphoneos\ iphonesimulator\ linux\ macosx\ none\ openbsd\ qnx\ staticlinux\ watchos\ watchsimulator\ webassembly\ xros\ xrsimulator
+    export BUILD_ACTIVE_RESOURCES_ONLY\=NO
+    export BUILD_COMPONENTS\=headers\ build
+    export BUILD_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products
+    export BUILD_LIBRARY_FOR_DISTRIBUTION\=NO
+    export BUILD_ONLY_KNOWN_LOCALIZATIONS\=NO
+    export BUILD_ROOT\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products
+    export BUILD_STYLE\=
+    export BUILD_VARIANTS\=normal
+    export BUILT_PRODUCTS_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release
+    export BUNDLE_CONTENTS_FOLDER_PATH\=Contents/
+    export BUNDLE_CONTENTS_FOLDER_PATH_deep\=Contents/
+    export BUNDLE_EXECUTABLE_FOLDER_NAME_deep\=MacOS
+    export BUNDLE_EXECUTABLE_FOLDER_PATH\=Contents/MacOS
+    export BUNDLE_EXTENSIONS_FOLDER_PATH\=Contents/Extensions
+    export BUNDLE_FORMAT\=deep
+    export BUNDLE_FRAMEWORKS_FOLDER_PATH\=Contents/Frameworks
+    export BUNDLE_PLUGINS_FOLDER_PATH\=Contents/PlugIns
+    export BUNDLE_PRIVATE_HEADERS_FOLDER_PATH\=Contents/PrivateHeaders
+    export BUNDLE_PUBLIC_HEADERS_FOLDER_PATH\=Contents/Headers
+    export CACHE_ROOT\=com.apple.DeveloperTools/27.2-27B52/Xcode
+    export CCHROOT\=/Users/allwn/Desktop/DesktopPet/client/com.apple.DeveloperTools/27.2-27B52/Xcode
+    export CHMOD\=/bin/chmod
+    export CHOWN\=chown
+    export CLANG_CACHE_FINE_GRAINED_OUTPUTS\=YES
+    export CLANG_ENABLE_EXPLICIT_MODULES\=YES
+    export CLANG_ENABLE_MODULES\=YES
+    export CLANG_MODULES_BUILD_SESSION_FILE\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex/Session.modulevalidation
+    export CLASS_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/JavaClasses
+    export CLEAN_PRECOMPS\=YES
+    export CLONE_HEADERS\=NO
+    export CODESIGNING_FOLDER_PATH\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app
+    export CODE_SIGNING_ALLOWED\=YES
+    export CODE_SIGNING_REQUIRED\=YES
+    export CODE_SIGN_IDENTITY\=-
+    export CODE_SIGN_IDENTITY_NO\=Apple\ Development
+    export CODE_SIGN_IDENTITY_YES\=-
+    export CODE_SIGN_INJECT_BASE_ENTITLEMENTS\=YES
+    export CODE_SIGN_STYLE\=Manual
+    export COLOR_DIAGNOSTICS\=NO
+    export COMBINE_HIDPI_IMAGES\=YES
+    export COMPILATION_CACHE_CAS_PATH\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/CompilationCache.noindex
+    export COMPILATION_CACHE_KEEP_CAS_DIRECTORY\=YES
+    export COMPILER_INDEX_STORE_ENABLE\=Default
+    export COMPOSITE_SDK_DIRS\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/CompositeSDKs
+    export COMPRESS_PNG_FILES\=NO
+    export CONFIGURATION\=Release
+    export CONFIGURATION_BUILD_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release
+    export CONFIGURATION_TEMP_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release
+    export CONTENTS_FOLDER_PATH\=DesktopPet.app/Contents
+    export CONTENTS_FOLDER_PATH_SHALLOW_BUNDLE_NO\=DesktopPet.app/Contents
+    export CONTENTS_FOLDER_PATH_SHALLOW_BUNDLE_YES\=DesktopPet.app
+    export COPYING_PRESERVES_HFS_DATA\=NO
+    export COPY_HEADERS_RUN_UNIFDEF\=NO
+    export COPY_PHASE_STRIP\=YES
+    export CP\=/bin/cp
+    export CREATE_INFOPLIST_SECTION_IN_BINARY\=NO
+    export CURRENT_ARCH\=undefined_arch
+    export CURRENT_VARIANT\=normal
+    export DEAD_CODE_STRIPPING\=NO
+    export DEBUGGING_SYMBOLS\=YES
+    export DEBUG_INFORMATION_FORMAT\=dwarf-with-dsym
+    export DEBUG_INFORMATION_VERSION\=compiler-default
+    export DEFAULT_COMPILER\=com.apple.compilers.llvm.clang.1_0
+    export DEFAULT_DEXT_INSTALL_PATH\=/System/Library/DriverExtensions
+    export DEFAULT_KEXT_INSTALL_PATH\=/System/Library/Extensions
+    export DEFINES_MODULE\=NO
+    export DEPLOYMENT_LOCATION\=NO
+    export DEPLOYMENT_POSTPROCESSING\=NO
+    export DEPLOYMENT_TARGET_SETTING_NAME\=MACOSX_DEPLOYMENT_TARGET
+    export DEPLOYMENT_TARGET_SUGGESTED_VALUES\=12.0\ 12.2\ 12.3\ 12.4\ 13.0\ 13.1\ 13.2\ 13.3\ 13.4\ 13.5\ 14.0\ 14.1\ 14.2\ 14.3\ 14.4\ 14.5\ 14.6\ 15.0\ 15.1\ 15.2\ 15.3\ 15.4\ 15.5\ 15.6\ 26.0\ 26.1\ 26.2\ 26.3\ 26.4\ 26.5\ 26.6\ 27.0\ 27.2
+    export DERIVED_FILES_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources
+    export DERIVED_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources
+    export DERIVED_SOURCES_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DerivedSources
+    export DEVELOPER_APPLICATIONS_DIR\=/Applications/Xcode.app/Contents/Developer/Applications
+    export DEVELOPER_BIN_DIR\=/Applications/Xcode.app/Contents/Developer/usr/bin
+    export DEVELOPER_DIR\=/Applications/Xcode.app/Contents/Developer
+    export DEVELOPER_FRAMEWORKS_DIR\=/Applications/Xcode.app/Contents/Developer/Library/Frameworks
+    export DEVELOPER_FRAMEWORKS_DIR_QUOTED\=/Applications/Xcode.app/Contents/Developer/Library/Frameworks
+    export DEVELOPER_LIBRARY_DIR\=/Applications/Xcode.app/Contents/Developer/Library
+    export DEVELOPER_SDK_DIR\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs
+    export DEVELOPER_TOOLS_DIR\=/Applications/Xcode.app/Contents/Developer/Tools
+    export DEVELOPER_USR_DIR\=/Applications/Xcode.app/Contents/Developer/usr
+    export DEVELOPMENT_LANGUAGE\=zh-Hans
+    export DIAGNOSE_MISSING_TARGET_DEPENDENCIES\=YES
+    export DIFF\=/usr/bin/diff
+    export DOCUMENTATION_FOLDER_PATH\=DesktopPet.app/Contents/Resources/zh-Hans.lproj/Documentation
+    export DONT_GENERATE_INFOPLIST_FILE\=NO
+    export DSTROOT\=/tmp/DesktopPet.dst
+    export DT_TOOLCHAIN_DIR\=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain
+    export DWARF_DSYM_FILE_NAME\=DesktopPet.app.dSYM
+    export DWARF_DSYM_FILE_SHOULD_ACCOMPANY_PRODUCT\=NO
+    export DWARF_DSYM_FOLDER_PATH\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release
+    export DYNAMIC_LIBRARY_EXTENSION\=dylib
+    export EAGER_COMPILATION_ALLOW_SCRIPTS\=NO
+    export EAGER_LINKING\=NO
+    export EFFECTIVE_SWIFT_VERSION\=5
+    export EMBEDDED_CONTENT_CONTAINS_SWIFT\=NO
+    export EMBEDDED_PROFILE_NAME\=embedded.provisionprofile
+    export EMBED_ASSET_PACKS_IN_PRODUCT_BUNDLE\=NO
+    export ENABLE_APP_SANDBOX\=NO
+    export ENABLE_CODE_COVERAGE\=YES
+    export ENABLE_COHORT_ARCHS\=YES
+    export ENABLE_CPLUSPLUS_BOUNDS_SAFE_BUFFERS\=NO
+    export ENABLE_C_BOUNDS_SAFETY\=NO
+    export ENABLE_DEBUG_DYLIB\=NO
+    export ENABLE_DEFAULT_HEADER_SEARCH_PATHS\=YES
+    export ENABLE_DEFAULT_SEARCH_PATHS\=YES
+    export ENABLE_ENHANCED_SECURITY\=NO
+    export ENABLE_HARDENED_RUNTIME\=YES
+    export ENABLE_HARDWARE_CHECKED_POINTER_ARITHMETIC_SLICE\=NO
+    export ENABLE_HEADER_DEPENDENCIES\=YES
+    export ENABLE_INCOMING_NETWORK_CONNECTIONS\=NO
+    export ENABLE_ON_DEMAND_RESOURCES\=NO
+    export ENABLE_OUTGOING_NETWORK_CONNECTIONS\=NO
+    export ENABLE_POINTER_AUTHENTICATION\=NO
+    export ENABLE_PREVIEWS\=NO
+    export ENABLE_RESOURCE_ACCESS_AUDIO_INPUT\=NO
+    export ENABLE_RESOURCE_ACCESS_BLUETOOTH\=NO
+    export ENABLE_RESOURCE_ACCESS_CALENDARS\=NO
+    export ENABLE_RESOURCE_ACCESS_CAMERA\=NO
+    export ENABLE_RESOURCE_ACCESS_CONTACTS\=NO
+    export ENABLE_RESOURCE_ACCESS_LOCATION\=NO
+    export ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY\=NO
+    export ENABLE_RESOURCE_ACCESS_PRINTING\=NO
+    export ENABLE_RESOURCE_ACCESS_USB\=NO
+    export ENABLE_SDK_IMPORTS\=NO
+    export ENABLE_SECURITY_COMPILER_WARNINGS\=NO
+    export ENABLE_TESTABILITY\=NO
+    export ENABLE_TESTING_SEARCH_PATHS\=NO
+    export ENABLE_USER_SCRIPT_SANDBOXING\=NO
+    export ENABLE_XOJIT_PREVIEWS\=NO
+    export ENFORCE_VALID_ARCHS\=YES
+    export ENTITLEMENTS_ALLOWED\=YES
+    export ENTITLEMENTS_DESTINATION\=Signature
+    export ENTITLEMENTS_REQUIRED\=NO
+    export EXCLUDED_INSTALLSRC_SUBDIRECTORY_PATTERNS\=.DS_Store\ .svn\ .git\ .hg\ CVS
+    export EXCLUDED_RECURSIVE_SEARCH_PATH_SUBDIRECTORIES\=\*.nib\ \*.lproj\ \*.framework\ \*.gch\ \*.xcode\*\ \*.xcassets\ \*.icon\ \(\*\)\ .DS_Store\ CVS\ .svn\ .git\ .hg\ \*.pbproj\ \*.pbxproj
+    export EXECUTABLES_FOLDER_PATH\=DesktopPet.app/Contents/Executables
+    export EXECUTABLE_FOLDER_PATH\=DesktopPet.app/Contents/MacOS
+    export EXECUTABLE_FOLDER_PATH_SHALLOW_BUNDLE_NO\=DesktopPet.app/Contents/MacOS
+    export EXECUTABLE_FOLDER_PATH_SHALLOW_BUNDLE_YES\=DesktopPet.app/Contents
+    export EXECUTABLE_NAME\=DesktopPet
+    export EXECUTABLE_PATH\=DesktopPet.app/Contents/MacOS/DesktopPet
+    export EXPANDED_CODE_SIGN_IDENTITY\=-
+    export EXPANDED_CODE_SIGN_IDENTITY_NAME\=Sign\ to\ Run\ Locally
+    export EXTENSIONS_FOLDER_PATH\=DesktopPet.app/Contents/Extensions
+    export FILE_LIST\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects/LinkFileList
+    export FIXED_FILES_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/FixedFiles
+    export FRAMEWORKS_FOLDER_PATH\=DesktopPet.app/Contents/Frameworks
+    export FRAMEWORK_FLAG_PREFIX\=-framework
+    export FRAMEWORK_SEARCH_PATHS\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release\ 
+    export FRAMEWORK_VERSION\=A
+    export FULL_PRODUCT_NAME\=DesktopPet.app
+    export FUSE_BUILD_PHASES\=YES
+    export FUSE_BUILD_SCRIPT_PHASES\=NO
+    export GCC3_VERSION\=3.3
+    export GCC_DYNAMIC_NO_PIC\=NO
+    export GCC_INLINES_ARE_PRIVATE_EXTERN\=YES
+    export GCC_PFE_FILE_C_DIALECTS\=c\ objective-c\ c++\ objective-c++
+    export GCC_SYMBOLS_PRIVATE_EXTERN\=YES
+    export GCC_TREAT_WARNINGS_AS_ERRORS\=NO
+    export GCC_VERSION\=com.apple.compilers.llvm.clang.1_0
+    export GCC_VERSION_IDENTIFIER\=com_apple_compilers_llvm_clang_1_0
+    export GCC_WARN_64_TO_32_BIT_CONVERSION\=NO
+    export GENERATED_MODULEMAP_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/GeneratedModuleMaps
+    export GENERATE_INFOPLIST_FILE\=NO
+    export GENERATE_INTERMEDIATE_TEXT_BASED_STUBS\=YES
+    export GENERATE_PKGINFO_FILE\=YES
+    export GENERATE_PRELINK_OBJECT_FILE\=NO
+    export GENERATE_PROFILING_CODE\=NO
+    export GENERATE_TEXT_BASED_STUBS\=NO
+    export GID\=20
+    export GROUP\=staff
+    export HEADERMAP_INCLUDES_FLAT_ENTRIES_FOR_TARGET_BEING_BUILT\=YES
+    export HEADERMAP_INCLUDES_FRAMEWORK_ENTRIES_FOR_ALL_PRODUCT_TYPES\=YES
+    export HEADERMAP_INCLUDES_FRAMEWORK_ENTRIES_FOR_TARGETS_NOT_BEING_BUILT\=YES
+    export HEADERMAP_INCLUDES_NONPUBLIC_NONPRIVATE_HEADERS\=YES
+    export HEADERMAP_INCLUDES_PROJECT_HEADERS\=YES
+    export HEADERMAP_USES_FRAMEWORK_PREFIX_ENTRIES\=YES
+    export HEADERMAP_USES_VFS\=NO
+    export HEADER_SEARCH_PATHS\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/include\ 
+    export HOME\=/Users/allwn
+    export HOST_ARCH\=arm64
+    export HOST_PLATFORM\=macosx
+    export ICONV\=/usr/bin/iconv
+    export IMPLICIT_DEPENDENCY_DOMAIN\=default
+    export INDEX_ENABLE_OPTIMIZATION_LEVEL_OVERRIDE\=YES
+    export INDEX_STORE_COMPRESS\=NO
+    export INDEX_STORE_ONLY_PROJECT_FILES\=NO
+    export INFOPLIST_ENABLE_CFBUNDLEICONS_MERGE\=YES
+    export INFOPLIST_EXPAND_BUILD_SETTINGS\=YES
+    export INFOPLIST_FILE\=Info.plist
+    export INFOPLIST_OUTPUT_FORMAT\=same-as-input
+    export INFOPLIST_PATH\=DesktopPet.app/Contents/Info.plist
+    export INFOPLIST_PREPROCESS\=NO
+    export INFOSTRINGS_PATH\=DesktopPet.app/Contents/Resources/zh-Hans.lproj/InfoPlist.strings
+    export INLINE_PRIVATE_FRAMEWORKS\=NO
+    export INSTALLAPI_IGNORE_SKIP_INSTALL\=YES
+    export INSTALLHDRS_COPY_PHASE\=NO
+    export INSTALLHDRS_SCRIPT_PHASE\=NO
+    export INSTALL_DIR\=/tmp/DesktopPet.dst/Applications
+    export INSTALL_GROUP\=staff
+    export INSTALL_MODE_FLAG\=u+w,go-w,a+rX
+    export INSTALL_OWNER\=allwn
+    export INSTALL_PATH\=/Applications
+    export INSTALL_ROOT\=/tmp/DesktopPet.dst
+    export IOS_UNZIPPERED_TWIN_PREFIX_PATH\=/System/iOSSupport
+    export IS_MACCATALYST\=NO
+    export IS_UNOPTIMIZED_BUILD\=NO
+    export JAVAC_DEFAULT_FLAGS\=-J-Xms64m\ -J-XX:NewSize\=4M\ -J-Dfile.encoding\=UTF8
+    export JAVA_APP_STUB\=/System/Library/Frameworks/JavaVM.framework/Resources/MacOS/JavaApplicationStub
+    export JAVA_ARCHIVE_CLASSES\=YES
+    export JAVA_ARCHIVE_TYPE\=JAR
+    export JAVA_COMPILER\=/usr/bin/javac
+    export JAVA_FOLDER_PATH\=DesktopPet.app/Contents/Resources/Java
+    export JAVA_FRAMEWORK_RESOURCES_DIRS\=Resources
+    export JAVA_JAR_FLAGS\=cv
+    export JAVA_SOURCE_SUBDIR\=.
+    export JAVA_USE_DEPENDENCIES\=YES
+    export JAVA_ZIP_FLAGS\=-urg
+    export JIKES_DEFAULT_FLAGS\=+E\ +OLDCSO
+    export KASAN_CFLAGS_CLASSIC\=-DKASAN\=1\ -DKASAN_CLASSIC\=1\ -fsanitize\=address\ -mllvm\ -asan-globals-live-support\ -mllvm\ -asan-force-dynamic-shadow
+    export KASAN_CFLAGS_TBI\=-DKASAN\=1\ -DKASAN_TBI\=1\ -fsanitize\=kernel-hwaddress\ -mllvm\ -hwasan-recover\=0\ -mllvm\ -hwasan-instrument-atomics\=0\ -mllvm\ -hwasan-instrument-stack\=1\ -mllvm\ -hwasan-generate-tags-with-calls\=1\ -mllvm\ -hwasan-instrument-with-calls\=1\ -mllvm\ -hwasan-use-short-granules\=0\ -mllvm\ -hwasan-memory-access-callback-prefix\=__asan_
+    export KASAN_DEFAULT_CFLAGS\=-DKASAN\=1\ -DKASAN_CLASSIC\=1\ -fsanitize\=address\ -mllvm\ -asan-globals-live-support\ -mllvm\ -asan-force-dynamic-shadow
+    export KEEP_PRIVATE_EXTERNS\=NO
+    export LD_DEPENDENCY_INFO_FILE\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/undefined_arch/DesktopPet_dependency_info.dat
+    export LD_EXPORT_SYMBOLS\=YES
+    export LD_GENERATE_MAP_FILE\=NO
+    export LD_MAP_FILE_PATH\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet-LinkMap-normal-undefined_arch.txt
+    export LD_NO_PIE\=NO
+    export LD_QUOTE_LINKER_ARGUMENTS_FOR_COMPILER_DRIVER\=YES
+    export LD_RUNPATH_SEARCH_PATHS\=\ @executable_path/../Frameworks
+    export LD_RUNPATH_SEARCH_PATHS_YES\=@loader_path/../Frameworks
+    export LD_SHARED_CACHE_ELIGIBLE\=Automatic
+    export LD_WARN_DUPLICATE_LIBRARIES\=NO
+    export LD_WARN_UNUSED_DYLIBS\=NO
+    export LEGACY_DEVELOPER_DIR\=/Applications/Xcode.app/Contents/PlugIns/Xcode3Core.ideplugin/Contents/SharedSupport/Developer
+    export LEX\=lex
+    export LIBRARY_DEXT_INSTALL_PATH\=/Library/DriverExtensions
+    export LIBRARY_FLAG_NOSPACE\=YES
+    export LIBRARY_FLAG_PREFIX\=-l
+    export LIBRARY_KEXT_INSTALL_PATH\=/Library/Extensions
+    export LIBRARY_SEARCH_PATHS\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release\ 
+    export LINKER_DISPLAYS_MANGLED_NAMES\=NO
+    export LINK_FILE_LIST_normal_arm64\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.LinkFileList
+    export LINK_FILE_LIST_normal_x86_64\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.LinkFileList
+    export LINK_OBJC_RUNTIME\=YES
+    export LINK_WITH_STANDARD_LIBRARIES\=YES
+    export LLVM_TARGET_TRIPLE_OS_VERSION\=macos13.0
+    export LLVM_TARGET_TRIPLE_OS_VERSION_NO\=macos13.0
+    export LLVM_TARGET_TRIPLE_OS_VERSION_YES\=macos27.2
+    export LLVM_TARGET_TRIPLE_VENDOR\=apple
+    export LM_AUX_CONST_METADATA_LIST_PATH_normal_arm64\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftConstValuesFileList
+    export LM_AUX_CONST_METADATA_LIST_PATH_normal_x86_64\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftConstValuesFileList
+    export LOCALIZATION_EXPORT_SUPPORTED\=YES
+    export LOCALIZATION_PREFERS_STRING_CATALOGS\=NO
+    export LOCALIZED_RESOURCES_FOLDER_PATH\=DesktopPet.app/Contents/Resources/zh-Hans.lproj
+    export LOCALIZED_STRING_CODE_COMMENTS\=NO
+    export LOCALIZED_STRING_MACRO_NAMES\=NSLocalizedString\ CFCopyLocalizedString
+    export LOCALIZED_STRING_SWIFTUI_SUPPORT\=YES
+    export LOCAL_ADMIN_APPS_DIR\=/Applications/Utilities
+    export LOCAL_APPS_DIR\=/Applications
+    export LOCAL_DEVELOPER_DIR\=/Library/Developer
+    export LOCAL_LIBRARY_DIR\=/Library
+    export LOCROOT\=/Users/allwn/Desktop/DesktopPet/client
+    export LOCSYMROOT\=/Users/allwn/Desktop/DesktopPet/client
+    export MACH_O_TYPE\=mh_execute
+    export MACOSX_DEPLOYMENT_TARGET\=13.0
+    export MAC_OS_X_PRODUCT_BUILD_VERSION\=26B131
+    export MAC_OS_X_VERSION_ACTUAL\=270201
+    export MAC_OS_X_VERSION_MAJOR\=270000
+    export MAC_OS_X_VERSION_MINOR\=270200
+    export MAKE_MERGEABLE\=NO
+    export MERGEABLE_LIBRARY\=NO
+    export MERGED_BINARY_TYPE\=none
+    export MERGE_LINKED_LIBRARIES\=NO
+    export METAL_LIBRARY_FILE_BASE\=default
+    export METAL_LIBRARY_OUTPUT_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Resources
+    export MODULES_FOLDER_PATH\=DesktopPet.app/Contents/Modules
+    export MODULE_CACHE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/ModuleCache.noindex
+    export NATIVE_ARCH\=arm64
+    export NATIVE_ARCH_32_BIT\=arm
+    export NATIVE_ARCH_64_BIT\=arm64
+    export NATIVE_ARCH_ACTUAL\=arm64
+    export NO_COMMON\=YES
+    export OBJECT_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects
+    export OBJECT_FILE_DIR_normal\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal
+    export OBJROOT\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex
+    export ONLY_ACTIVE_ARCH\=NO
+    export ONLY_ARCH\=multiple_archs
+    export OS\=MACOS
+    export OSAC\=/usr/bin/osacompile
+    export PACKAGE_TYPE\=com.apple.package-type.wrapper.application
+    export PASCAL_STRINGS\=YES
+    export PATH\=/Applications/Xcode.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/PlugIns/SWBUniversalPlatformPlugin.bundle/Contents/Frameworks/SWBUniversalPlatform.framework/Resources:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/local/bin:/Applications/Xcode.app/Contents/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/usr/local/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Users/allwn/.codex/tmp/arg0-macos/codex-arg0IkY15R:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/opt/anaconda3/bin:/opt/anaconda3/condabin
+    export PATH_PREFIXES_EXCLUDED_FROM_HEADER_DEPENDENCIES\=/usr/include\ /usr/local/include\ /System/Library/Frameworks\ /System/Library/PrivateFrameworks\ /Applications/Xcode.app/Contents/Developer/Headers\ /Applications/Xcode.app/Contents/Developer/SDKs\ /Applications/Xcode.app/Contents/Developer/Platforms
+    export PBDEVELOPMENTPLIST_PATH\=DesktopPet.app/Contents/pbdevelopment.plist
+    export PER_ARCH_MODULE_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/undefined_arch
+    export PER_ARCH_OBJECT_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/undefined_arch
+    export PER_VARIANT_OBJECT_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal
+    export PKGINFO_FILE_PATH\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/PkgInfo
+    export PKGINFO_PATH\=DesktopPet.app/Contents/PkgInfo
+    export PLATFORM_DEVELOPER_APPLICATIONS_DIR\=/Applications/Xcode.app/Contents/Developer/Applications
+    export PLATFORM_DEVELOPER_BIN_DIR\=/Applications/Xcode.app/Contents/Developer/usr/bin
+    export PLATFORM_DEVELOPER_LIBRARY_DIR\=/Applications/Xcode.app/Contents/Developer/Library
+    export PLATFORM_DEVELOPER_SDK_DIR\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs
+    export PLATFORM_DEVELOPER_TOOLS_DIR\=/Applications/Xcode.app/Contents/Developer/Tools
+    export PLATFORM_DEVELOPER_USR_DIR\=/Applications/Xcode.app/Contents/Developer/usr
+    export PLATFORM_DIR\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform
+    export PLATFORM_DISPLAY_NAME\=macOS
+    export PLATFORM_FAMILY_NAME\=macOS
+    export PLATFORM_NAME\=macosx
+    export PLATFORM_PREFERRED_ARCH\=x86_64
+    export PLATFORM_PRODUCT_BUILD_VERSION\=26B118
+    export PLATFORM_REQUIRES_SWIFT_AUTOLINK_EXTRACT\=NO
+    export PLATFORM_REQUIRES_SWIFT_MODULEWRAP\=NO
+    export PLATFORM_USES_DSYMS\=YES
+    export PLIST_FILE_OUTPUT_FORMAT\=same-as-input
+    export PLUGINS_FOLDER_PATH\=DesktopPet.app/Contents/PlugIns
+    export PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR\=YES
+    export PRECOMP_DESTINATION_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/PrefixHeaders
+    export PRELINK_DEPENDENCY_INFO_FILE\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/undefined_arch/DesktopPet_prelink_dependency_info.dat
+    export PRIVATE_HEADERS_FOLDER_PATH\=DesktopPet.app/Contents/PrivateHeaders
+    export PROCESSED_INFOPLIST_PATH\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/undefined_arch/Processed-Info.plist
+    export PRODUCT_BUNDLE_IDENTIFIER\=com.allwn.DesktopPet
+    export PRODUCT_BUNDLE_PACKAGE_TYPE\=APPL
+    export PRODUCT_MODULE_NAME\=DesktopPet
+    export PRODUCT_NAME\=DesktopPet
+    export PRODUCT_SETTINGS_PATH\=/Users/allwn/Desktop/DesktopPet/client/Info.plist
+    export PRODUCT_TYPE\=com.apple.product-type.application
+    export PROFILING_CODE\=NO
+    export PROJECT\=DesktopPet
+    export PROJECT_DERIVED_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/DerivedSources
+    export PROJECT_DIR\=/Users/allwn/Desktop/DesktopPet/client
+    export PROJECT_FILE_PATH\=/Users/allwn/Desktop/DesktopPet/client/DesktopPet.xcodeproj
+    export PROJECT_GUID\=6bcb5a53d6e8b5f2e017b93f6d1dc190
+    export PROJECT_NAME\=DesktopPet
+    export PROJECT_TEMP_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build
+    export PROJECT_TEMP_ROOT\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex
+    export PROVISIONING_PROFILE_REQUIRED\=NO
+    export PROVISIONING_PROFILE_REQUIRED_YES_YES\=YES
+    export PROVISIONING_PROFILE_SUPPORTED\=YES
+    export PUBLIC_HEADERS_FOLDER_PATH\=DesktopPet.app/Contents/Headers
+    export RECOMMENDED_MACOSX_DEPLOYMENT_TARGET\=14.0
+    export RECURSIVE_SEARCH_PATHS_FOLLOW_SYMLINKS\=YES
+    export REMOVE_CVS_FROM_RESOURCES\=YES
+    export REMOVE_GIT_FROM_RESOURCES\=YES
+    export REMOVE_HEADERS_FROM_EMBEDDED_BUNDLES\=YES
+    export REMOVE_HG_FROM_RESOURCES\=YES
+    export REMOVE_STATIC_EXECUTABLES_FROM_EMBEDDED_BUNDLES\=YES
+    export REMOVE_SVN_FROM_RESOURCES\=YES
+    export RESCHEDULE_INDEPENDENT_HEADERS_PHASES\=YES
+    export REZ_COLLECTOR_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/ResourceManagerResources
+    export REZ_OBJECTS_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/ResourceManagerResources/Objects
+    export REZ_SEARCH_PATHS\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release\ 
+    export RPATH_ORIGIN\=@loader_path
+    export RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES\=NO
+    export RUNTIME_EXCEPTION_ALLOW_JIT\=NO
+    export RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY\=NO
+    export RUNTIME_EXCEPTION_DEBUGGING_TOOL\=NO
+    export RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION\=NO
+    export RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION\=NO
+    export SCANNING_PCM_KEEP_CACHE_DIRECTORY\=YES
+    export SCAN_ALL_SOURCE_FILES_FOR_INCLUDES\=NO
+    export SCRIPTS_FOLDER_PATH\=DesktopPet.app/Contents/Resources/Scripts
+    export SCRIPT_INPUT_FILE_COUNT\=0
+    export SCRIPT_INPUT_FILE_LIST_COUNT\=0
+    export SCRIPT_OUTPUT_FILE_COUNT\=0
+    export SCRIPT_OUTPUT_FILE_LIST_COUNT\=0
+    export SDKROOT\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+    export SDK_DIR\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+    export SDK_DIR_macosx\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+    export SDK_DIR_macosx27_2\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+    export SDK_NAME\=macosx27.2
+    export SDK_NAMES\=macosx27.2
+    export SDK_PRODUCT_BUILD_VERSION\=26B118
+    export SDK_STAT_CACHE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData
+    export SDK_STAT_CACHE_ENABLE\=YES
+    export SDK_STAT_CACHE_PATH\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKStatCaches.noindex/macosx27.2-26B118-a7ff82d74745d5ef33555b35c4238456.sdkstatcache
+    export SDK_VERSION\=27.2
+    export SDK_VERSION_ACTUAL\=270200
+    export SDK_VERSION_MAJOR\=270000
+    export SDK_VERSION_MINOR\=270200
+    export SED\=/usr/bin/sed
+    export SEPARATE_STRIP\=NO
+    export SEPARATE_SYMBOL_EDIT\=NO
+    export SET_DIR_MODE_OWNER_GROUP\=YES
+    export SET_FILE_MODE_OWNER_GROUP\=NO
+    export SHALLOW_BUNDLE\=NO
+    export SHALLOW_BUNDLE_PLATFORM\=NO
+    export SHALLOW_BUNDLE_TRIPLE\=macos
+    export SHALLOW_BUNDLE_ios_macabi\=NO
+    export SHALLOW_BUNDLE_macos\=NO
+    export SHARED_DERIVED_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DerivedSources
+    export SHARED_FRAMEWORKS_FOLDER_PATH\=DesktopPet.app/Contents/SharedFrameworks
+    export SHARED_PRECOMPS_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+    export SHARED_SUPPORT_FOLDER_PATH\=DesktopPet.app/Contents/SharedSupport
+    export SKIP_COPYING_TEST_FRAMEWORKS\=YES
+    export SKIP_INSTALL\=NO
+    export SKIP_MERGEABLE_LIBRARY_BUNDLE_HOOK\=NO
+    export SOURCE_ROOT\=/Users/allwn/Desktop/DesktopPet/client
+    export SRCROOT\=/Users/allwn/Desktop/DesktopPet/client
+    export STRINGSDATA_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/undefined_arch
+    export STRINGSDATA_ROOT\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build
+    export STRINGS_FILE_INFOPLIST_RENAME\=YES
+    export STRINGS_FILE_OUTPUT_ENCODING\=UTF-16
+    export STRING_CATALOG_GENERATE_SYMBOLS\=NO
+    export STRIP_BITCODE_FROM_COPIED_FILES\=NO
+    export STRIP_INSTALLED_PRODUCT\=YES
+    export STRIP_PNG_TEXT\=NO
+    export STRIP_STYLE\=all
+    export STRIP_SWIFT_SYMBOLS\=YES
+    export SUPPORTED_PLATFORMS\=macosx
+    export SUPPORTS_MACCATALYST\=NO
+    export SUPPORTS_ON_DEMAND_RESOURCES\=NO
+    export SUPPORTS_TEXT_BASED_API\=NO
+    export SUPPRESS_WARNINGS\=NO
+    export SWIFTC_PASS_SDKROOT\=YES
+    export SWIFTC_PASS_SYSROOT\=NO
+    export SWIFT_COLOR_DIAGNOSTICS\=NO
+    export SWIFT_COMPILATION_MODE\=wholemodule
+    export SWIFT_EMIT_CONST_VALUE_PROTOCOLS\=AnyResolverProviding\ AppEntity\ AppEnum\ AppExtension\ AppIntent\ AppIntentsPackage\ AppShortcutProviding\ AppShortcutsProvider\ AppUnionValue\ AppUnionValueCasesProviding\ DynamicMigration_v1\ DynamicOptionsProvider\ EntityQuery\ ExtensionPointDefining\ IntentValueQuery\ Resolver\ StaticMigration_v1\ TransientEntity\ _AssistantIntentsProvider\ _GenerativeFunctionExtractable\ _IntentValueRepresentable
+    export SWIFT_EMIT_LOC_STRINGS\=NO
+    export SWIFT_ENABLE_EXPLICIT_MODULES\=YES
+    export SWIFT_OPTIMIZATION_LEVEL\=-O
+    export SWIFT_PLATFORM_TARGET_PREFIX\=macos
+    export SWIFT_RESPONSE_FILE_PATH_normal_arm64\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftFileList
+    export SWIFT_RESPONSE_FILE_PATH_normal_x86_64\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftFileList
+    export SWIFT_VERSION\=5.0
+    export SYMROOT\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products
+    export SYSROOT\=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+    export SYSTEM_ADMIN_APPS_DIR\=/Applications/Utilities
+    export SYSTEM_APPS_DIR\=/Applications
+    export SYSTEM_CORE_SERVICES_DIR\=/System/Library/CoreServices
+    export SYSTEM_DEMOS_DIR\=/Applications/Extras
+    export SYSTEM_DEVELOPER_APPS_DIR\=/Applications/Xcode.app/Contents/Developer/Applications
+    export SYSTEM_DEVELOPER_BIN_DIR\=/Applications/Xcode.app/Contents/Developer/usr/bin
+    export SYSTEM_DEVELOPER_DEMOS_DIR\=/Applications/Xcode.app/Contents/Developer/Applications/Utilities/Built\ Examples
+    export SYSTEM_DEVELOPER_DIR\=/Applications/Xcode.app/Contents/Developer
+    export SYSTEM_DEVELOPER_DOC_DIR\=/Applications/Xcode.app/Contents/Developer/ADC\ Reference\ Library
+    export SYSTEM_DEVELOPER_GRAPHICS_TOOLS_DIR\=/Applications/Xcode.app/Contents/Developer/Applications/Graphics\ Tools
+    export SYSTEM_DEVELOPER_JAVA_TOOLS_DIR\=/Applications/Xcode.app/Contents/Developer/Applications/Java\ Tools
+    export SYSTEM_DEVELOPER_PERFORMANCE_TOOLS_DIR\=/Applications/Xcode.app/Contents/Developer/Applications/Performance\ Tools
+    export SYSTEM_DEVELOPER_RELEASENOTES_DIR\=/Applications/Xcode.app/Contents/Developer/ADC\ Reference\ Library/releasenotes
+    export SYSTEM_DEVELOPER_TOOLS\=/Applications/Xcode.app/Contents/Developer/Tools
+    export SYSTEM_DEVELOPER_TOOLS_DOC_DIR\=/Applications/Xcode.app/Contents/Developer/ADC\ Reference\ Library/documentation/DeveloperTools
+    export SYSTEM_DEVELOPER_TOOLS_RELEASENOTES_DIR\=/Applications/Xcode.app/Contents/Developer/ADC\ Reference\ Library/releasenotes/DeveloperTools
+    export SYSTEM_DEVELOPER_USR_DIR\=/Applications/Xcode.app/Contents/Developer/usr
+    export SYSTEM_DEVELOPER_UTILITIES_DIR\=/Applications/Xcode.app/Contents/Developer/Applications/Utilities
+    export SYSTEM_DEXT_INSTALL_PATH\=/System/Library/DriverExtensions
+    export SYSTEM_DOCUMENTATION_DIR\=/Library/Documentation
+    export SYSTEM_EXTENSIONS_FOLDER_PATH\=DesktopPet.app/Contents/Library/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_NO\=DesktopPet.app/Contents/Library/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_YES\=DesktopPet.app/Contents/SystemExtensions
+    export SYSTEM_KEXT_INSTALL_PATH\=/System/Library/Extensions
+    export SYSTEM_LIBRARY_DIR\=/System/Library
+    export TAPI_DEMANGLE\=YES
+    export TAPI_ENABLE_PROJECT_HEADERS\=NO
+    export TAPI_LANGUAGE\=objective-c
+    export TAPI_LANGUAGE_STANDARD\=compiler-default
+    export TAPI_USE_SRCROOT\=YES
+    export TAPI_VERIFY_MODE\=Pedantic
+    export TARGETNAME\=DesktopPet
+    export TARGET_BUILD_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release
+    export TARGET_NAME\=DesktopPet
+    export TARGET_TEMP_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build
+    export TEMP_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build
+    export TEMP_FILES_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build
+    export TEMP_FILE_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build
+    export TEMP_ROOT\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex
+    export TEMP_SANDBOX_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/TemporaryTaskSandboxes
+    export TEST_FRAMEWORK_SEARCH_PATHS\=\ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks
+    export TEST_LIBRARY_SEARCH_PATHS\=\ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib
+    export TOOLCHAINS\=com.apple.dt.toolchain.XcodeDefault
+    export TOOLCHAIN_DIR\=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain
+    export TREAT_MISSING_BASELINES_AS_TEST_FAILURES\=NO
+    export TREAT_MISSING_SCRIPT_PHASE_OUTPUTS_AS_ERRORS\=NO
+    export UID\=501
+    export UNINSTALLED_PRODUCTS_DIR\=/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/UninstalledProducts
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH\=DesktopPet.app/Contents/Resources
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_NO\=DesktopPet.app/Contents/Resources
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_YES\=DesktopPet.app/Contents
+    export UNSTRIPPED_PRODUCT\=NO
+    export USER\=allwn
+    export USER_APPS_DIR\=/Users/allwn/Applications
+    export USER_LIBRARY_DIR\=/Users/allwn/Library
+    export USE_DYNAMIC_NO_PIC\=YES
+    export USE_HEADERMAP\=YES
+    export USE_HEADER_SYMLINKS\=NO
+    export VALIDATE_DEVELOPMENT_ASSET_PATHS\=YES_ERROR
+    export VALIDATE_PRODUCT\=NO
+    export VALID_ARCHS\=arm64\ arm64e\ arm64e.x1\ i386\ x86_64
+    export VERBOSE_PBXCP\=NO
+    export VERSIONPLIST_PATH\=DesktopPet.app/Contents/version.plist
+    export VERSION_INFO_BUILDER\=allwn
+    export VERSION_INFO_FILE\=DesktopPet_vers.c
+    export VERSION_INFO_STRING\=\"@\(\#\)PROGRAM:DesktopPet\ \ PROJECT:DesktopPet-\"
+    export WORKSPACE_DIR\=/Users/allwn/Desktop/DesktopPet/client/DesktopPet.xcodeproj
+    export WRAPPER_EXTENSION\=app
+    export WRAPPER_NAME\=DesktopPet.app
+    export WRAPPER_SUFFIX\=.app
+    export WRAP_ASSET_PACKS_IN_SEPARATE_DIRECTORIES\=NO
+    export XCODE_APP_SUPPORT_DIR\=/Applications/Xcode.app/Contents/Developer/Library/Xcode
+    export XCODE_PRODUCT_BUILD_VERSION\=27B52
+    export XCODE_VERSION_ACTUAL\=2720
+    export XCODE_VERSION_MAJOR\=2700
+    export XCODE_VERSION_MINOR\=2720
+    export XPCSERVICES_FOLDER_PATH\=DesktopPet.app/Contents/XPCServices
+    export YACC\=yacc
+    export _BOOL_\=NO
+    export _BOOL_NO\=NO
+    export _BOOL_YES\=YES
+    export _DEVELOPMENT_TEAM_IS_EMPTY\=YES
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS\=YES
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS_INCLUDE_WL\=YES
+    export _IS_EMPTY_\=YES
+    export _LD_MULTIARCH\=YES
+    export _MACOSX_DEPLOYMENT_TARGET_IS_EMPTY\=NO
+    export _SWIFT_EXPLICIT_MODULES_ALLOW_CXX_INTEROP\=YES
+    export _WRAPPER_CONTENTS_DIR\=/Contents
+    export _WRAPPER_CONTENTS_DIR_SHALLOW_BUNDLE_NO\=/Contents
+    export _WRAPPER_PARENT_PATH\=/..
+    export _WRAPPER_PARENT_PATH_SHALLOW_BUNDLE_NO\=/..
+    export _WRAPPER_RESOURCES_DIR\=/Resources
+    export _WRAPPER_RESOURCES_DIR_SHALLOW_BUNDLE_NO\=/Resources
+    export __ARCHS__\=arm64\ x86_64
+    export __DIAGNOSE_DEPRECATED_ARCHS\=YES
+    export __DIAGNOSE_INVALID_DEPLOYMENT_TARGET_AS_ERROR\=YES
+    export __IS_NOT_MACOS\=NO
+    export __IS_NOT_MACOS_macosx\=NO
+    export __IS_NOT_SIMULATOR\=YES
+    export __IS_NOT_SIMULATOR_simulator\=NO
+    export __ORIGINAL_SDK_DEFINED_LLVM_TARGET_TRIPLE_SYS\=macos
+    export arch\=undefined_arch
+    export variant\=normal
+    /bin/sh -c /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Script-3685E330EC5277A9DD5661C6.sh
+PASS: 28 accepted movies, hashes and geometry bindings match
+
+ExtractAppIntentsMetadata (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name DesktopPet --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk --xcode-version 27B52 --platform-family macOS --deployment-target 13.0 --bundle-identifier com.allwn.DesktopPet --output /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Resources --target-triple arm64-apple-macos13.0 --target-triple x86_64-apple-macos13.0 --binary-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/MacOS/DesktopPet --dependency-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet_dependency_info.dat --dependency-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet_dependency_info.dat --stringsdata-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftFileList --source-file-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftFileList --metadata-file-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet.DependencyMetadataFileList --static-metadata-file-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet.DependencyStaticMetadataFileList --swift-const-vals-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/arm64/DesktopPet.SwiftConstValuesFileList --swift-const-vals-list /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/Objects-normal/x86_64/DesktopPet.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-03 05:15:40.455 appintentsmetadataprocessor[47691:739859] Starting App Intents metadata extraction
+2026-12-03 05:15:40.457 appintentsmetadataprocessor[47691:739859] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CopySwiftLibs /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/MacOS/DesktopPet --scan-folder /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Frameworks --scan-folder /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/PlugIns --scan-folder /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Library/SystemExtensions --scan-folder /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Extensions --platform macosx --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+ProcessInfoPlistFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Info.plist /Users/allwn/Desktop/DesktopPet/client/Info.plist (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-infoPlistUtility /Users/allwn/Desktop/DesktopPet/client/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/PkgInfo -expandbuildsettings -platform macosx -o /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/Info.plist
+
+GenerateDSYMFile /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app.dSYM /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/MacOS/DesktopPet (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    export PATH\=/Applications/Xcode.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/PlugIns/SWBUniversalPlatformPlugin.bundle/Contents/Frameworks/SWBUniversalPlatform.framework/Resources:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/local/bin:/Applications/Xcode.app/Contents/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/usr/local/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Users/allwn/.codex/tmp/arg0-macos/codex-arg0IkY15R:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/opt/anaconda3/bin:/opt/anaconda3/condabin
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app/Contents/MacOS/DesktopPet -o /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app.dSYM
+
+CodeSign /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - -o runtime --entitlements /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/DesktopPet.build/Release/DesktopPet.build/DesktopPet.app.xcent --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app
+
+Validate /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-validationUtility /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app -no-validate-extension -infoplist-subpath Contents/Info.plist
+
+RegisterWithLaunchServices /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app (in target 'DesktopPet' from project 'DesktopPet')
+    cd /Users/allwn/Desktop/DesktopPet/client
+    builtin-lsregisterurl --record-path /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/XCBuildData/registered-launchservices.txt -- /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app
+
+PruneExplicitPrecompiledModules /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+note: Run script build phase 'Validate and sync accepted animations' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'DesktopPet' from project 'DesktopPet')
+** BUILD SUCCEEDED **
+

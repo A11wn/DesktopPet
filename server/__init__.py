@@ -1,0 +1,76 @@
+"""Application factory for the DesktopPet v1 cloud service."""
+import os
+from pathlib import Path
+
+from flask import Flask, g, jsonify, request
+from werkzeug.exceptions import HTTPException
+from werkzeug.middleware.proxy_fix import ProxyFix
+
+from . import access, chat, cms, pairing, pet, portals
+from .common import db, problem
+
+
+def create_app(config=None):
+    app = Flask(__name__, static_folder=None)
+    app.config.from_mapping(
+        DATABASE=os.environ.get("XUEGAO_DATABASE", "/var/lib/xuegao-api/pet.sqlite3"),
+        API_HOST="pet-api.xuegaohome.cn",
+        OPS_HOST="ops-m7q4.xuegaohome.cn",
+        MEMORY_HOST="memory.xuegaohome.cn",
+        ADMIN_HASH=os.environ.get("ADMIN_HASH", ""),
+        VISITOR_HASH=os.environ.get("VISITOR_HASH", ""),
+        PREVIEW_HASH=os.environ.get("PREVIEW_HASH", ""),
+        MAX_CONTENT_LENGTH=256 * 1024,
+    )
+    if config:
+        app.config.update(config)
+    app.config.setdefault("MEDIA_ROOT", os.environ.get("XUEGAO_MEDIA_ROOT") or str(Path(app.config["DATABASE"]).parent / "media"))
+    # Only Caddy can reach the loopback listener. It overwrites X-Forwarded-For.
+    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=0, x_port=0, x_prefix=0)
+    app.json.ensure_ascii = False
+
+    @app.teardown_appcontext
+    def disconnect(_exc):
+        conn = g.pop("connection", None)
+        if conn is not None:
+            conn.close()
+
+    @app.errorhandler(HTTPException)
+    def api_error(exc):
+        response = exc.get_response()
+        response.data = app.json.dumps({"error": exc.description})
+        response.content_type = "application/json"
+        return response
+
+    @app.before_request
+    def check_host():
+        host = request.host.lower()
+        if host not in {app.config[key] for key in ("API_HOST", "OPS_HOST", "MEMORY_HOST")}:
+            problem(404, "Not found")
+        expected = (("/api/pet/", "API_HOST"), ("/api/admin/", "OPS_HOST"), ("/api/memory/", "MEMORY_HOST"))
+        for prefix, setting in expected:
+            if request.path.startswith(prefix) and host != app.config[setting]:
+                problem(404, "Not found")
+
+    @app.after_request
+    def private_responses(response):
+        response.headers.setdefault("Cache-Control", "no-store")
+        response.headers.setdefault("X-Content-Type-Options", "nosniff")
+        response.headers.setdefault("Referrer-Policy", "no-referrer")
+        return response
+
+    @app.get("/healthz")
+    def health():
+        if request.host.lower() != app.config["API_HOST"]:
+            problem(404, "Not found")
+        db().execute("SELECT 1 FROM devices LIMIT 1").fetchone()
+        return jsonify(service="pet-api", status="ok")
+
+    for bp in (access.bp, pet.bp, chat.bp, pairing.bp, cms.bp, portals.bp):
+        app.register_blueprint(bp)
+    with app.app_context():
+        conn = db()
+        conn.execute("PRAGMA journal_mode=WAL")
+        schema = Path(__file__).with_name("schema.sql").read_text(encoding="utf-8")
+        conn.executescript("BEGIN IMMEDIATE;\n" + schema + access.SCHEMA + pairing.SCHEMA + cms.SCHEMA + portals.SCHEMA + "\nCOMMIT;")
+    return app

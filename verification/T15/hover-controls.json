@@ -1,0 +1,139 @@
+{
+  "more_menu_note" : "The system popup menu is not in this NSView render. Source configuration offers chase, affection, memories, wardrobe and chat; chat remains locked at Lv.6.",
+  "passed" : true,
+  "scope" : "Native overlay NSView.cacheDisplay rendering. No desktop screenshot or visible test window; S03 first frame composited only inside the offscreen test view.",
+  "views" : [
+    {
+      "buttons" : [
+        {
+          "enabled" : true,
+          "frame" : [
+            83,
+            123,
+            64,
+            48
+          ],
+          "title" : "摸摸头"
+        },
+        {
+          "enabled" : false,
+          "frame" : [
+            0,
+            64.919999999999959,
+            64,
+            48
+          ],
+          "title" : "喂猫粮 Lv.1"
+        },
+        {
+          "enabled" : false,
+          "frame" : [
+            0,
+            11.100000000000023,
+            64,
+            48
+          ],
+          "title" : "添点水 Lv.1"
+        },
+        {
+          "enabled" : false,
+          "frame" : [
+            240,
+            64.919999999999959,
+            64,
+            48
+          ],
+          "title" : "玩小球 Lv.2"
+        },
+        {
+          "enabled" : true,
+          "frame" : [
+            157,
+            123,
+            64,
+            48
+          ],
+          "title" : "回窝睡"
+        },
+        {
+          "enabled" : true,
+          "frame" : [
+            240,
+            11.100000000000023,
+            64,
+            48
+          ],
+          "title" : "更多"
+        }
+      ],
+      "level" : 0,
+      "window_alpha" : 0
+    },
+    {
+      "buttons" : [
+        {
+          "enabled" : true,
+          "frame" : [
+            83,
+            123,
+            64,
+            48
+          ],
+          "title" : "摸摸头"
+        },
+        {
+          "enabled" : true,
+          "frame" : [
+            0,
+            64.919999999999959,
+            64,
+            48
+          ],
+          "title" : "喂猫粮"
+        },
+        {
+          "enabled" : true,
+          "frame" : [
+            0,
+            11.100000000000023,
+            64,
+            48
+          ],
+          "title" : "添点水"
+        },
+        {
+          "enabled" : true,
+          "frame" : [
+            240,
+            64.919999999999959,
+            64,
+            48
+          ],
+          "title" : "玩小球"
+        },
+        {
+          "enabled" : true,
+          "frame" : [
+            157,
+            123,
+            64,
+            48
+          ],
+          "title" : "回窝睡"
+        },
+        {
+          "enabled" : true,
+          "frame" : [
+            240,
+            11.100000000000023,
+            64,
+            48
+          ],
+          "title" : "更多"
+        }
+      ],
+      "level" : 6,
+      "window_alpha" : 0
+    }
+  ]
+}

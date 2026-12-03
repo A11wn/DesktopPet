@@ -1,0 +1,84 @@
+{
+  "recorded_at": "2026-12-03T06:53:33+08:00",
+  "configuration": "Release",
+  "architectures": [
+    "x86_64",
+    "arm64"
+  ],
+  "codesign_verify": "passed",
+  "executable_sha256": "8941d3857958f177b7e6389cb7563133da9c379608ad25bf7ababe774f518ee8",
+  "source_sha256": {
+    "client/Sources/AnimationCatalog.swift": "e2f0b7f95889b516cf4a12012c1bfabc3ee1d07636f10e6192daa3095475c337",
+    "client/Sources/AnimationPlaybackProfile.swift": "99f79b8ad1ca71a8b20a71cd8a1c1e4133a03a66aa3c3c22b03f549b5ed5d23b",
+    "client/Sources/AppDelegate.swift": "29ca72a3499e59dfd0409a31d6d0a3c2cdcc15357f93b9febcd6c8a2f1f6cf47",
+    "client/Sources/BehaviorRuntimeCheck.swift": "1310ccae540cd04dea541aa7fc4e2e5bc4843e6c7a5e93cf5d380c935acd6ff8",
+    "client/Sources/DesktopPetController.swift": "6fdb30dcc46b6240d5a1c20a37baf17a8d5da142c90b536ec6d5ad8517266227",
+    "client/Sources/LifecycleRuntimeCheck.swift": "5f2a756aed187897852d85ec7b35d303b37a037cbd7a2fc04983bf15cca1fbfe",
+    "client/Sources/PetBehavior.swift": "60e2c45fccae76cee98d16c1d1fa2ea57de428315b1d3fa52e54fee72121c782",
+    "client/Sources/PetBehaviorController.swift": "7a758fb7f920cff440eb7fd50a88da11c316aa2e6205615af5c9d485c2278508",
+    "client/Sources/PetInteractionOverlay.swift": "94e1011868b08678cacee1a9340ee49f7b8cc41ebc1fd521e595e9dc598b5d03",
+    "client/Sources/PetLifecycle.swift": "1fca220c761a1d8778d62e26da0ad540ae22fb7ece50ed6c37c90bf3235f7f44",
+    "client/Sources/PetLifecycleController.swift": "4aba5199cfc661acc4eac15c4cbcea149ca64e8a042903d1a53e1c7f22e9a23c",
+    "client/Sources/PetLifecycleStore.swift": "b5d2383f46389348f0e81a9cd0d97d2d3f05f141f1cfb996c3a3d8809533660c",
+    "client/Sources/PetLoginItem.swift": "f34999b42ae11422fd3ce8c64856f0978b88ba305dd50f975f2ef1a255c21d19",
+    "client/Sources/PetStatusCard.swift": "fec96cd4626f43210969f08214f9f0ff32d54ad3ec04bb6788c3d6ddd432e050",
+    "client/Sources/PetStatusPresentation.swift": "f0ebbe4937555835df974cdce4d75f800397b9677aaf303251d793272c35bf7e",
+    "client/Sources/PetSync.swift": "ec5a3194505e0642a6afac7e62dcb056aeb1b12fb6efe045a61af4d1ca492672",
+    "client/Sources/PetVideoView.swift": "31fa7d5dc977c017e7d62b2b9200cc6e7af54c463adc683d2a96c8f88631c7d9",
+    "client/Sources/StatusRuntimeCheck.swift": "228eac0e74f246edac9f62be1e05089ac1f5497c381d8efb670c9c94244eedc1",
+    "client/Sources/WindowPlacement.swift": "d946ed7e47fdce0e6dd66f8df0993e379e98abbe0c3413921dc67bec028e421d",
+    "client/Sources/main.swift": "4387d90c54d5feee6cc7344bd07905b8c707cc0fd782d1adb2f845d8a5204161"
+  },
+  "test_source_sha256": {
+    "client/Tests/Behavior/main.swift": "983a20363f31b3b12369f333274321be4ac540320469161cd9cef5fd6464ee9a",
+    "client/Tests/Care/main.swift": "be4cfaadc9d1de18298995726fdd8816b5ffcca6071dd4e4f354dc898952d896",
+    "client/Tests/Lifecycle/main.swift": "9fd9d055b9fbc2eed2c2edf0308fff351021107c9cae28047808486768d66d4d",
+    "client/Tests/Status/main.swift": "0a69126fae949dec037147bce3f6b6102eb4d636b59b45bf33a048ed3ac76f48",
+    "client/Tests/main.swift": "f1d23ab18f68210baa2fe82b09c72ad29bf3680a47c4061a3ff2fba1fc77a425",
+    "client/Tests/test_assets.py": "86fadf13715dfa8e1b26c729d1acf0d4fb1d81e1720f27c489ddbaaefb9adf1f"
+  },
+  "logic_and_assets_checks": {
+    "placement": 20,
+    "lifecycle": 144,
+    "behavior": 244,
+    "care_migration_sync": 139,
+    "status": 54,
+    "asset_tests": 4
+  },
+  "native_checks": {
+    "behavior": 278,
+    "lifecycle": 58,
+    "status": 53,
+    "window": 20
+  },
+  "total_checks_passed": 1014,
+  "separately_verified_asset_bindings": 28,
+  "production_upgrade": {
+    "previous_schema": 3,
+    "new_schema": 4,
+    "unchanged_fields": [
+      "adoption",
+      "intimacy",
+      "highestUnlockedLevel",
+      "actualStage",
+      "appearanceMode",
+      "todayCounts",
+      "drawQuota"
+    ],
+    "same_device_identity": true,
+    "obsolete_fields_removed": true,
+    "single_desktop_instance_observed": true
+  },
+  "evidence_sha256": {
+    "verification/sleep-cycle/README.md": "f5b3be3633f654b3a7e2c058258a8e7158f4727f5d38072b8154c7c7f9e275dc",
+    "verification/sleep-cycle/affinity-controls.png": "10c0af02a836625fe17fe6c491f750e2369a803f1361f48f785aad5052ef4add",
+    "verification/sleep-cycle/affinity-gain.png": "fabfed82be835fde135a5678dd588d9204d4d1bc3c72c0cbd84c03df2b0a9485",
+    "verification/sleep-cycle/behavior-runtime.json": "fd98d79e9e70ae590a3a51d5fa6027c3a03f821d215fcda71c6799773131986f",
+    "verification/sleep-cycle/lifecycle-runtime.json": "5ebc6def3779652ea0b5a3012a8af1cae18b581587711c625b03fcbe9933574f",
+    "verification/sleep-cycle/status-card.png": "137743a38ac3460ac26bb8ddcc17bf401591a99c64d5ee8df068d8049d5f3df5",
+    "verification/sleep-cycle/status-runtime.json": "09a2e3ebf24eb16f220987a63acb7bf945b201765e8f7e20391304c96caed9ee",
+    "verification/sleep-cycle/unit-tests.log": "970153af02bebdf7b7d528bd7d392f183004313ce23661ac476aa43edec23fcf",
+    "verification/sleep-cycle/window-runtime.json": "7bdce184c5cefdc18cb5f651ef43d54a57e005304459419f30c83a88e099dec3",
+    "verification/sleep-cycle/xcode-build.log": "5c49980ea4325d85fc434f84fe3107ec4d170513a623e774ad097f6396f32e5a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "xcode_version": "27.2",
+  "xcode_build": "27B52",
+  "developer_directory": {
+    "exit_code": 0,
+    "stdout": "/Applications/Xcode.app/Contents/Developer"
+  },
+  "first_launch": {
+    "exit_code": 0,
+    "stdout": ""
+  },
+  "swift": {
+    "exit_code": 0,
+    "stdout": "Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)\nTarget: arm64-apple-macosx27.2.0"
+  },
+  "macos_sdk": {
+    "exit_code": 0,
+    "stdout": "27.2"
+  },
+  "workspace": "/Users/allwn/Desktop/DesktopPet",
+  "xcode_project": "client/DesktopPet.xcodeproj",
+  "asset_count": 28,
+  "asset_source": "animations(T10-video)",
+  "remote_push_performed": false,
+  "xcode_project_opened_in_gui": true,
+  "xcode_version_output": "Xcode 27.2\nBuild version 27B52"
+}

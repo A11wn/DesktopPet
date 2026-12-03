@@ -1,0 +1,8 @@
+PASS: 18 placement and hit-geometry checks
+PASS: 96 lifecycle, growth, appearance isolation and persistence checks
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.033s
+
+OK
+PASS: 28 accepted movies, hashes and geometry bindings match

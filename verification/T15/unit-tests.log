@@ -1,0 +1,9 @@
+PASS: 20 placement and hit-geometry checks
+PASS: 96 lifecycle, growth, appearance isolation and persistence checks
+PASS: 223 behavior, capability, footage mapping and movement checks
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.032s
+
+OK
+PASS: 28 accepted movies, hashes and geometry bindings match

@@ -1,0 +1,7 @@
+PASS: 6 screen-placement checks
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.032s
+
+OK
+PASS: 28 accepted movies, hashes and geometry bindings match

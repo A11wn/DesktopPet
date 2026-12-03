@@ -1,0 +1,92 @@
+[
+  {
+    "shot": "S14",
+    "edge": "top",
+    "first_frame": 60,
+    "last_frame": 103,
+    "start_s": 2.5,
+    "last_pts_s": 4.3,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S16",
+    "edge": "top",
+    "first_frame": 0,
+    "last_frame": 15,
+    "start_s": 0,
+    "last_pts_s": 0.6333333333333333,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S17",
+    "edge": "top",
+    "first_frame": 282,
+    "last_frame": 329,
+    "start_s": 11.75,
+    "last_pts_s": 13.716666666666667,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S17",
+    "edge": "bottom",
+    "first_frame": 0,
+    "last_frame": 7,
+    "start_s": 0,
+    "last_pts_s": 0.3,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S17",
+    "edge": "bottom",
+    "first_frame": 359,
+    "last_frame": 360,
+    "start_s": 14.966666666666667,
+    "last_pts_s": 15,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S19",
+    "edge": "right",
+    "first_frame": 104,
+    "last_frame": 115,
+    "start_s": 4.333333333333333,
+    "last_pts_s": 4.8,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S26",
+    "edge": "left",
+    "first_frame": 332,
+    "last_frame": 337,
+    "start_s": 13.833333333333334,
+    "last_pts_s": 14.05,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S26",
+    "edge": "top",
+    "first_frame": 261,
+    "last_frame": 317,
+    "start_s": 10.883333333333333,
+    "last_pts_s": 13.216666666666667,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S26",
+    "edge": "bottom",
+    "first_frame": 0,
+    "last_frame": 25,
+    "start_s": 0,
+    "last_pts_s": 1.05,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  },
+  {
+    "shot": "S26",
+    "edge": "bottom",
+    "first_frame": 344,
+    "last_frame": 356,
+    "start_s": 14.333333333333334,
+    "last_pts_s": 14.833333333333334,
+    "scope": "alpha>32 bbox touching exact source canvas boundary; visual confirmation separately required"
+  }
+]

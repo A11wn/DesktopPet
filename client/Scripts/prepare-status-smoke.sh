@@ -1,0 +1,26 @@
+#!/bin/bash
+set -euo pipefail
+client_dir="$(cd "$(dirname "$0")/.." && pwd)"
+source_app="${1:-$client_dir/.build/DesktopPet.app}"
+test_app="$client_dir/.build/DesktopPetStatusSmoke.app"
+report_path="${2:-$client_dir/../verification/affinity-menu/status-runtime.json}"
+mkdir -p "$(dirname "$report_path")"
+/usr/bin/ditto "$source_app" "$test_app"
+/usr/bin/python3 "$client_dir/Scripts/sync_assets.py" --destination "$test_app/Contents/Resources/Animations"
+/usr/bin/python3 - "$test_app/Contents/Info.plist" "$report_path" <<'PY'
+import plistlib
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+data = plistlib.loads(path.read_bytes())
+for key in list(data):
+    if key.startswith("DesktopPet"):
+        del data[key]
+data.update(CFBundleIdentifier="com.allwn.DesktopPet.status-smoke",
+            CFBundleName="雪糕状态卡检查", CFBundleDisplayName="雪糕状态卡检查",
+            DesktopPetStatusReportPath=str(Path(sys.argv[2]).resolve()))
+path.write_bytes(plistlib.dumps(data))
+PY
+/usr/bin/codesign --force --sign - "$test_app"
+printf 'Launch this isolated status card check: %s\n' "$test_app"

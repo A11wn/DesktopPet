@@ -1,0 +1,114 @@
+{
+  "check_count" : 55,
+  "checks" : {
+    "100_points_selects_youth_S11" : true,
+    "400_points_selects_adult_S20" : true,
+    "adopted_restart_stays_at_desktop_layer" : true,
+    "adoption_is_persisted" : true,
+    "adoption_returns_to_desktop_layer" : true,
+    "adoption_starts_kitten_Lv0" : true,
+    "adult_growth_survives_restart_after_decay" : true,
+    "adult_keeps_ground_anchor" : true,
+    "adult_video_decodes" : true,
+    "all_runtime_players_remained_error_free" : true,
+    "all_test_windows_invisible" : true,
+    "appearance_keeps_ground_anchor" : true,
+    "appearance_keeps_growth_data" : true,
+    "automatic_keeps_ground_anchor" : true,
+    "automatic_restores_clothing_visibility" : true,
+    "automatic_restores_highest_stage_despite_low_score" : true,
+    "cancelled_press_does_not_break_ice" : true,
+    "carrier_actually_loops" : true,
+    "carrier_is_centered" : true,
+    "carrier_temporarily_pinned" : true,
+    "carrier_uses_S01" : true,
+    "decay_keeps_adult_growth_and_fixed_appearance" : true,
+    "drag_does_not_break_ice" : true,
+    "duplicate_head_click_during_same_action_does_not_award" : true,
+    "duplicate_or_stale_appearance_revision_is_ignored" : true,
+    "first_touch_counts_toward_daily_head_limit" : true,
+    "first_touch_is_durable" : true,
+    "fixed_appearance_survives_restart" : true,
+    "fixed_kitten_uses_S03" : true,
+    "fresh_save_waits_for_adoption" : true,
+    "hidden_opening_stays_unadopted" : true,
+    "hidden_opening_time_is_stable" : true,
+    "interrupted_opening_restarts_S02" : true,
+    "interrupted_opening_stays_pinned" : true,
+    "kitten_appearance_hides_clothing_without_relocking" : true,
+    "Lv0_care_remains_frozen" : true,
+    "opaque_carrier_click_starts_opening" : true,
+    "opaque_head_click_breaks_ice_once" : true,
+    "opening_is_saved_before_playback" : true,
+    "opening_uses_S02" : true,
+    "pause_does_not_finish_adoption" : true,
+    "paused_opening_time_is_stable" : true,
+    "real_opening_end_commits_adoption" : true,
+    "repeated_opening_click_is_idempotent" : true,
+    "restart_does_not_replay_carrier" : true,
+    "restarted_opening_begins_at_start" : true,
+    "show_resumes_opening" : true,
+    "synthetic_drag_moves_window" : true,
+    "temporary_save_removed" : true,
+    "transparent_click_does_not_break_ice" : true,
+    "unadopted_care_is_frozen" : true,
+    "windows_never_take_keyboard_focus" : true,
+    "youth_keeps_ground_anchor" : true,
+    "youth_never_regresses_after_decay" : true,
+    "youth_video_decodes" : true
+  },
+  "duration_seconds" : 19.218334078788757,
+  "events" : [
+    {
+      "elapsed_seconds" : 4.6405370235443115,
+      "phase" : "waiting"
+    },
+    {
+      "elapsed_seconds" : 5.7138460874557495,
+      "phase" : "firstOpening"
+    },
+    {
+      "elapsed_seconds" : 7.0218440294265747,
+      "phase" : "pausedOpening"
+    },
+    {
+      "elapsed_seconds" : 8.3180919885635376,
+      "phase" : "hiddenOpening"
+    },
+    {
+      "elapsed_seconds" : 8.8667200803756714,
+      "phase" : "resumedOpening"
+    },
+    {
+      "elapsed_seconds" : 17.012206077575684,
+      "phase" : "restartedOpening"
+    },
+    {
+      "elapsed_seconds" : 17.352650046348572,
+      "phase" : "adopted"
+    },
+    {
+      "elapsed_seconds" : 17.617944002151489,
+      "phase" : "youth"
+    },
+    {
+      "elapsed_seconds" : 17.938719034194946,
+      "phase" : "adult"
+    },
+    {
+      "elapsed_seconds" : 18.255698084831238,
+      "phase" : "fixedKitten"
+    },
+    {
+      "elapsed_seconds" : 18.542869091033936,
+      "phase" : "restartedKitten"
+    },
+    {
+      "elapsed_seconds" : 18.862127065658569,
+      "phase" : "restoredAdult"
+    }
+  ],
+  "final_phase" : "restartedAdult",
+  "passed" : true,
+  "scope" : "T14 native AVPlayer playback, in-process synthetic mouse events, restart via controller reconstruction and real file persistence. All test windows invisible. No physical input, server authentication, reward logic or T15 transition acceptance."
+}

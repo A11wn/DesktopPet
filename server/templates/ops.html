@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172e32">
+  <title>雪糕工作室 · 管理后台</title>
+  <link rel="stylesheet" href="/assets/ops/ops.css">
+  <script type="module" src="/assets/ops/index.js"></script>
+</head>
+<body>
+{% if not authenticated %}
+  <main class="login-layout">
+    <section class="login-art" aria-hidden="true"><div class="orbit"></div><img src="/assets/memory/xuegao.webp" alt=""></section>
+    <section class="login-panel">
+      <div class="brand"><i class="brand-icon">❄</i><strong>雪糕工作室</strong></div>
+      <h1>管理员登录</h1><p>管理雪糕的设备、礼盒和回忆站内容。</p>
+      <form id="login-form"><label>管理员密码<input type="password" name="password" required autocomplete="current-password" autofocus></label>
+      <button class="primary" type="submit">登录工作室</button><p class="form-status" id="login-status" role="status"></p></form>
+    </section>
+  </main>
+{% else %}
+  <div class="shell">
+    <aside class="rail"><div class="brand"><i class="brand-icon">❄</i><span><strong>雪糕工作室</strong><small>管理控制台</small></span></div>
+      <nav aria-label="工作区"><a href="#overview"><i>◫</i>设备概览</a><a href="#gifts"><i>◇</i>礼盒投递</a><a href="#studio"><i>▤</i>内容工作台</a><a href="#audit"><i>≡</i>操作审计</a><a href="#simulation"><i>◉</i>双机模拟</a><a href="#settings"><i>⚙</i>设置</a></nav>
+      <div class="rail-foot"><span class="avatar">管</span><span><b>管理员</b><small>私有工作区</small></span><button id="logout" class="rail-logout">退出</button></div>
+    </aside>
+    <main class="workspace">
+      <header class="top"><div><span class="crumb">工作室</span><span class="slash">/</span><b id="crumb"></b></div><span id="today"></span></header>
+      <div class="pages">
+        <div class="heading"><div><h1 id="page-title">设备概览</h1><p id="page-description"></p></div><button type="button" id="refresh" class="subtle">刷新数据</button></div>
+        <p id="page-status" class="form-status" role="status"></p>
+        <section id="overview" class="page">
+          <div class="metrics"><div><span>已配对设备</span><strong id="device-count">—</strong></div><div><span>养成存档</span><strong id="save-count">—</strong></div><div><span>未领取礼盒</span><strong id="gift-count">—</strong></div></div>
+          <div class="overview-grid">
+            <article class="card device-list"><div class="card-title"><h2>设备列表</h2></div><div id="device-list"></div></article>
+            <div><article class="pet-profile"><div class="profile-copy"><span class="profile-label">养成档案</span><h2 id="profile-title">选择设备</h2><p id="profile-note"></p><button type="button" class="light" id="profile-edit" hidden>编辑设备</button></div><span class="pet-halo" aria-hidden="true"></span><img src="/assets/memory/xuegao.webp" alt="雪糕" class="pet-photo"></article>
+              <div class="card" id="growth-details"></div>
+            </div>
+          </div>
+          <article class="card" id="appearance-card" hidden><div class="card-title"><div><h2>显示外观</h2><p>保存后，桌宠会在下次同步时收到指令。</p></div></div><form id="appearance-form" class="toolbar"><label>外观模式<select name="mode"><option value="auto">随成长自动显示</option><option value="kitten">固定幼年期</option><option value="youth">固定青年期</option><option value="adult">固定成年期</option></select></label><button class="primary">保存外观</button></form></article>
+        </section>
+        <section id="gifts" class="page" hidden>
+          <div class="two-cols"><article class="card"><div class="card-title"><h2>创建礼盒</h2></div>
+            <form id="gift-form" class="stack"><label>投递到<select name="target" required></select></label><label>礼盒标题<input name="title" maxlength="128" required></label><label>雪糕的留言<textarea name="message" maxlength="4000" rows="3"></textarea></label>
+              <label>发送时间<select name="timing"><option value="now">立即送达</option><option value="schedule">定时送达</option></select></label><label id="schedule-row" hidden>本地送达时间<input type="datetime-local" name="due"></label>
+              <div><div class="inline-title"><b>奖励明细</b><button type="button" class="text" id="add-reward">添加物品</button></div><div id="reward-rows"></div></div>
+              <div class="actions"><button class="primary" id="send-gift">投递礼盒</button><button class="subtle" type="button" id="preview-gift">选择预演设备</button></div>
+            </form></article>
+            <article class="card"><div class="card-title"><h2>设备礼盒</h2></div><label>查看设备<select id="gifts-device"></select></label><div id="gift-history" class="records"></div></article>
+          </div>
+        </section>
+        <section id="studio" class="page studio" hidden>
+          <div class="studio-bar"><span id="draft-state">正在读取草稿</span><div class="actions"><button class="subtle" id="save-draft">保存草稿</button><button class="primary" id="publish">发布到回忆站</button></div></div>
+          <div class="studio-mobile-tabs" aria-label="手机工作区"><button type="button" data-mobile-view="edit" aria-pressed="true">编辑草稿</button><button type="button" data-mobile-view="preview" aria-pressed="false">查看预览</button></div>
+          <div class="studio-grid"><article class="card edit-card"><div class="card-title"><h2>内容编辑</h2></div><div id="editor"></div></article>
+            <article class="card preview-card"><div class="card-title"><h2>实时预览</h2><div class="segmented" aria-label="预览尺寸"><button data-size="desktop" aria-pressed="true">桌面</button><button data-size="phone" aria-pressed="false">手机</button></div></div>
+              <label class="preview-route">预览页面<select id="preview-route"><option value="/preview">回忆站首页</option><option value="/preview/timeline">月度成长轨迹</option><option value="/preview/keepsakes">回忆珍藏</option></select></label>
+              <div class="preview-surface"><iframe id="preview" title="回忆站草稿预览"></iframe></div></article></div>
+        </section>
+        <section id="audit" class="page" hidden><article class="card"><div class="card-title"><h2>管理员操作记录</h2></div>
+          <form id="audit-form" class="toolbar"><label>目标设备<select name="device"></select></label><label>操作类型<select name="action"><option value="">全部操作</option><option value="appearance">外观指令</option><option value="deliver_gift">礼盒投递</option><option value="inherit">存档继承</option><option value="profile">设备档案</option><option value="adjust">养成维护</option></select></label><button class="subtle">筛选</button></form><div class="records" id="audit-rows"></div></article>
+        </section>
+        <section id="simulation" class="page" hidden>
+          <div class="studio-bar"><b>本地独立模拟</b><span>所有操作仅在本页内存中演示，刷新后清空。</span></div>
+          <div class="two-cols"><article class="card"><div class="card-title"><h2>模拟设备</h2></div><div id="sim-devices"></div><div id="sim-state"></div></article>
+          <article class="card"><div class="card-title"><h2>预演操作</h2></div><div class="stack">
+            <div class="actions"><button class="subtle" id="sim-adopt">打开猫包</button><button class="subtle" id="sim-score">模拟摸头 +1</button></div>
+            <label>当前设备外观<select id="sim-mode"><option value="auto">随成长自动显示</option><option value="kitten">幼年期</option><option value="youth">青年期</option><option value="adult">成年期</option></select></label><button class="subtle" id="sim-appearance">应用模拟外观</button>
+            <label>礼盒接收设备<select id="sim-target"><option value="0">模拟设备 A</option><option value="1">模拟设备 B</option></select></label>
+            <div class="actions"><button class="primary" id="sim-send">投递模拟礼盒</button><button class="subtle" id="sim-claim">领取当前设备礼盒</button></div>
+          </div></article></div></section>
+        <section id="settings" class="page" hidden><div class="two-cols">
+          <article class="card"><div class="card-title"><h2>回忆站通行暗号</h2></div><form id="codes-form" class="stack"><label>通行角色<select name="role"><option value="visitor">访客</option><option value="preview">自检预览</option></select></label><label>新暗号<input name="passphrase" type="password" minlength="8" maxlength="128" autocomplete="new-password" required></label><label>再次输入暗号<input name="confirm" type="password" minlength="8" maxlength="128" autocomplete="new-password" required></label><p class="hint">更换后，该角色已登录的回忆站会话需要重新验证。</p><button class="primary">更换暗号</button></form></article>
+          <article class="card"><div class="card-title"><h2>通知渠道</h2></div><div id="channels"></div></article>
+          <article class="card"><div class="card-title"><h2>换机继承</h2></div><form id="inherit-form" class="stack"><label>来源设备<select name="source" required></select></label><label>接收设备<select name="target" required></select></label><label class="check"><input type="checkbox" name="overwrite">确认允许覆盖接收设备的现有养成存档</label><button class="subtle">创建继承指令</button></form></article>
+          <article class="card"><div class="card-title"><h2>养成维护</h2></div><form id="adjust-form" class="stack"><label>目标设备<select name="target" required></select></label><label>操作<select name="action"><option value="grant">补发亲密度</option><option value="previewLevel">预演指定等级</option><option value="previewReset">重置预演存档</option></select></label><label id="points-row">补发分数<input name="points" type="number" min="1" max="816" value="1"></label><label id="level-row" hidden>预演等级<select name="level"><option>0</option><option>3</option><option>5</option><option>7</option></select></label><p class="hint">指令将在客户端接入 W09 并确认后生效。</p><button class="subtle">创建维护指令</button></form></article>
+          <article class="card"><div class="card-title"><h2>来信回执</h2></div><p class="hint">仅显示访客主动选择「告诉主人」的回执。</p><div id="letter-receipts" class="records"></div></article>
+          <article class="card"><div class="card-title"><h2>Lv.7 专属对话</h2><span class="tag">待开放</span></div><p>已预留等级校验入口，真实模型对话暂未启用。</p></article>
+        </div></section>
+      </div>
+    </main>
+  </div>
+  <dialog id="device-dialog"><form id="device-form" class="stack"><div class="card-title"><h2>编辑设备</h2><button class="text" type="button" data-close>关闭</button></div><label>设备名称<input name="name" maxlength="80" required></label><label>设备角色<select name="role"><option value="visitor">正式设备</option><option value="preview">预演设备</option></select></label><label class="check"><input type="checkbox" name="primary">主关注设备</label><button class="primary">保存设备</button></form></dialog>
+  <dialog id="confirm-dialog"><form method="dialog" class="stack"><h2 id="confirm-title">确认操作</h2><p id="confirm-message"></p><div class="actions"><button class="subtle" value="cancel" autofocus>取消</button><button class="primary" value="confirm">确认</button></div></form></dialog>
+{% endif %}
+</body></html>

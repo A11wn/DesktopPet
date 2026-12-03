@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-03",
+  "recorded_at": "2026-12-03T05:44:27.774259+08:00",
+  "configuration": "Xcode Release",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "codesign_verification": "codesign --verify --deep --strict: exit 0",
+  "normal_bundle": "/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app",
+  "normal_executable_sha256": "3a97479e741e28cfba5ab56b8d2d65b0461c0fa938eb6e7d22e0fcff889f212f",
+  "source_sha256": {
+    "client/DesktopPet.xcodeproj/project.pbxproj": "edced87c9cbe67719a6cd0d0c51e1cd540ec60589a97f66ddb23e2e5363e4c9c",
+    "client/Scripts/build-local.sh": "b37d2fafe2df98cfad913bd46c843d8bbf78564b5b55de63a4d3f7ddb404ad42",
+    "client/Scripts/prepare-behavior-smoke.sh": "b880f8b332a20ed1333aeb558f5902199fdd4dbd9f396181ecfff1c4641f1593",
+    "client/Scripts/prepare-interaction.sh": "965aab4e2175d93bebf1de12890156e76e2550da53d15f7869b3115ab27c45a4",
+    "client/Scripts/prepare-lifecycle-smoke.sh": "fc022301357a226d188ae2b2e52d3a50c431c7f4ac2c1c4caa247a248a51cbc0",
+    "client/Scripts/prepare-smoke.sh": "4265c6f63b5bb3beeb79d4361d7b24c0600ecd0aed70843389f5e5866d86516f",
+    "client/Scripts/test.sh": "e9b9dd667b04da7e11b720b7ba652453bfcb488ff7b8376393a2a9e36023cebb",
+    "client/Sources/AnimationCatalog.swift": "e2f0b7f95889b516cf4a12012c1bfabc3ee1d07636f10e6192daa3095475c337",
+    "client/Sources/AnimationPlaybackProfile.swift": "99f79b8ad1ca71a8b20a71cd8a1c1e4133a03a66aa3c3c22b03f549b5ed5d23b",
+    "client/Sources/AppDelegate.swift": "729a77ee73396a4e3991d7dbca7dfed958a6bd93e4c3527686439cd4cf166569",
+    "client/Sources/BehaviorRuntimeCheck.swift": "880f8cc326202601b2fd59838898d666522594807c58fd6f6a8fb3f5d85d79a4",
+    "client/Sources/DesktopPetController.swift": "44f33d3941611455056d5458a5b42a7b8a775ed7727f730577a09126518ce5b0",
+    "client/Sources/LifecycleRuntimeCheck.swift": "7fb34cfdaad737ec3e5864f139a575ee1df67254b2c50655a571907c6e71d56e",
+    "client/Sources/PetBehavior.swift": "6e7e71c24dee5022a1e36f659bc800ef9ef9effb466fd7781c10cb777f512303",
+    "client/Sources/PetBehaviorController.swift": "22255dca94d4a5e1091120da3032b393e84cd29c95171418b0ccb156ac328a7c",
+    "client/Sources/PetInteractionOverlay.swift": "e4ef546a801642cbe06c06a4e4f3424dfb96967d16b5c926fc462d7abd7acdea",
+    "client/Sources/PetLifecycle.swift": "156bdfb24120c87c4b414a884b5eeb9b8989391d8405f39d19ca6061c5c67cbb",
+    "client/Sources/PetLifecycleController.swift": "835f8de52d9faa523f11410a8462af4c4085a3251b963d81d332defefb088249",
+    "client/Sources/PetLifecycleStore.swift": "57b424a9494f6685aec26e21158f91755f8b6bcdc04a15ec0b2cbff49b8fb028",
+    "client/Sources/PetVideoView.swift": "9d250dbd982c68fdd7a4c35765e078a5bb554f8b89bd1a2910d5c51d0d88d184",
+    "client/Sources/WindowPlacement.swift": "d946ed7e47fdce0e6dd66f8df0993e379e98abbe0c3413921dc67bec028e421d",
+    "client/Sources/main.swift": "4387d90c54d5feee6cc7344bd07905b8c707cc0fd782d1adb2f845d8a5204161",
+    "client/Tests/Behavior/main.swift": "74c0d7d944b62d105bdee43805eb924d9d460bb129c4357a46fd66738c190538",
+    "client/Tests/Lifecycle/main.swift": "df1f087f5533757d53d91a31d29e57572bab407425852a7472f890b147b41078",
+    "client/Tests/main.swift": "f1d23ab18f68210baa2fe82b09c72ad29bf3680a47c4061a3ff2fba1fc77a425"
+  },
+  "evidence_sha256": {
+    "unit-tests.log": "057794ecbd58d93303cd934234adb112f8d3f13515832b85998f831bc8237ced",
+    "xcode-build.log": "8f36a6813b6c8ee6000474d789ae63d9f4f185bfdfc248f5f325078ac180bd2c",
+    "behavior-runtime.json": "b1894c6f385645713e7302c8854cd2caf591dd910b0e206c06bb58684fa9fd71",
+    "lifecycle-runtime.json": "d15e68cbbd8d3485b7bac6c420b3fda3e830ccb35a2a01b82788324533429898",
+    "window-runtime.json": "bc60d6f06e17ff2dbd3905561d93bf6e19744cf7ca0f1598d4160c5278a66777",
+    "hover-controls.json": "7782b3b4e2215dcf565cd8688d8b768d26726531c61ad2d3694241f19e33ed6a",
+    "hover-controls.png": "12bb2369d51b8dbb7cdb20c038d0b963e67f20b556a5095706f335635befa664",
+    "animation-profile-notes.md": "afbc96ba740dda3cfea8e36667ff5a03bde39b9010d558555d3441b8d65e6ece",
+    "interaction-scale-comparison.png": "c854cb0abf303636f1e9b58ec6f5669c623297de49ee7c007ab1e6ece9674e6a",
+    "sleep-segments.png": "8be422bd737ce6039fa4017b58a0882f7e8d02a323345efc4989cf45b697d453"
+  },
+  "test_counts": {
+    "geometry_and_hit_testing": 20,
+    "lifecycle_and_persistence": 96,
+    "behavior_capabilities_and_movement": 223,
+    "asset_tests": 4,
+    "behavior_native": 167,
+    "lifecycle_native": 54,
+    "window_native": 20
+  },
+  "total_checks_passed": 584,
+  "normal_launch_observation": {
+    "method": "Finder launched final Release app after old app exited; native AX and screenshot showed kitten window",
+    "accessibility_label": "雪糕，可以按住拖动",
+    "existing_lifecycle_save": {
+      "schemaVersion": 1,
+      "state": {
+        "actualStage": "kitten",
+        "adoption": "adopted",
+        "appearanceMode": "automatic",
+        "appearanceRevision": -1,
+        "highestUnlockedLevel": 1,
+        "intimacy": 1
+      }
+    },
+    "user_save_reset": false
+  },
+  "scope_notes": [
+    "Native regression windows are invisible from creation and use isolated UUID temporary saves.",
+    "Mouse tests use in-process NSEvents; sustained lift uses app callbacks; hover uses injected pointer positions through real controller hit testing and clocks.",
+    "Normal final app startup was observed directly. Automated restart cases rebuild controllers and reload files, not OS processes.",
+    "UI render uses native NSView.cacheDisplay; source S03 frame composited inside offscreen view. System more-menu popup not captured.",
+    "Original accepted movies and hashes unchanged; playback geometry/segment overrides are separate.",
+    "Human T15 animation feel, longer residence and expanded monitor/Spaces tests remain T28.",
+    "T16 daily scores, four care stats, persistent energy formulas and rewards remain pending; behavior callbacks and exhaustion response provided.",
+    "Backend authentication/sync/chat, memory website URL and wardrobe are not implemented by T15."
+  ]
+}

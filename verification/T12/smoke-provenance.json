@@ -1,0 +1,22 @@
+{
+  "source": "Xcode Debug build",
+  "note": "Test bundle is re-signed with a separate identifier. Executable code sections match for every architecture; signature bytes may differ.",
+  "code_sections": [
+    {
+      "file": "DesktopPet",
+      "text_sha256_by_cpu": {
+        "16777223": "96b46ad08ca62ac350314ffdf3417d8e1ab738288b0d41580d68855ed1de507e",
+        "16777228": "42f7bd5120f39d8fc6efd8a2325c2d64a0c6be8188af66f03dc9a8dd6d5f31c7"
+      },
+      "matches": true
+    },
+    {
+      "file": "DesktopPet.debug.dylib",
+      "text_sha256_by_cpu": {
+        "16777223": "902db20bd74a5890b0614263503597b5f1b809bb5ec3502781bf377bd227842c",
+        "16777228": "8d15eae40cd946249304839aa69f8661fabd32796ed5e7886dab1b5c086f9a75"
+      },
+      "matches": true
+    }
+  ]
+}

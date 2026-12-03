@@ -1,0 +1,21 @@
+{
+  "asset_count" : 28,
+  "checks" : {
+    "completed_idle_repeat" : true,
+    "desktop_level_restored" : true,
+    "hide_pauses_video" : true,
+    "no_player_error" : true,
+    "nonactivating_window" : true,
+    "opaque_body_is_hittable" : true,
+    "pause" : true,
+    "pin_switch" : true,
+    "show_restores_window" : true,
+    "transparent_corners_pass_through" : true,
+    "video_ready" : true
+  },
+  "completed_loops" : 1,
+  "desktop_window_level" : -2147483602,
+  "duration_seconds" : 5.2608170509338379,
+  "passed" : true,
+  "scope" : "T13 foundation smoke check; not manual drag, spaces, fullscreen or T15 transition acceptance"
+}

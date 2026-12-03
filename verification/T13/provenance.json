@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03",
+  "configuration": "Xcode Release",
+  "normal_bundle": "/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app",
+  "runtime_bundle": "/Users/allwn/Desktop/DesktopPet/client/.build/DesktopPetSmoke.app",
+  "executable_text_sha256_by_cpu": {
+    "16777223": "909ea8a566f8479dfd0d5195d2da0a8f37810927474f956429073405210f0d85",
+    "16777228": "e0cad12d4c6eff844275ef20531065e845b1146a69620d49f7fe89ad2c41efad"
+  },
+  "runtime_code_matches_release": true,
+  "source_sha256": {
+    "client/Sources/AnimationCatalog.swift": "686cc88c2a262a8b221870885d47627991acc48df2e8ef504c7feff9df1ab4cf",
+    "client/Sources/AppDelegate.swift": "724411be6a7ca7bd9662e7867ded61ac86950c152511778dcffc2bb525194af1",
+    "client/Sources/DesktopPetController.swift": "99e7d1ebf28ffd1693a42669b808d928c02def0f6890013c0f8a3d8adec66aea",
+    "client/Sources/PetVideoView.swift": "fe028ccd0d7af55a66fae4cfeb2feb8f7042d74e0e1ff25dacf768b05f1c99b9",
+    "client/Sources/WindowPlacement.swift": "b173102e4965347a3405673bf244a9857915bfb690ad1f3508702e3c83e49f00",
+    "client/Sources/main.swift": "4387d90c54d5feee6cc7344bd07905b8c707cc0fd782d1adb2f845d8a5204161"
+  },
+  "final_runtime_checks_passed": 20,
+  "unit_and_asset_checks_passed": 19,
+  "user_drag_acceptance": "能正常拖动并停住",
+  "final_process_observation": {
+    "method": "Activity Monitor accessibility UI after attempted duplicate launch and test cleanup",
+    "visible_rows_matching_雪糕": 1,
+    "process_name": "雪糕",
+    "pid": 44017,
+    "test_processes_remaining": 0
+  },
+  "limitations": [
+    "Single physical display; actual monitor unplug and mixed-DPI dragging not performed.",
+    "180-second soak is a short stability sample; longer residency remains in T28.",
+    "Spaces configurations beyond desktop/Finder fullscreen remain in T28."
+  ]
+}

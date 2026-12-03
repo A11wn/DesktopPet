@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "decision_round": 21,
+  "status": "user_accepted",
+  "scope": "Current S01-S28 transparent video asset delivery and visual acceptance (T10/T11)",
+  "user_statements": [
+    "我看了一遍这些出画我可以接受（通过）。其次动作之间不需要连续性，就比如说，用户点了ui按钮，她就换成对应动画就行了",
+    "只有摸头和拎起来和原始动作能写姐自然就行"
+  ],
+  "accepted_boundary_findings": [
+    "S14",
+    "S16",
+    "S17",
+    "S19",
+    "S26"
+  ],
+  "transition_policy": {
+    "default": "UI action directly switches to the corresponding animation; cross-action continuity is not required except the following interactions.",
+    "natural_bidirectional_transitions": [
+      {
+        "stage": "幼年期",
+        "idle": "S03",
+        "pet": "S05",
+        "lift": "S06"
+      },
+      {
+        "stage": "青年期",
+        "idle": "S11",
+        "pet": "S13",
+        "lift": "S14"
+      },
+      {
+        "stage": "成年期",
+        "idle": "S20",
+        "pet": "S22",
+        "lift": "S23"
+      }
+    ],
+    "base_action_interpretation": "原始动作按平时待机动画记录",
+    "implementation_status": "requirements_recorded; production client not started",
+    "single_clip_loop_seam_status": "Not certified by this visual acceptance; does not change the single-play/loop purpose of each action."
+  },
+  "geometry_evidence": "Keep reference/provisional measured-data flags; visual acceptance is not proof of zero-jump alignment.",
+  "shots": [
+    {
+      "shot": "S01",
+      "file": "S01.mov",
+      "output_sha256": "a4f75e71113eab2f8f088e6172ffb6e7d469ade74841189f056183257ab04695",
+      "input_sha256": "a1c753db5420f2bffe784c0eae1b302e19ba35c7801a2a3967121c515b252d62"
+    },
+    {
+      "shot": "S02",
+      "file": "S02.mov",
+      "output_sha256": "7c9be171f237c32d8ab71ffe3df0775e12ba719577d70b8910e3a8ddcb32bfb0",
+      "input_sha256": "196a410a3c80216cbed7d6670db89c49d948782ad87eca2d349ffc6039dd9c52"
+    },
+    {
+      "shot": "S03",
+      "file": "S03.mov",
+      "output_sha256": "b9a15f160f827a3609562b1f917abcd82a062351610d1cd7a2d484562dae32b7",
+      "input_sha256": "ad4c7ef2d3bf17a16e52664fe2b5eb1bcbc0036ceffb0dfdb7e374c0bd8ef0cb"
+    },
+    {
+      "shot": "S04",
+      "file": "S04.mov",
+      "output_sha256": "c3d3d59a4188ca09ad470a80068eaf49474835f1b10b0b7332c0e11ed122b4a4",
+      "input_sha256": "088c4ae30dae81f97d3451cb9f025d5e6bba1972a5d9fcd2a5d39bc58c3304f1"
+    },
+    {
+      "shot": "S05",
+      "file": "S05.mov",
+      "output_sha256": "e7a8638661a255d779389d08fce56ccd9a089fa61f5699b4bc1ff230a4a836c7",
+      "input_sha256": "5ef4358c6253ba897e90187756f11a13927580f2c1aa66c904bfadbd85d0a7a2"
+    },
+    {
+      "shot": "S06",
+      "file": "S06.mov",
+      "output_sha256": "f55549019ce36d11cc863c6ab77395260cccd6485f531ade48239da40c699f5a",
+      "input_sha256": "dfe97bb52c9f67337f13e3a8dd8804b1a9481f69d60eb08f6b0065e6c7bda4a5"
+    },
+    {
+      "shot": "S07",
+      "file": "S07.mov",
+      "output_sha256": "44a1b17fccc7d2369f82f5e1858880ce92cf72b54ff9f90442e64306ecf80082",
+      "input_sha256": "52956a48cd7c1a363422ead0783b47a14813a1337531144ab13b2ab34d575774"
+    },
+    {
+      "shot": "S08",
+      "file": "S08.mov",
+      "output_sha256": "477dafbd1757dc9273530979856f1c0943882ab9e7447f3cc211084833509f2a",
+      "input_sha256": "5b94b16824f73d1a638fa5d7fd968eefa653ce265434382ab560ecb789492188"
+    },
+    {
+      "shot": "S09",
+      "file": "S09.mov",
+      "output_sha256": "bee41e10457c0355a95fee162d8ea1c8a76d8e6fee6d59a3261efc7b85f3c6b3",
+      "input_sha256": "cc501a2b2819ec9e27cf90a3e0102a85f3e3b57c7df617469899deda202bb6cb"
+    },
+    {
+      "shot": "S10",
+      "file": "S10.mov",
+      "output_sha256": "3eefeae226b349c33c23219eae974dc5d538c6aa175fa7591a602abdbb4360a6",
+      "input_sha256": "471f0fef84d029df8398942d9ce0d7021e15889e0408ac5a373a834e41ec5ca6"
+    },
+    {
+      "shot": "S11",
+      "file": "S11.mov",
+      "output_sha256": "2ce0deb069b660f01951fedefcddfcb6975f52dbfb2823421ede585192dedfd3",
+      "input_sha256": "f1825877871af017afa63c584641ed33a8edff59dc526505f73a90fd12b6d0ae"
+    },
+    {
+      "shot": "S12",
+      "file": "S12.mov",
+      "output_sha256": "a1919ce37d9c0496e4a6a36f239c7e7e885a6b858c830e13136ee28cbc0d22ca",
+      "input_sha256": "b2ee039521aef79ac236af0e750c537207a43f7aaa143d4fc777fd4e1fa5d3d7"
+    },
+    {
+      "shot": "S13",
+      "file": "S13.mov",
+      "output_sha256": "bb8e012b266bda82a897dc4c63339a00cabb69971d11adaa7754b5625a4a728c",
+      "input_sha256": "3cf3648782ffad382f27d491947e74e97061976e80969e9153bdd55599abea47"
+    },
+    {
+      "shot": "S14",
+      "file": "S14.mov",
+      "output_sha256": "9fee9277960b111f0e2fdd0d0c9bf4e85379ec9ac4ee2a339f8070d6b7df9796",
+      "input_sha256": "f6ee11d2554a882ba4ca91805aedb1e06ff24a2d6b96b12cb37a109948cfdad6"
+    },
+    {
+      "shot": "S15",
+      "file": "S15.mov",
+      "output_sha256": "26df8ae0224e64ef7d071de5ffc84cebb7add748573b085d29b39bab18f68109",
+      "input_sha256": "79f789ac14cd9197230ccded6c29e424b482ba409b386ecdabb0872e67569877"
+    },
+    {
+      "shot": "S16",
+      "file": "S16.mov",
+      "output_sha256": "9a2ebd85a8e9b5989fde6a4a2cef13c0771941c33de2de9c1a21e8c49e9adcc6",
+      "input_sha256": "9259f71ba16f4095c9ac47ce0b228cb864eb5131a52475174d3fb1fbe597f6f6"
+    },
+    {
+      "shot": "S17",
+      "file": "S17.mov",
+      "output_sha256": "7fa30441a57f28d5810ed2f1d05f0026f6025ae551217cdb3c578346ba4379e4",
+      "input_sha256": "c442980a5c821dce22f019565b2f4010ae67f2275a5c7802c86980c6079bb2a2"
+    },
+    {
+      "shot": "S18",
+      "file": "S18.mov",
+      "output_sha256": "28512bd1cb34f210dd0db79827c8d06b308ea4165490663154cf6d7e0a763b9c",
+      "input_sha256": "69fa12aca68dbaaaadd99103ebfe6d3f5b14b36b49d15dbe3a9ef4dd72f54018"
+    },
+    {
+      "shot": "S19",
+      "file": "S19.mov",
+      "output_sha256": "d1abdbb82398a95bc231a25767293f6b50d07455d482ac32e4f369c3b5e29acb",
+      "input_sha256": "556474cffe094639ad89b26b500c99559549f0a83ada4918d794a9d21953d7d4"
+    },
+    {
+      "shot": "S20",
+      "file": "S20.mov",
+      "output_sha256": "6ebf8c92904eccc1a5e36282eb215deed34e7fde1b9c3974fb7680052baf4d82",
+      "input_sha256": "d04058a0fef5364aebf5885678defd84a0d85ba4c0f99215d4bd20b580ee8cd6"
+    },
+    {
+      "shot": "S21",
+      "file": "S21.mov",
+      "output_sha256": "300e354c8e36dfa79f8b485e2597ec5a5ab22c698bd20e6ec55e6fe927f86362",
+      "input_sha256": "5f5eea3973ff6bd17db28c6a95806fe19ded1d0d499d7298251b5da4c9d377dd"
+    },
+    {
+      "shot": "S22",
+      "file": "S22.mov",
+      "output_sha256": "cbbb2c2f8f4d7ebeb54b00bd308554d574459ff6a7dc973b3edc5616639b4449",
+      "input_sha256": "9986f4b263a5961321872d82a3a378011d7456f849fbcda068e1bd76e11cbe1e"
+    },
+    {
+      "shot": "S23",
+      "file": "S23.mov",
+      "output_sha256": "373af41e3d709d2ea7f1f07f68e137776f34df6fad54db6eb18c8707a60240a4",
+      "input_sha256": "39582a93f1a325978e46b43bff4be4b8b6303aef726cf7832a0d547a44d76bee"
+    },
+    {
+      "shot": "S24",
+      "file": "S24.mov",
+      "output_sha256": "f2738e143e2d5b3eedbaf3b66a4aeab61b796a76779bab45a893ac25c2720a05",
+      "input_sha256": "8acb6ccb342a63b491b8702ab598169c7bf956701735fa2dc4046b4a8a5cefc4"
+    },
+    {
+      "shot": "S25",
+      "file": "S25.mov",
+      "output_sha256": "26eeac3bdbf6e635a44cc276080482ae2db3399638389002ae403a125ad9fd28",
+      "input_sha256": "5ba2fe74c42a50c224cfbe09627d028cd53d296c4db59c665b891370d73adaf4"
+    },
+    {
+      "shot": "S26",
+      "file": "S26.mov",
+      "output_sha256": "50c3163f73496149523ee506f25133eca9d51c4106dbd7a76dbf907f4cde3d64",
+      "input_sha256": "99ad2b34bcfdde89e38571c8700073f7b47221d5cce0721737681840233bb6d6"
+    },
+    {
+      "shot": "S27",
+      "file": "S27.mov",
+      "output_sha256": "d1d02f2e6b8f7ced7e2aae132ab9fffac923ec625f734129377f8cd6d9370f36",
+      "input_sha256": "32f6b39fe427de3f52644a5f3246122c8ebc202565c02e4d4f718111ed132247"
+    },
+    {
+      "shot": "S28",
+      "file": "S28.mov",
+      "output_sha256": "4bd7d23bf081b6c63edef9a68d1666ec7c5bb58cc57a4a523f5e395bd798c395",
+      "input_sha256": "708ba0e66f5eb0ad4b2f935f395d78b8e17e5fc2913f80e0d4ea63089c37e0eb"
+    }
+  ]
+}

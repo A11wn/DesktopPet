@@ -1,0 +1,64 @@
+{
+  "recorded_at": "2026-12-03T06:31:17+08:00",
+  "configuration": "Release",
+  "architectures": [
+    "x86_64",
+    "arm64"
+  ],
+  "codesign_verify": "passed",
+  "executable_sha256": "fe47f52b94e7f6f4bf4610edcfedc6fca2d3149498745606fa78463008436996",
+  "source_sha256": {
+    "client/Sources/AnimationCatalog.swift": "e2f0b7f95889b516cf4a12012c1bfabc3ee1d07636f10e6192daa3095475c337",
+    "client/Sources/AnimationPlaybackProfile.swift": "99f79b8ad1ca71a8b20a71cd8a1c1e4133a03a66aa3c3c22b03f549b5ed5d23b",
+    "client/Sources/AppDelegate.swift": "32134114361aa1751f2ce18f0164f56fbfcf7d353aa0a6ba7874b72578a6e598",
+    "client/Sources/BehaviorRuntimeCheck.swift": "f1e87d518593efebb436226c4980d53919b5087d93a449d3486dca37df9a9c4d",
+    "client/Sources/DesktopPetController.swift": "c23122abca8b3489636159e317d60a1468d56daa59e1f8ac81e14d6983c9a929",
+    "client/Sources/LifecycleRuntimeCheck.swift": "047377efe36787fa14ea8da94ba47aaa664ee23342cae6d1f8ebe8c460bf4d52",
+    "client/Sources/PetBehavior.swift": "5a037d9e236d193a81562795ab93ddd99ee7db2650fe2c07a5115afc8a8052d4",
+    "client/Sources/PetBehaviorController.swift": "6de01af9dffdb0c01a2f48f0847243c48663789d44267775a7dc4343c721dfb9",
+    "client/Sources/PetInteractionOverlay.swift": "3d3dac838be48b624ec9d610044fcb32f6df2d2726e8b5bfc7dba0e01d66d8a9",
+    "client/Sources/PetLifecycle.swift": "3833fd47c4183b45da974745bfb257dedf910ab39936f71398fdece02ab1f025",
+    "client/Sources/PetLifecycleController.swift": "e810cea52587b4a6c0e3e56b96bb19fe58914029b7831e89db81c83292adf4d5",
+    "client/Sources/PetLifecycleStore.swift": "293789dd0acf34a6d29107751162cffc1dc193454bac20c3127d2efb6b088584",
+    "client/Sources/PetSync.swift": "1d468230912f2e389f89ce54ca4e6be281c3b6985c0b79bc0cfbaa3e16393c6a",
+    "client/Sources/PetVideoView.swift": "9d250dbd982c68fdd7a4c35765e078a5bb554f8b89bd1a2910d5c51d0d88d184",
+    "client/Sources/WindowPlacement.swift": "d946ed7e47fdce0e6dd66f8df0993e379e98abbe0c3413921dc67bec028e421d",
+    "client/Sources/main.swift": "4387d90c54d5feee6cc7344bd07905b8c707cc0fd782d1adb2f845d8a5204161"
+  },
+  "test_source_sha256": {
+    "client/Tests/Behavior/main.swift": "74c0d7d944b62d105bdee43805eb924d9d460bb129c4357a46fd66738c190538",
+    "client/Tests/Care/main.swift": "5b91952753fd3ccbe82296e440bf32b1e27d56117d7a7bc0694193d185d09588",
+    "client/Tests/Lifecycle/main.swift": "75c01b6b5067c2d509d6c5d560606f2d2e185f356ccc13e5b351a68c8401c5b1",
+    "client/Tests/main.swift": "f1d23ab18f68210baa2fe82b09c72ad29bf3680a47c4061a3ff2fba1fc77a425"
+  },
+  "evidence_sha256": {
+    "README.md": "068c8ef71ab611cd6e5e37f5cb0298146f046373fa2d670f437fb40b22175b8f",
+    "affinity-controls.png": "7c63d7e1123b2e9c41612f1ca2e7ec49bb341fbc719c779ffeed4ea19df3a5b6",
+    "affinity-gain.png": "27cd1020a9e522b8c3cd6fec3c2fb0a2a4b36d1e1f3830800d291bbdba54b8a7",
+    "behavior-runtime.json": "b7ccb51b2d0fd7493482771a73123697adfccd025d0fb44129bd75f31f0141f5",
+    "lifecycle-runtime.json": "df3d30bdc0b789af796aa5ffc451a20935e389d084f1349d2d7d2d110f48abfb",
+    "unit-tests.log": "256cf9bf131c7f49c35ec25dabab02970f4a2248eef10db9c6b040dcf54b4da8",
+    "window-runtime.json": "2beb48a6c437a59fb4aba61dc43394d63fa107de430b9881596d8243d8dd7ba6",
+    "xcode-build.log": "549fcac626843b2ca8bdcc7d3b684ee606f9cee064c465a22529a9cb7b2cc256"
+  },
+  "test_counts": {
+    "geometry": 20,
+    "lifecycle_persistence": 144,
+    "behavior": 223,
+    "care_migration_and_sync": 121,
+    "assets": 4,
+    "behavior_native": 249,
+    "lifecycle_native": 58,
+    "window_native": 20
+  },
+  "total_checks_passed": 839,
+  "normal_launch": {
+    "observed_accessible_desktop_pet_after_restart": true,
+    "observed_initial_save_schema": 2,
+    "reloaded_save_schema": 3,
+    "intimacy_at_upgrade": 4,
+    "head_pat_count_at_upgrade": 3,
+    "keychain_device_identifier_same_after_process_restart": true
+  },
+  "sync_verification": "URLSession mock transport; live server and multi-Mac integration remain W09/W10."
+}

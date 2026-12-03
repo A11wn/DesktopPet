@@ -1,0 +1,36 @@
+{
+  "asset_count" : 28,
+  "checks" : {
+    "active_session_resumes" : true,
+    "completed_idle_repeat" : true,
+    "desktop_level_restored" : true,
+    "desktop_spaces_policy" : true,
+    "full_wake_resumes" : true,
+    "hide_pauses_video" : true,
+    "inactive_session_pauses" : true,
+    "no_player_error" : true,
+    "nonactivating_window" : true,
+    "opaque_body_is_hittable" : true,
+    "partial_wake_stays_paused" : true,
+    "pause" : true,
+    "pin_does_not_unhide" : true,
+    "pin_switch" : true,
+    "pinned_fullscreen_policy" : true,
+    "show_preserves_manual_pause" : true,
+    "show_restores_window" : true,
+    "transparent_corners_pass_through" : true,
+    "video_ready" : true,
+    "wake_preserves_manual_pause" : true
+  },
+  "completed_loops" : 1,
+  "desktop_window_level" : -2147483602,
+  "duration_seconds" : 10.009055018424988,
+  "passed" : true,
+  "resources" : {
+    "average_cpu_percent_one_core" : 4.130500715312051,
+    "baseline_peak_rss_bytes" : 88244224,
+    "cpu_sample_seconds" : 5.0087389945983887,
+    "peak_rss_bytes" : 88571904
+  },
+  "scope" : "T13 native runtime and notification regression checks. Spaces flags are configuration checks; physical drag and fullscreen are recorded separately. No T15 animation transition acceptance."
+}

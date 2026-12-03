@@ -1,0 +1,1735 @@
+{
+  "scope" : "Read-only source inventory; current input hashes, no assertions about alpha/playback.",
+  "shots" : [
+    {
+      "green_bytes" : 3167692,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T05_1_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 4.0855487528344669,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 4.0419999999999998
+      },
+      "green_sha256" : "a1c753db5420f2bffe784c0eae1b302e19ba35c7801a2a3967121c515b252d62",
+      "name" : "猫包轻晃",
+      "old_source_sha256" : "8d1b23022bace6205663af5df03d904fff2d88962d0641d6333a5b82c07dda1f",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 3181684,
+      "original_file" : "animations(T05-T09)/T05/T05_1.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 4.0625487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 4.0170000000000003
+      },
+      "original_sha256" : "8d1b23022bace6205663af5df03d904fff2d88962d0641d6333a5b82c07dda1f",
+      "reference_source_foot" : null,
+      "reference_source_scale_to_points" : null,
+      "shot" : "S01",
+      "stage" : "开场"
+    },
+    {
+      "green_bytes" : 5035954,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T05_2_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 8.0785487528344664,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 8.0419999999999998
+      },
+      "green_sha256" : "196a410a3c80216cbed7d6670db89c49d948782ad87eca2d349ffc6039dd9c52",
+      "name" : "开门钻出",
+      "old_source_sha256" : "dfcba0ba3ff202caa8fa183a48838b9cf6204ff43f153a1dac25b6a4e7a0903b",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5019133,
+      "original_file" : "animations(T05-T09)/T05/T05_2.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 8.0625487528344664,
+        "has_alpha" : false,
+        "nominal_fps" : 23.974081039428711,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 8.0169999999999995
+      },
+      "original_sha256" : "dfcba0ba3ff202caa8fa183a48838b9cf6204ff43f153a1dac25b6a4e7a0903b",
+      "reference_source_foot" : null,
+      "reference_source_scale_to_points" : null,
+      "shot" : "S02",
+      "stage" : "开场"
+    },
+    {
+      "green_bytes" : 6702016,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_1_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "ad4c7ef2d3bf17a16e52664fe2b5eb1bcbc0036ceffb0dfdb7e374c0bd8ef0cb",
+      "name" : "待机眨眼呼吸",
+      "old_source_sha256" : "e51d0e449c93a3ee4610a9bb69763da1687e2cad97ca695c2c9d292c2b7b7cd3",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6615885,
+      "original_file" : "animations(T05-T09)/T06/T06_1.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "e51d0e449c93a3ee4610a9bb69763da1687e2cad97ca695c2c9d292c2b7b7cd3",
+      "reference_source_foot" : [
+        555,
+        742
+      ],
+      "reference_source_scale_to_points" : 0.13994169000000001,
+      "shot" : "S03",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 6093022,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_2_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "088c4ae30dae81f97d3451cb9f025d5e6bba1972a5d9fcd2a5d39bc58c3304f1",
+      "name" : "矮脚走动",
+      "old_source_sha256" : "58a35540ba247a5b7402092af0ae0d78a2e72a7486850eedb955a914a8325b94",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6253144,
+      "original_file" : "animations(T05-T09)/T06/T06_2.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "58a35540ba247a5b7402092af0ae0d78a2e72a7486850eedb955a914a8325b94",
+      "reference_source_foot" : [
+        710,
+        634
+      ],
+      "reference_source_scale_to_points" : 0.19009901000000001,
+      "shot" : "S04",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 7024709,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_3_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "5ef4358c6253ba897e90187756f11a13927580f2c1aa66c904bfadbd85d0a7a2",
+      "name" : "摸头享受",
+      "old_source_sha256" : "a1316bf58434e7b70a3512c6d1e809bf1d41fa1e62d928a7d586e06e12260dcf",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 7178292,
+      "original_file" : "animations(T05-T09)/T06/T06_3.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "a1316bf58434e7b70a3512c6d1e809bf1d41fa1e62d928a7d586e06e12260dcf",
+      "reference_source_foot" : [
+        513,
+        729
+      ],
+      "reference_source_scale_to_points" : 0.16053511500000001,
+      "shot" : "S05",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 896010,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_4_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "dfe97bb52c9f67337f13e3a8dd8804b1a9481f69d60eb08f6b0065e6c7bda4a5",
+      "name" : "拎起悬空",
+      "old_source_sha256" : "4b99bdec2b104dc58793fd3410b6e8cb36628491b612f01702ce32dab02baf52",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6245119,
+      "original_file" : "animations(T05-T09)/T06/T06_4.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "4b99bdec2b104dc58793fd3410b6e8cb36628491b612f01702ce32dab02baf52",
+      "reference_source_foot" : [
+        543,
+        731
+      ],
+      "reference_source_scale_to_points" : 0.25876010999999999,
+      "shot" : "S06",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 2021476,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_5_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545578231292518,
+        "has_alpha" : false,
+        "nominal_fps" : 24.119602203369141,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0166666666666666
+      },
+      "green_sha256" : "52956a48cd7c1a363422ead0783b47a14813a1337531144ab13b2ab34d575774",
+      "name" : "带碗吃粮",
+      "old_source_sha256" : "8ce53a7d77991ba42d5fb496fa817c7d4d7b2a142be5bf14fea9ee434971dc4f",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 8191857,
+      "original_file" : "animations(T05-T09)/T06/T06_5.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "8ce53a7d77991ba42d5fb496fa817c7d4d7b2a142be5bf14fea9ee434971dc4f",
+      "reference_source_foot" : [
+        488,
+        527
+      ],
+      "reference_source_scale_to_points" : 0.15789473500000001,
+      "shot" : "S07",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 1624610,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_6_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "5b94b16824f73d1a638fa5d7fd968eefa653ce265434382ab560ecb789492188",
+      "name" : "带碗喝水",
+      "old_source_sha256" : "d58bee804434f0ed85ae58e3fd7c8d20ac20cab21ff3b8e142517241a0a14a44",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 7335203,
+      "original_file" : "animations(T05-T09)/T06/T06_6.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "d58bee804434f0ed85ae58e3fd7c8d20ac20cab21ff3b8e142517241a0a14a44",
+      "reference_source_foot" : [
+        720,
+        669
+      ],
+      "reference_source_scale_to_points" : 0.13994169000000001,
+      "shot" : "S08",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 4378555,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_7_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 15.070544217687075,
+        "has_alpha" : false,
+        "nominal_fps" : 24.039955139160156,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 15.016666666666667
+      },
+      "green_sha256" : "cc501a2b2819ec9e27cf90a3e0102a85f3e3b57c7df617469899deda202bb6cb",
+      "name" : "入窝熟睡",
+      "old_source_sha256" : "266b29a2579a2d782140c8a9a210b4b80be1f74a8fcd9f87a92f23162b8d0c2a",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 16636838,
+      "original_file" : "animations(T05-T09)/T06/T06_7.mp4",
+      "original_matches_old_manifest" : false,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 15.070548752834467,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 15.016999999999999
+      },
+      "original_sha256" : "0110f64ee5a29a2671477364631a39bc119f6517491104e07cab256e30e6de5b",
+      "reference_source_foot" : [
+        550,
+        676
+      ],
+      "reference_source_scale_to_points" : 0.223255815,
+      "shot" : "S09",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 7732237,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T06_8_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 8.0785487528344664,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 8.0419999999999998
+      },
+      "green_sha256" : "471f0fef84d029df8398942d9ce0d7021e15889e0408ac5a373a834e41ec5ca6",
+      "name" : "毛毡球陪玩",
+      "old_source_sha256" : "2257ed98e38d3a67a2a3ad9904f701c853dc84b1a456064dce3bd0648f73e3fa",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 7793757,
+      "original_file" : "animations(T05-T09)/T06/T06_8.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 8.0625487528344664,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 8.0169999999999995
+      },
+      "original_sha256" : "2257ed98e38d3a67a2a3ad9904f701c853dc84b1a456064dce3bd0648f73e3fa",
+      "reference_source_foot" : [
+        615,
+        571
+      ],
+      "reference_source_scale_to_points" : 0.22068965500000001,
+      "shot" : "S10",
+      "stage" : "幼年期"
+    },
+    {
+      "green_bytes" : 5298553,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_1_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "f1825877871af017afa63c584641ed33a8edff59dc526505f73a90fd12b6d0ae",
+      "name" : "待机眨眼呼吸",
+      "old_source_sha256" : "67afd7946867160e216f0e160b8ca8454b445b169d33e1fe37bd7a9569c098c7",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5109859,
+      "original_file" : "animations(T05-T09)/T07/T07_1.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "67afd7946867160e216f0e160b8ca8454b445b169d33e1fe37bd7a9569c098c7",
+      "reference_source_foot" : [
+        550,
+        734
+      ],
+      "reference_source_scale_to_points" : 0.18553459,
+      "shot" : "S11",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 6547978,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_2_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "b2ee039521aef79ac236af0e750c537207a43f7aaa143d4fc777fd4e1fa5d3d7",
+      "name" : "矮脚走动",
+      "old_source_sha256" : "10fb3f93d88a1c44cad760b3c27581533fdd0b07965af0eb165e2511155736cc",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6031236,
+      "original_file" : "animations(T05-T09)/T07/T07_2.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "10fb3f93d88a1c44cad760b3c27581533fdd0b07965af0eb165e2511155736cc",
+      "reference_source_foot" : [
+        664,
+        658
+      ],
+      "reference_source_scale_to_points" : 0.18437500000000001,
+      "shot" : "S12",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 7241041,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_3_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "3cf3648782ffad382f27d491947e74e97061976e80969e9153bdd55599abea47",
+      "name" : "摸头享受",
+      "old_source_sha256" : "8a532e331db58339f77992585a5ed8ed726d23bd4d8f7bcb6eb4630086bcdc4a",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 7272808,
+      "original_file" : "animations(T05-T09)/T07/T07_3.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "8a532e331db58339f77992585a5ed8ed726d23bd4d8f7bcb6eb4630086bcdc4a",
+      "reference_source_foot" : [
+        564,
+        758
+      ],
+      "reference_source_scale_to_points" : 0.18153846000000001,
+      "shot" : "S13",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 5383353,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_4_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "f6ee11d2554a882ba4ca91805aedb1e06ff24a2d6b96b12cb37a109948cfdad6",
+      "name" : "拎起悬空",
+      "old_source_sha256" : "e5080fda3ef8ddf472c300f57801154b9e00ee8aa144bebde6703e9abc820497",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5493180,
+      "original_file" : "animations(T05-T09)/T07/T07_4.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "e5080fda3ef8ddf472c300f57801154b9e00ee8aa144bebde6703e9abc820497",
+      "reference_source_foot" : [
+        550,
+        758
+      ],
+      "reference_source_scale_to_points" : 0.27505827500000002,
+      "shot" : "S14",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 6918603,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_5_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "79f789ac14cd9197230ccded6c29e424b482ba409b386ecdabb0872e67569877",
+      "name" : "带碗吃粮",
+      "old_source_sha256" : "3b2f6a2d4eacd2d51d0dbd330d6502bdcdae313afde87f6ef1c844a6a17feeba",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6726636,
+      "original_file" : "animations(T05-T09)/T07/T07_5.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "3b2f6a2d4eacd2d51d0dbd330d6502bdcdae313afde87f6ef1c844a6a17feeba",
+      "reference_source_foot" : [
+        414,
+        612
+      ],
+      "reference_source_scale_to_points" : 0.197986575,
+      "shot" : "S15",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 7227014,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_6_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "9259f71ba16f4095c9ac47ce0b228cb864eb5131a52475174d3fb1fbe597f6f6",
+      "name" : "带碗喝水",
+      "old_source_sha256" : "c8f42c0912f490ff6b16fd0abb37c46b88615c65244c91e0052832ca32161bcf",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6834368,
+      "original_file" : "animations(T05-T09)/T07/T07_6.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "c8f42c0912f490ff6b16fd0abb37c46b88615c65244c91e0052832ca32161bcf",
+      "reference_source_foot" : [
+        733,
+        580
+      ],
+      "reference_source_scale_to_points" : 0.17481481500000001,
+      "shot" : "S16",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 4279336,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_7_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 15.070544217687075,
+        "has_alpha" : false,
+        "nominal_fps" : 24.039955139160156,
+        "source_size" : [
+          1280,
+          720
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 15.016666666666667
+      },
+      "green_sha256" : "c442980a5c821dce22f019565b2f4010ae67f2275a5c7802c86980c6079bb2a2",
+      "name" : "入窝熟睡",
+      "old_source_sha256" : "be5b41e91fcee6bdaffa23c878383a2b56d9be215910e9530ae7c3ed8c907ee2",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 13452790,
+      "original_file" : "animations(T05-T09)/T07/T07_7.mp4",
+      "original_matches_old_manifest" : false,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 15.070548752834467,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1280,
+          720
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 15.016999999999999
+      },
+      "original_sha256" : "d1bb31b94c7666db3650bd1bc758fef8cda6ed93afa0db99f5c269ea0017a672",
+      "reference_source_foot" : [
+        562,
+        701
+      ],
+      "reference_source_scale_to_points" : 0.210714285,
+      "shot" : "S17",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 5783841,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_8_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "69fa12aca68dbaaaadd99103ebfe6d3f5b14b36b49d15dbe3a9ef4dd72f54018",
+      "name" : "毛毡球陪玩",
+      "old_source_sha256" : "2808cb977fcd869a2381e3f18e787de473b6d53dae99aa8ff305037334b5461f",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5651137,
+      "original_file" : "animations(T05-T09)/T07/T07_8.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "2808cb977fcd869a2381e3f18e787de473b6d53dae99aa8ff305037334b5461f",
+      "reference_source_foot" : [
+        663,
+        636
+      ],
+      "reference_source_scale_to_points" : 0.20884955999999999,
+      "shot" : "S18",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 5840013,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T07_9_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "556474cffe094639ad89b26b500c99559549f0a83ada4918d794a9d21953d7d4",
+      "name" : "翻肚皮打滚",
+      "old_source_sha256" : "cd5917da08628aceb27cd00dbeceefa8b623d108e7b9f343020dad8edbcff404",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5917867,
+      "original_file" : "animations(T05-T09)/T07/T07_9.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "cd5917da08628aceb27cd00dbeceefa8b623d108e7b9f343020dad8edbcff404",
+      "reference_source_foot" : [
+        572,
+        739
+      ],
+      "reference_source_scale_to_points" : 0.197986575,
+      "shot" : "S19",
+      "stage" : "尴尬期"
+    },
+    {
+      "green_bytes" : 6674044,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_1_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "d04058a0fef5364aebf5885678defd84a0d85ba4c0f99215d4bd20b580ee8cd6",
+      "name" : "待机眨眼呼吸",
+      "old_source_sha256" : "da62aa8a71465d234edeb053c3e9a04da4aec492bcccce6d7ce5bf2a24078c23",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6583037,
+      "original_file" : "animations(T05-T09)/T08/T08_1.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "da62aa8a71465d234edeb053c3e9a04da4aec492bcccce6d7ce5bf2a24078c23",
+      "reference_source_foot" : [
+        525,
+        721
+      ],
+      "reference_source_scale_to_points" : 0.24372759999999999,
+      "shot" : "S20",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 5669949,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_2_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "5f5eea3973ff6bd17db28c6a95806fe19ded1d0d499d7298251b5da4c9d377dd",
+      "name" : "矮脚走动",
+      "old_source_sha256" : "0b7a86359a8e735a91d9c1d9745d284f1a2c69d85eaa395d761895975559ab8f",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5324733,
+      "original_file" : "animations(T05-T09)/T08/T08_2.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "0b7a86359a8e735a91d9c1d9745d284f1a2c69d85eaa395d761895975559ab8f",
+      "reference_source_foot" : [
+        839,
+        699
+      ],
+      "reference_source_scale_to_points" : 0.21656051000000001,
+      "shot" : "S21",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 5297950,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_3_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "9986f4b263a5961321872d82a3a378011d7456f849fbcda068e1bd76e11cbe1e",
+      "name" : "摸头享受",
+      "old_source_sha256" : "37beef1d77e23e88a9ce64eb08d546c508cc9bbdbf5f9eb1eae62f735620cb69",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 4934374,
+      "original_file" : "animations(T05-T09)/T08/T08_3.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "37beef1d77e23e88a9ce64eb08d546c508cc9bbdbf5f9eb1eae62f735620cb69",
+      "reference_source_foot" : [
+        514,
+        770
+      ],
+      "reference_source_scale_to_points" : 0.210852715,
+      "shot" : "S22",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 4406170,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_4_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "39582a93f1a325978e46b43bff4be4b8b6303aef726cf7832a0d547a44d76bee",
+      "name" : "拎起悬空",
+      "old_source_sha256" : "0341aed67ce0af177d9f067c9634ee1fb9e249b71c1151b1cda389c7c7385d7a",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 4170439,
+      "original_file" : "animations(T05-T09)/T08/T08_4.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "0341aed67ce0af177d9f067c9634ee1fb9e249b71c1151b1cda389c7c7385d7a",
+      "reference_source_foot" : [
+        559,
+        786
+      ],
+      "reference_source_scale_to_points" : 0.34430379500000002,
+      "shot" : "S23",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 2508459,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_5_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "8acb6ccb342a63b491b8702ab598169c7bf956701735fa2dc4046b4a8a5cefc4",
+      "name" : "带碗吃粮",
+      "old_source_sha256" : "a180b01c6f7f45a97ed5e0c480bed5c6cd175db268a1bc4e6fe2226d8e1488bd",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 6947271,
+      "original_file" : "animations(T05-T09)/T08/T08_5.mp4",
+      "original_matches_old_manifest" : false,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "3fe707fbfe6762485d92a4db8d804bddcdbedde936146710daf96eeb9fccfc72",
+      "reference_source_foot" : [
+        107,
+        535
+      ],
+      "reference_source_scale_to_points" : 0.205438065,
+      "shot" : "S24",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 2620369,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_6_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "5ba2fe74c42a50c224cfbe09627d028cd53d296c4db59c665b891370d73adaf4",
+      "name" : "带碗喝水",
+      "old_source_sha256" : "fe0d4158079479924930ede00ca20386e91bef0c2f033ef6210ba0dd463e4327",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 7453909,
+      "original_file" : "animations(T05-T09)/T08/T08_6.mp4",
+      "original_matches_old_manifest" : false,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "3d02a885c95b0fa86bb7ad3d450386b9b22e88513d6422946fb115addfd07153",
+      "reference_source_foot" : [
+        514,
+        616
+      ],
+      "reference_source_scale_to_points" : 0.18888889,
+      "shot" : "S25",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 5368159,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_7_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 15.070544217687075,
+        "has_alpha" : false,
+        "nominal_fps" : 24.039955139160156,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 15.016666666666667
+      },
+      "green_sha256" : "99ad2b34bcfdde89e38571c8700073f7b47221d5cce0721737681840233bb6d6",
+      "name" : "入窝熟睡",
+      "old_source_sha256" : "26400ada79ed2878156b59dcf74fef6fddc5cc68b5b7c517ee6e4230babaf5f9",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 16464865,
+      "original_file" : "animations(T05-T09)/T08/T08_7.mp4",
+      "original_matches_old_manifest" : false,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 15.070548752834467,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 15.016999999999999
+      },
+      "original_sha256" : "299c826b78cbc466b37c00eef875c19ed31219d5d78280dc6275c818177f3294",
+      "reference_source_foot" : [
+        563,
+        729
+      ],
+      "reference_source_scale_to_points" : 0.25325884500000001,
+      "shot" : "S26",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 1919914,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_8_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545578231292518,
+        "has_alpha" : false,
+        "nominal_fps" : 24.119602203369141,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0166666666666666
+      },
+      "green_sha256" : "32f6b39fe427de3f52644a5f3246122c8ebc202565c02e4d4f718111ed132247",
+      "name" : "毛毡球陪玩",
+      "old_source_sha256" : "3e0ff76870bf29bacc1c365f26181ce3ce7f93a1040e61557c6a74c1357bd259",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5664232,
+      "original_file" : "animations(T05-T09)/T08/T08_8.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "3e0ff76870bf29bacc1c365f26181ce3ce7f93a1040e61557c6a74c1357bd259",
+      "reference_source_foot" : [
+        542,
+        682
+      ],
+      "reference_source_scale_to_points" : 0.21935484,
+      "shot" : "S27",
+      "stage" : "成年期"
+    },
+    {
+      "green_bytes" : 1683008,
+      "green_file" : "animations(T10)/美图秀秀抠像视频/T08_9_美图设计室.mp4",
+      "green_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0605487528344675,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0419999999999998
+      },
+      "green_sha256" : "708ba0e66f5eb0ad4b2f935f395d78b8e17e5fc2913f80e0d4ea63089c37e0eb",
+      "name" : "翻肚皮打滚",
+      "old_source_sha256" : "7ef3f287444f546fef5c7146010d4e6edece7407fbf02a709e79f9d3a5b583aa",
+      "old_source_size" : [
+        1112,
+        834
+      ],
+      "original_bytes" : 5460357,
+      "original_file" : "animations(T05-T09)/T08/T08_9.mp4",
+      "original_matches_old_manifest" : true,
+      "original_metadata" : {
+        "audio_tracks" : 1,
+        "codec" : "avc1",
+        "container_duration_s" : 5.0545487528344673,
+        "has_alpha" : false,
+        "nominal_fps" : 24,
+        "source_size" : [
+          1112,
+          834
+        ],
+        "transform" : [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "video_duration_s" : 5.0170000000000003
+      },
+      "original_sha256" : "7ef3f287444f546fef5c7146010d4e6edece7407fbf02a709e79f9d3a5b583aa",
+      "reference_source_foot" : [
+        592,
+        727
+      ],
+      "reference_source_scale_to_points" : 0.26204239000000001,
+      "shot" : "S28",
+      "stage" : "成年期"
+    }
+  ]
+}

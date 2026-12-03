@@ -1,0 +1,73 @@
+{
+  "recorded_at": "2026-12-03T06:45:41+08:00",
+  "configuration": "Release",
+  "architectures": [
+    "x86_64",
+    "arm64"
+  ],
+  "codesign_verify": "passed",
+  "executable_sha256": "5cafc2177ef07f7590ffc63a143ec6407d5705a0ec7ec13aa77565f21a786d01",
+  "source_sha256": {
+    "client/Sources/AnimationCatalog.swift": "e2f0b7f95889b516cf4a12012c1bfabc3ee1d07636f10e6192daa3095475c337",
+    "client/Sources/AnimationPlaybackProfile.swift": "99f79b8ad1ca71a8b20a71cd8a1c1e4133a03a66aa3c3c22b03f549b5ed5d23b",
+    "client/Sources/AppDelegate.swift": "1dd37428a8df89e2bd8c1fa58d27cc8364aeb56bdf16b227f498f4bc26a45d3c",
+    "client/Sources/BehaviorRuntimeCheck.swift": "f1e87d518593efebb436226c4980d53919b5087d93a449d3486dca37df9a9c4d",
+    "client/Sources/DesktopPetController.swift": "c23122abca8b3489636159e317d60a1468d56daa59e1f8ac81e14d6983c9a929",
+    "client/Sources/LifecycleRuntimeCheck.swift": "047377efe36787fa14ea8da94ba47aaa664ee23342cae6d1f8ebe8c460bf4d52",
+    "client/Sources/PetBehavior.swift": "5a037d9e236d193a81562795ab93ddd99ee7db2650fe2c07a5115afc8a8052d4",
+    "client/Sources/PetBehaviorController.swift": "a10e1d3569fed3b499f1355c91bf67d6270a2282a0a500ffefa0d364b48ccc89",
+    "client/Sources/PetInteractionOverlay.swift": "3d3dac838be48b624ec9d610044fcb32f6df2d2726e8b5bfc7dba0e01d66d8a9",
+    "client/Sources/PetLifecycle.swift": "3833fd47c4183b45da974745bfb257dedf910ab39936f71398fdece02ab1f025",
+    "client/Sources/PetLifecycleController.swift": "e810cea52587b4a6c0e3e56b96bb19fe58914029b7831e89db81c83292adf4d5",
+    "client/Sources/PetLifecycleStore.swift": "293789dd0acf34a6d29107751162cffc1dc193454bac20c3127d2efb6b088584",
+    "client/Sources/PetLoginItem.swift": "f34999b42ae11422fd3ce8c64856f0978b88ba305dd50f975f2ef1a255c21d19",
+    "client/Sources/PetStatusCard.swift": "fa7824bafa527376bf492448b654206d43a4d88d942ecb686f01d291b384bbce",
+    "client/Sources/PetStatusPresentation.swift": "51be66a790d2ae75a372f974a8acb63a51b1e17ba4d8c011d3c9ac9c8f7d3c9d",
+    "client/Sources/PetSync.swift": "bb16d70831ef8cbe6fccf86766ace279b5281c62fd8c2b5caa9f4a40591cbc52",
+    "client/Sources/PetVideoView.swift": "9d250dbd982c68fdd7a4c35765e078a5bb554f8b89bd1a2910d5c51d0d88d184",
+    "client/Sources/StatusRuntimeCheck.swift": "a56ccc52822eb161b0b52d79bf2397e4c38f4c8cbe538018298b1108def2821c",
+    "client/Sources/WindowPlacement.swift": "d946ed7e47fdce0e6dd66f8df0993e379e98abbe0c3413921dc67bec028e421d",
+    "client/Sources/main.swift": "4387d90c54d5feee6cc7344bd07905b8c707cc0fd782d1adb2f845d8a5204161"
+  },
+  "test_source_sha256": {
+    "client/Tests/Behavior/main.swift": "74c0d7d944b62d105bdee43805eb924d9d460bb129c4357a46fd66738c190538",
+    "client/Tests/Care/main.swift": "99b187582fa169fce36045c9e3cce2d14d536419d865b81115f59b9fcc41590d",
+    "client/Tests/Lifecycle/main.swift": "75c01b6b5067c2d509d6c5d560606f2d2e185f356ccc13e5b351a68c8401c5b1",
+    "client/Tests/Status/main.swift": "2d6e175de490d812292f59625e5c5286389ab6be57e014af65739425ad8bc082",
+    "client/Tests/main.swift": "f1d23ab18f68210baa2fe82b09c72ad29bf3680a47c4061a3ff2fba1fc77a425"
+  },
+  "evidence_sha256": {
+    "README.md": "5199028a804d3f9d1f60bb62136231a37ea15449c67230f894ec4a36d73ae731",
+    "affinity-controls.png": "7c63d7e1123b2e9c41612f1ca2e7ec49bb341fbc719c779ffeed4ea19df3a5b6",
+    "affinity-gain.png": "3341577ffbfa386e87dbc6d79c8a55fb591ed85d86efc8d5fc5d9d3d3ade7a0d",
+    "behavior-runtime.json": "3dd5d43e041cf12e431d270d38b1d5c5b8ecb1d5dff5bb9fc70868e6a1e57589",
+    "lifecycle-runtime.json": "276fb8af5d27117331e6a79cff5e978773c7d738cbf9d37de9db42c92375527e",
+    "status-card.png": "406695d1a6668c95de0be445a8631a61dd8c19177eff52ca3cfba53b15f7ec76",
+    "status-runtime.json": "82abaab5b0408f83bab2416c5d953aa75dd6dbbedb99e360365506671cfed59a",
+    "unit-tests.log": "b16e58167f2cb0c6a41993ebc73f10dfbe042bdd7758e014b015da1e3c3de4d7",
+    "window-runtime.json": "3a6619d8eeb3d31e15604dbcddb3b7f40e9a75d38c35827024602d163421b9b6",
+    "xcode-build.log": "42b3fbb5be7def58cdb9ebb9ae0eb4e7ca775d64dfd75dd370725dc9d80b418b"
+  },
+  "test_counts": {
+    "geometry": 20,
+    "lifecycle": 144,
+    "behavior": 223,
+    "care_and_sync": 147,
+    "status_and_login": 66,
+    "assets": 4,
+    "window_native": 20,
+    "behavior_native": 249,
+    "lifecycle_native": 58,
+    "status_native": 61
+  },
+  "total_checks_passed": 992,
+  "normal_app": {
+    "desktop_pet_observed": true,
+    "command_menu_opened": true,
+    "preexisting_save_and_device_id_retained": true,
+    "save_schema": 3,
+    "login_item_status_observed": "unavailable (system did not recognize this development build)",
+    "requested_login_item_registration_on_this_mac": false
+  },
+  "scope": "Login registration and system approval paths exercised using injected service states. No user logout, reboot, or live gift-server delivery."
+}

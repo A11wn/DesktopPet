@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-03",
+  "configuration": "Xcode Release",
+  "normal_bundle": "/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app",
+  "normal_executable_sha256": "70d0ebc9d6b6b2ca43cda6ff26248c3b309040850b46d6b0930c60d8b109d780",
+  "source_sha256": {
+    "client/Sources/AnimationCatalog.swift": "e2f0b7f95889b516cf4a12012c1bfabc3ee1d07636f10e6192daa3095475c337",
+    "client/Sources/AppDelegate.swift": "5026e00e0c44779904ec2334d72b9b6a76a14edba56ccc566f8e73f07a25fd3f",
+    "client/Sources/DesktopPetController.swift": "90ae86a99d4f0f2caec9051b3350b7c8f0b68d9e49566d1e061fbec9a13e646d",
+    "client/Sources/LifecycleRuntimeCheck.swift": "7fb34cfdaad737ec3e5864f139a575ee1df67254b2c50655a571907c6e71d56e",
+    "client/Sources/PetLifecycle.swift": "156bdfb24120c87c4b414a884b5eeb9b8989391d8405f39d19ca6061c5c67cbb",
+    "client/Sources/PetLifecycleController.swift": "4ac94710bdaa07bbc3b0d12af1c946cd87a793d1faa23d1f60be19f2b4be94e8",
+    "client/Sources/PetLifecycleStore.swift": "57b424a9494f6685aec26e21158f91755f8b6bcdc04a15ec0b2cbff49b8fb028",
+    "client/Sources/PetVideoView.swift": "a0ff9364365a5654e2b979b1d17005dc8146c717baf677cb6b4ec42ce7c6ac91",
+    "client/Sources/WindowPlacement.swift": "44f046d1e471a61f3eb0d9b03400e6e3f07f97f54a1f8d80f1b0975d11042645",
+    "client/Sources/main.swift": "4387d90c54d5feee6cc7344bd07905b8c707cc0fd782d1adb2f845d8a5204161"
+  },
+  "test_counts": {
+    "geometry": 18,
+    "lifecycle_and_persistence": 96,
+    "asset_tests": 4,
+    "lifecycle_native": 54,
+    "window_native": 20
+  },
+  "total_checks_passed": 192,
+  "normal_launch_observation": {
+    "method": "Native accessibility and window screenshot after quitting old app via its menu",
+    "accessibility_label": "雪糕的猫包，点击接她回家",
+    "menu_title": "雪糕 · 等你接她回家",
+    "return_to_desktop_menu_enabled": false,
+    "carrier_left_waiting_for_user": true,
+    "normal_adoption_save_exists_after_verification": false
+  },
+  "scope_notes": [
+    "Native input checks use in-process synthetic NSEvents.",
+    "Restart scenarios reconstruct controllers and reload actual save files, not OS processes.",
+    "No backend or server authorization implementation in T14.",
+    "No visible test windows; temporary state cleaned up by native checker."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "recorded_at": "2026-12-03T06:01:11.210285+08:00",
+  "configuration": "Release",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "codesign_verify": "passed",
+  "normal_bundle": "/Users/allwn/Desktop/DesktopPet/client/.build/XcodeDerivedData/Build/Products/Release/DesktopPet.app",
+  "executable_sha256": "9e867c5a5016f43d95974505dfd5d68eef4c4f46c7832fc724e3ed6f2c588b53",
+  "source_sha256": {
+    "client/Sources/AnimationCatalog.swift": "e2f0b7f95889b516cf4a12012c1bfabc3ee1d07636f10e6192daa3095475c337",
+    "client/Sources/AnimationPlaybackProfile.swift": "99f79b8ad1ca71a8b20a71cd8a1c1e4133a03a66aa3c3c22b03f549b5ed5d23b",
+    "client/Sources/AppDelegate.swift": "729a77ee73396a4e3991d7dbca7dfed958a6bd93e4c3527686439cd4cf166569",
+    "client/Sources/BehaviorRuntimeCheck.swift": "8664bcd3625a5c832c355d5a36abf9fad965c5fae1b501c6af4b62dec6fd68fe",
+    "client/Sources/DesktopPetController.swift": "44f33d3941611455056d5458a5b42a7b8a775ed7727f730577a09126518ce5b0",
+    "client/Sources/LifecycleRuntimeCheck.swift": "69b510850c870610cfb9e87c5189adc9e82ed83ddc733e96b08456c3070eb38a",
+    "client/Sources/PetBehavior.swift": "6e7e71c24dee5022a1e36f659bc800ef9ef9effb466fd7781c10cb777f512303",
+    "client/Sources/PetBehaviorController.swift": "c7fba358dd8e524c00cbffb9331e011bddd1efccb547e9dcdb9ae889125509ea",
+    "client/Sources/PetInteractionOverlay.swift": "3d3dac838be48b624ec9d610044fcb32f6df2d2726e8b5bfc7dba0e01d66d8a9",
+    "client/Sources/PetLifecycle.swift": "829a48e42bbf432ee63ec805c594a8afb96e7776ce1bd16a55f63095b01b40eb",
+    "client/Sources/PetLifecycleController.swift": "99e1cb348cb9445477954b646e633e6de777aa06e9e05d3ecb587f071b4d970f",
+    "client/Sources/PetLifecycleStore.swift": "2c9f1c9cdfaf139ba11a2924d4d246141b0c57643311f9faf9fe37957f9a3784",
+    "client/Sources/PetVideoView.swift": "9d250dbd982c68fdd7a4c35765e078a5bb554f8b89bd1a2910d5c51d0d88d184",
+    "client/Sources/WindowPlacement.swift": "d946ed7e47fdce0e6dd66f8df0993e379e98abbe0c3413921dc67bec028e421d",
+    "client/Sources/main.swift": "4387d90c54d5feee6cc7344bd07905b8c707cc0fd782d1adb2f845d8a5204161"
+  },
+  "evidence_sha256": {
+    "README.md": "d51f03a841df51119a5aee29ed254f6adef19cc7aaec5cb68a6f5842a9f9b0c5",
+    "affinity-controls.png": "7c63d7e1123b2e9c41612f1ca2e7ec49bb341fbc719c779ffeed4ea19df3a5b6",
+    "affinity-gain.png": "d72012ec0110cd78d46496e3346202c8ebfc615f8669f3f4358168887bf4adf0",
+    "behavior-runtime.json": "f76c66efffb2be9157ae9d8d92cce8a766e3d46c123fe053981425469ee7ce85",
+    "lifecycle-runtime.json": "189ee0544b4daf2b3e68ce7ebdf8e5f3e78998e7aa49e7367bd145a9cfbd0629",
+    "unit-tests.log": "887fa31eec7ae8da5a24eada9a42483593d853dcf2cbf1493aed52c7ff232941",
+    "window-runtime.json": "5779484b90e8785832f959a9b81707f3b22f8e0299f01f7b31a2f93418508cdb",
+    "xcode-build.log": "d30366397084b9679d50229f614906cc45021a6fea6aa46daa5a11c67210196c"
+  },
+  "test_counts": {
+    "geometry": 20,
+    "lifecycle_persistence_daily_scoring": 144,
+    "behavior": 223,
+    "assets": 4,
+    "behavior_native": 217,
+    "lifecycle_native": 55,
+    "window_native": 20
+  },
+  "total_checks_passed": 683,
+  "normal_launch": {
+    "old_instance_exited_via_activity_monitor": true,
+    "old_pid": 55672,
+    "final_app_window_observed": true,
+    "accessibility_label": "雪糕，可以按住拖动",
+    "score_at_launch": 1,
+    "final_observed_save": {
+      "schemaVersion": 2,
+      "state": {
+        "actualStage": "kitten",
+        "adoption": "adopted",
+        "appearanceMode": "automatic",
+        "appearanceRevision": -1,
+        "headPatCount": 3,
+        "headPatDay": "2026-12-03",
+        "highestUnlockedLevel": 1,
+        "intimacy": 4
+      }
+    },
+    "normal_save_manually_changed": false
+  },
+  "scope": [
+    "Only approved affection UI, direct head interaction and its honest persistent three-per-day score allowance.",
+    "Original animation source movies unchanged.",
+    "Invisible native tests with independent temporary saves; no physical mouse acceptance claim.",
+    "Own overlay NSView snapshots exclude separate cat video and are not desktop screenshots.",
+    "T16 remaining scoring, care, energy and rewards pending; no double-award via future interaction hook."
+  ]
+}

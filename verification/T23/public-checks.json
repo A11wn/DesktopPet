@@ -1,0 +1,89 @@
+{
+  "verifiedAt": "2026-12-03T16:09:07+08:00",
+  "results": [
+    {
+      "host": "xuegaohome.cn",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "method": "GET",
+      "path": "/enter",
+      "status": 200,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "method": "GET",
+      "path": "/api/memory/session",
+      "status": 401,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "method": "GET",
+      "path": "/api/admin/session",
+      "status": 404,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "ops-m7q4.xuegaohome.cn",
+      "method": "GET",
+      "path": "/",
+      "status": 403,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "ops-m7q4.xuegaohome.cn",
+      "method": "GET",
+      "path": "/api/admin/session",
+      "status": 401,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "pet-api.xuegaohome.cn",
+      "method": "GET",
+      "path": "/healthz",
+      "status": 200,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "pet-api.xuegaohome.cn",
+      "method": "GET",
+      "path": "/api/pet/gifts/pending",
+      "status": 401,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "pet-api.xuegaohome.cn",
+      "method": "POST",
+      "path": "/api/pet/chat",
+      "status": 401,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "pet-api.xuegaohome.cn",
+      "method": "GET",
+      "path": "/api/admin/session",
+      "status": 404,
+      "tls": "TLSv1.3"
+    },
+    {
+      "host": "pet-api.xuegaohome.cn",
+      "method": "GET",
+      "path": "/",
+      "status": 404,
+      "tls": "TLSv1.3"
+    }
+  ]
+}

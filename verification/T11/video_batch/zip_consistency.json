@@ -1,0 +1,547 @@
+{
+  "checked_at": "2026-12-02T19:58:39.052982+00:00",
+  "archive": "/Users/allwn/Desktop/DesktopPet.zip",
+  "root": "/Users/allwn/Desktop/DesktopPet",
+  "method": "ZIP stored CRC32 and file size compared with streamed local CRC32; no extraction or input modification",
+  "counts": {
+    "original_videos": 28,
+    "current_matted_videos": 28,
+    "documents": 3
+  },
+  "checked": 59,
+  "matched": 59,
+  "differences": [],
+  "files": [
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T05/T05_1.mp4",
+      "local_size": 3181684,
+      "zip_size": 3181684,
+      "local_crc32": "dd3afa03",
+      "zip_crc32": "dd3afa03",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T05/T05_2.mp4",
+      "local_size": 5019133,
+      "zip_size": 5019133,
+      "local_crc32": "306b2e11",
+      "zip_crc32": "306b2e11",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_1.mp4",
+      "local_size": 6615885,
+      "zip_size": 6615885,
+      "local_crc32": "98796abd",
+      "zip_crc32": "98796abd",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_2.mp4",
+      "local_size": 6253144,
+      "zip_size": 6253144,
+      "local_crc32": "fdd5c27f",
+      "zip_crc32": "fdd5c27f",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_3.mp4",
+      "local_size": 7178292,
+      "zip_size": 7178292,
+      "local_crc32": "e4a563b9",
+      "zip_crc32": "e4a563b9",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_4.mp4",
+      "local_size": 6245119,
+      "zip_size": 6245119,
+      "local_crc32": "bffe8593",
+      "zip_crc32": "bffe8593",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_5.mp4",
+      "local_size": 8191857,
+      "zip_size": 8191857,
+      "local_crc32": "84051eb9",
+      "zip_crc32": "84051eb9",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_6.mp4",
+      "local_size": 7335203,
+      "zip_size": 7335203,
+      "local_crc32": "40f1208b",
+      "zip_crc32": "40f1208b",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_7.mp4",
+      "local_size": 16636838,
+      "zip_size": 16636838,
+      "local_crc32": "75d9621e",
+      "zip_crc32": "75d9621e",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T06/T06_8.mp4",
+      "local_size": 7793757,
+      "zip_size": 7793757,
+      "local_crc32": "011268bf",
+      "zip_crc32": "011268bf",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_1.mp4",
+      "local_size": 5109859,
+      "zip_size": 5109859,
+      "local_crc32": "5ff4e5a2",
+      "zip_crc32": "5ff4e5a2",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_2.mp4",
+      "local_size": 6031236,
+      "zip_size": 6031236,
+      "local_crc32": "7f91d21d",
+      "zip_crc32": "7f91d21d",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_3.mp4",
+      "local_size": 7272808,
+      "zip_size": 7272808,
+      "local_crc32": "4c6599b3",
+      "zip_crc32": "4c6599b3",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_4.mp4",
+      "local_size": 5493180,
+      "zip_size": 5493180,
+      "local_crc32": "93f40083",
+      "zip_crc32": "93f40083",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_5.mp4",
+      "local_size": 6726636,
+      "zip_size": 6726636,
+      "local_crc32": "b8a86ff2",
+      "zip_crc32": "b8a86ff2",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_6.mp4",
+      "local_size": 6834368,
+      "zip_size": 6834368,
+      "local_crc32": "877c05ae",
+      "zip_crc32": "877c05ae",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_7.mp4",
+      "local_size": 13452790,
+      "zip_size": 13452790,
+      "local_crc32": "e1a885c2",
+      "zip_crc32": "e1a885c2",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_8.mp4",
+      "local_size": 5651137,
+      "zip_size": 5651137,
+      "local_crc32": "f7bb1a87",
+      "zip_crc32": "f7bb1a87",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T07/T07_9.mp4",
+      "local_size": 5917867,
+      "zip_size": 5917867,
+      "local_crc32": "e2f55f02",
+      "zip_crc32": "e2f55f02",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_1.mp4",
+      "local_size": 6583037,
+      "zip_size": 6583037,
+      "local_crc32": "21e93314",
+      "zip_crc32": "21e93314",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_2.mp4",
+      "local_size": 5324733,
+      "zip_size": 5324733,
+      "local_crc32": "b67f3bea",
+      "zip_crc32": "b67f3bea",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_3.mp4",
+      "local_size": 4934374,
+      "zip_size": 4934374,
+      "local_crc32": "089f9799",
+      "zip_crc32": "089f9799",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_4.mp4",
+      "local_size": 4170439,
+      "zip_size": 4170439,
+      "local_crc32": "74a81249",
+      "zip_crc32": "74a81249",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_5.mp4",
+      "local_size": 6947271,
+      "zip_size": 6947271,
+      "local_crc32": "42bf6202",
+      "zip_crc32": "42bf6202",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_6.mp4",
+      "local_size": 7453909,
+      "zip_size": 7453909,
+      "local_crc32": "2e9928c2",
+      "zip_crc32": "2e9928c2",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_7.mp4",
+      "local_size": 16464865,
+      "zip_size": 16464865,
+      "local_crc32": "fd013738",
+      "zip_crc32": "fd013738",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_8.mp4",
+      "local_size": 5664232,
+      "zip_size": 5664232,
+      "local_crc32": "611d6493",
+      "zip_crc32": "611d6493",
+      "match": true
+    },
+    {
+      "group": "original_videos",
+      "file": "animations(T05-T09)/T08/T08_9.mp4",
+      "local_size": 5460357,
+      "zip_size": 5460357,
+      "local_crc32": "00567391",
+      "zip_crc32": "00567391",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T05_1_美图设计室.mp4",
+      "local_size": 3167692,
+      "zip_size": 3167692,
+      "local_crc32": "958bd391",
+      "zip_crc32": "958bd391",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T05_2_美图设计室.mp4",
+      "local_size": 5035954,
+      "zip_size": 5035954,
+      "local_crc32": "a28bd98d",
+      "zip_crc32": "a28bd98d",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_1_美图设计室.mp4",
+      "local_size": 6702016,
+      "zip_size": 6702016,
+      "local_crc32": "70d3172d",
+      "zip_crc32": "70d3172d",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_2_美图设计室.mp4",
+      "local_size": 6093022,
+      "zip_size": 6093022,
+      "local_crc32": "7811ab4f",
+      "zip_crc32": "7811ab4f",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_3_美图设计室.mp4",
+      "local_size": 7024709,
+      "zip_size": 7024709,
+      "local_crc32": "ca4175de",
+      "zip_crc32": "ca4175de",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_4_美图设计室.mp4",
+      "local_size": 896010,
+      "zip_size": 896010,
+      "local_crc32": "d5a1317e",
+      "zip_crc32": "d5a1317e",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_5_美图设计室.mp4",
+      "local_size": 2021476,
+      "zip_size": 2021476,
+      "local_crc32": "86d25481",
+      "zip_crc32": "86d25481",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_6_美图设计室.mp4",
+      "local_size": 1624610,
+      "zip_size": 1624610,
+      "local_crc32": "4204709c",
+      "zip_crc32": "4204709c",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_7_美图设计室.mp4",
+      "local_size": 4378555,
+      "zip_size": 4378555,
+      "local_crc32": "0fd77bd1",
+      "zip_crc32": "0fd77bd1",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T06_8_美图设计室.mp4",
+      "local_size": 7732237,
+      "zip_size": 7732237,
+      "local_crc32": "624405b5",
+      "zip_crc32": "624405b5",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_1_美图设计室.mp4",
+      "local_size": 5298553,
+      "zip_size": 5298553,
+      "local_crc32": "672fdc51",
+      "zip_crc32": "672fdc51",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_2_美图设计室.mp4",
+      "local_size": 6547978,
+      "zip_size": 6547978,
+      "local_crc32": "0130f9ae",
+      "zip_crc32": "0130f9ae",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_3_美图设计室.mp4",
+      "local_size": 7241041,
+      "zip_size": 7241041,
+      "local_crc32": "8ab046ef",
+      "zip_crc32": "8ab046ef",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_4_美图设计室.mp4",
+      "local_size": 5383353,
+      "zip_size": 5383353,
+      "local_crc32": "7484a5ee",
+      "zip_crc32": "7484a5ee",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_5_美图设计室.mp4",
+      "local_size": 6918603,
+      "zip_size": 6918603,
+      "local_crc32": "f075f3db",
+      "zip_crc32": "f075f3db",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_6_美图设计室.mp4",
+      "local_size": 7227014,
+      "zip_size": 7227014,
+      "local_crc32": "4258de27",
+      "zip_crc32": "4258de27",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_7_美图设计室.mp4",
+      "local_size": 4279336,
+      "zip_size": 4279336,
+      "local_crc32": "f670595e",
+      "zip_crc32": "f670595e",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_8_美图设计室.mp4",
+      "local_size": 5783841,
+      "zip_size": 5783841,
+      "local_crc32": "e397ad75",
+      "zip_crc32": "e397ad75",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T07_9_美图设计室.mp4",
+      "local_size": 5840013,
+      "zip_size": 5840013,
+      "local_crc32": "f6899fda",
+      "zip_crc32": "f6899fda",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_1_美图设计室.mp4",
+      "local_size": 6674044,
+      "zip_size": 6674044,
+      "local_crc32": "9e89e8ad",
+      "zip_crc32": "9e89e8ad",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_2_美图设计室.mp4",
+      "local_size": 5669949,
+      "zip_size": 5669949,
+      "local_crc32": "7306c35a",
+      "zip_crc32": "7306c35a",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_3_美图设计室.mp4",
+      "local_size": 5297950,
+      "zip_size": 5297950,
+      "local_crc32": "03011d34",
+      "zip_crc32": "03011d34",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_4_美图设计室.mp4",
+      "local_size": 4406170,
+      "zip_size": 4406170,
+      "local_crc32": "2b49b38f",
+      "zip_crc32": "2b49b38f",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_5_美图设计室.mp4",
+      "local_size": 2508459,
+      "zip_size": 2508459,
+      "local_crc32": "ca608b46",
+      "zip_crc32": "ca608b46",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_6_美图设计室.mp4",
+      "local_size": 2620369,
+      "zip_size": 2620369,
+      "local_crc32": "4f378541",
+      "zip_crc32": "4f378541",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_7_美图设计室.mp4",
+      "local_size": 5368159,
+      "zip_size": 5368159,
+      "local_crc32": "dd829488",
+      "zip_crc32": "dd829488",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_8_美图设计室.mp4",
+      "local_size": 1919914,
+      "zip_size": 1919914,
+      "local_crc32": "3e02ee46",
+      "zip_crc32": "3e02ee46",
+      "match": true
+    },
+    {
+      "group": "current_matted_videos",
+      "file": "animations(T10)/美图秀秀抠像视频/T08_9_美图设计室.mp4",
+      "local_size": 1683008,
+      "zip_size": 1683008,
+      "local_crc32": "c77f64af",
+      "zip_crc32": "c77f64af",
+      "match": true
+    },
+    {
+      "group": "documents",
+      "file": "PROJECT.md",
+      "local_size": 32865,
+      "zip_size": 32865,
+      "local_crc32": "ac06fe45",
+      "zip_crc32": "ac06fe45",
+      "match": true
+    },
+    {
+      "group": "documents",
+      "file": "animations(T10)/视频逐帧审核.md",
+      "local_size": 7732,
+      "zip_size": 7732,
+      "local_crc32": "d87658c0",
+      "zip_crc32": "d87658c0",
+      "match": true
+    },
+    {
+      "group": "documents",
+      "file": "animations(T10)/manifest.json",
+      "local_size": 56912,
+      "zip_size": 56912,
+      "local_crc32": "49439e53",
+      "zip_crc32": "49439e53",
+      "match": true
+    }
+  ]
+}

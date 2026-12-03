@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-12-03T17:11:30+08:00",
+  "serviceDigest": "4fc682069e73d8aff8f9b3127983c61f014120db4dfc8cb669de45df6536cbc3",
+  "cmsPublication": 1,
+  "publicHttps": [
+    {
+      "host": "ops-m7q4.xuegaohome.cn",
+      "path": "/",
+      "status": 200,
+      "verified": true
+    },
+    {
+      "host": "ops-m7q4.xuegaohome.cn",
+      "path": "/api/admin/cms/draft",
+      "status": 401,
+      "verified": true
+    },
+    {
+      "host": "ops-m7q4.xuegaohome.cn",
+      "path": "/preview",
+      "status": 401,
+      "verified": true
+    },
+    {
+      "host": "ops-m7q4.xuegaohome.cn",
+      "path": "/assets/ops/studio.js",
+      "status": 200,
+      "verified": true
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "path": "/",
+      "status": 200,
+      "verified": true
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "path": "/timeline",
+      "status": 200,
+      "verified": true
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "path": "/api/memory/content",
+      "status": 401,
+      "verified": true
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "path": "/assets/memory/memory.js",
+      "status": 200,
+      "verified": true
+    },
+    {
+      "host": "memory.xuegaohome.cn",
+      "path": "/assets/memory/memory.css",
+      "status": 200,
+      "verified": true
+    },
+    {
+      "host": "pet-api.xuegaohome.cn",
+      "path": "/healthz",
+      "status": 200,
+      "verified": true
+    }
+  ],
+  "productionChecks": {
+    "serverUnitTests": 45,
+    "authenticatedRoles": [
+      "admin",
+      "visitor",
+      "preview"
+    ],
+    "unauthenticatedPrivateVideo": 401,
+    "authenticatedPrivateVideoRange": 206,
+    "verifiedBackupMediaFiles": 1,
+    "backupSchedule": "03:30 Asia/Shanghai"
+  }
+}

@@ -1,0 +1,1224 @@
+{
+  "check_count" : 278,
+  "checks" : {
+    "adult_affection_daily_score" : true,
+    "adult_affection_decodes" : true,
+    "adult_affection_does_not_relock_after_decay" : true,
+    "adult_affection_ignores_old_end" : true,
+    "adult_affection_starts" : true,
+    "adult_care_totals_preserve_historical_unlocks" : true,
+    "adult_cursor_play_is_available" : true,
+    "adult_cursor_play_uses_walking_footage" : true,
+    "adult_cursor_shares_ball_daily_point_limit" : true,
+    "adult_drag_does_not_award_points" : true,
+    "adult_entering_drag_neither_lifts_nor_moves" : true,
+    "adult_entering_drag_release_and_transparent_click_do_not_wake" : true,
+    "adult_entering_suppresses_hover_and_affinity_card" : true,
+    "adult_feed_daily_score" : true,
+    "adult_feed_decodes" : true,
+    "adult_feed_does_not_relock_after_decay" : true,
+    "adult_feed_ignores_old_end" : true,
+    "adult_feed_starts" : true,
+    "adult_head_pat_awards_one_real_point" : true,
+    "adult_head_pat_delta_is_visible" : true,
+    "adult_head_pat_exposes_affinity_card" : true,
+    "adult_head_pat_is_accepted" : true,
+    "adult_head_pat_preserves_ground_anchor" : true,
+    "adult_head_pat_requests_transition" : true,
+    "adult_head_pat_return_preserves_ground_anchor" : true,
+    "adult_head_pat_returns_after_real_end" : true,
+    "adult_head_pat_score_is_durable" : true,
+    "adult_head_pat_updates_daily_count" : true,
+    "adult_head_pat_uses_stage_footage" : true,
+    "adult_held_lift_uses_stage_footage" : true,
+    "adult_hover_does_not_block_600_second_nap" : true,
+    "adult_idle_uses_current_appearance" : true,
+    "adult_lift_stays_in_configured_interval" : true,
+    "adult_manual_sleep_request_is_unavailable" : true,
+    "adult_moved_neck_reaches_cursor" : true,
+    "adult_nap_still_asleep_before_480s" : true,
+    "adult_natural_wake_at_480s" : true,
+    "adult_neck_anchor_follows_cursor_delta" : true,
+    "adult_nonhead_touch_resets_quiet_deadline_without_points" : true,
+    "adult_opaque_body_is_hittable" : true,
+    "adult_play_daily_score" : true,
+    "adult_play_decodes" : true,
+    "adult_play_does_not_relock_after_decay" : true,
+    "adult_play_ignores_old_end" : true,
+    "adult_play_starts" : true,
+    "adult_release_keeps_translated_ground_anchor" : true,
+    "adult_release_requests_transition" : true,
+    "adult_release_returns_to_idle" : true,
+    "adult_reward_message_is_visible_on_grant" : true,
+    "adult_sleep_blocks_care_actions" : true,
+    "adult_sleep_loop_excludes_enter_and_exit" : true,
+    "adult_sleep_reaches_real_loop" : true,
+    "adult_sleeping_drag_neither_lifts_nor_moves" : true,
+    "adult_sleeping_drag_release_and_transparent_click_do_not_wake" : true,
+    "adult_sleeping_suppresses_hover_and_affinity_card" : true,
+    "adult_stable_lift_interval_loops" : true,
+    "adult_stable_neck_reaches_cursor" : true,
+    "adult_stays_awake_at_599_seconds" : true,
+    "adult_synthetic_drag_keeps_drop_ground_offset" : true,
+    "adult_synthetic_drag_selects_lift" : true,
+    "adult_synthetic_release_restores_idle" : true,
+    "adult_transition_finishes" : true,
+    "adult_transparent_corner_passes_through" : true,
+    "adult_wake_clip_ignores_another_click" : true,
+    "adult_wake_returns_without_queued_pat" : true,
+    "adult_water_daily_score" : true,
+    "adult_water_decodes" : true,
+    "adult_water_does_not_relock_after_decay" : true,
+    "adult_water_ignores_old_end" : true,
+    "adult_water_starts" : true,
+    "affinity_card_does_not_intercept_clicks" : true,
+    "affinity_progress_uses_current_score_not_historical_unlock" : true,
+    "all_native_players_remained_error_free" : true,
+    "ball_can_follow_cursor_without_a_second_award" : true,
+    "body_click_during_entry_starts_exit" : true,
+    "cursor_play_after_growth_starts" : true,
+    "daily_care_limits_survive_file_reload" : true,
+    "edge_0_actions_stay_on_screen" : true,
+    "edge_0_affinity_stays_on_screen" : true,
+    "edge_0_card_clears_buttons" : true,
+    "edge_0_card_clears_pet" : true,
+    "edge_1_actions_stay_on_screen" : true,
+    "edge_1_affinity_stays_on_screen" : true,
+    "edge_1_card_clears_buttons" : true,
+    "edge_1_card_clears_pet" : true,
+    "edge_2_actions_stay_on_screen" : true,
+    "edge_2_affinity_stays_on_screen" : true,
+    "edge_2_card_clears_buttons" : true,
+    "edge_2_card_clears_pet" : true,
+    "edge_3_actions_stay_on_screen" : true,
+    "edge_3_affinity_stays_on_screen" : true,
+    "edge_3_card_clears_buttons" : true,
+    "edge_3_card_clears_pet" : true,
+    "enabled_feed_button_invokes_its_native_target" : true,
+    "fourth_daily_head_pat_does_not_award" : true,
+    "fourth_daily_head_pat_has_hearts_without_fake_point" : true,
+    "fourth_daily_head_pat_still_plays" : true,
+    "growth_check_window_remains_invisible" : true,
+    "growth_fixture_starts_kitten_at_99" : true,
+    "head_pat_is_not_a_ring_button" : true,
+    "hidden_single_action_does_not_complete" : true,
+    "hidden_single_action_time_is_stable" : true,
+    "historical_unlocks_remain_after_score_decay" : true,
+    "hover_affinity_card_is_visible" : true,
+    "hover_controls_are_invisible_during_test" : true,
+    "hover_controls_are_nonactivating" : true,
+    "hover_controls_close_after_pointer_leaves" : true,
+    "hover_controls_follow_parent_level" : true,
+    "hover_controls_have_four_awake_actions" : true,
+    "hover_controls_keep_exit_grace_period" : true,
+    "hover_controls_open_from_pointer_dwell" : true,
+    "hover_controls_respect_entry_delay" : true,
+    "hover_controls_start_hidden" : true,
+    "independent_keychain_entries_receive_distinct_identities" : true,
+    "interaction_hook_receives_accepted_actions" : true,
+    "interrupted_entry_finishes_its_actual_exit_clip" : true,
+    "keychain_identity_is_valid_uuid" : true,
+    "keychain_repeated_and_reconstructed_reads_keep_identity" : true,
+    "kitten_affection_daily_score" : true,
+    "kitten_affection_decodes" : true,
+    "kitten_affection_does_not_relock_after_decay" : true,
+    "kitten_affection_ignores_old_end" : true,
+    "kitten_affection_starts" : true,
+    "kitten_care_totals_preserve_historical_unlocks" : true,
+    "kitten_cursor_play_is_available" : true,
+    "kitten_cursor_play_uses_walking_footage" : true,
+    "kitten_cursor_shares_ball_daily_point_limit" : true,
+    "kitten_drag_does_not_award_points" : true,
+    "kitten_entering_drag_neither_lifts_nor_moves" : true,
+    "kitten_entering_drag_release_and_transparent_click_do_not_wake" : true,
+    "kitten_entering_suppresses_hover_and_affinity_card" : true,
+    "kitten_feed_daily_score" : true,
+    "kitten_feed_decodes" : true,
+    "kitten_feed_does_not_relock_after_decay" : true,
+    "kitten_feed_ignores_old_end" : true,
+    "kitten_feed_starts" : true,
+    "kitten_head_pat_awards_one_real_point" : true,
+    "kitten_head_pat_delta_is_visible" : true,
+    "kitten_head_pat_exposes_affinity_card" : true,
+    "kitten_head_pat_is_accepted" : true,
+    "kitten_head_pat_preserves_ground_anchor" : true,
+    "kitten_head_pat_requests_transition" : true,
+    "kitten_head_pat_return_preserves_ground_anchor" : true,
+    "kitten_head_pat_returns_after_real_end" : true,
+    "kitten_head_pat_score_is_durable" : true,
+    "kitten_head_pat_updates_daily_count" : true,
+    "kitten_head_pat_uses_stage_footage" : true,
+    "kitten_held_lift_uses_stage_footage" : true,
+    "kitten_hover_does_not_block_600_second_nap" : true,
+    "kitten_idle_uses_current_appearance" : true,
+    "kitten_lift_stays_in_configured_interval" : true,
+    "kitten_manual_sleep_request_is_unavailable" : true,
+    "kitten_moved_neck_reaches_cursor" : true,
+    "kitten_neck_anchor_follows_cursor_delta" : true,
+    "kitten_nonhead_touch_resets_quiet_deadline_without_points" : true,
+    "kitten_opaque_body_is_hittable" : true,
+    "kitten_play_daily_score" : true,
+    "kitten_play_decodes" : true,
+    "kitten_play_does_not_relock_after_decay" : true,
+    "kitten_play_ignores_old_end" : true,
+    "kitten_play_starts" : true,
+    "kitten_release_keeps_translated_ground_anchor" : true,
+    "kitten_release_requests_transition" : true,
+    "kitten_release_returns_to_idle" : true,
+    "kitten_sleep_blocks_care_actions" : true,
+    "kitten_sleep_loop_excludes_enter_and_exit" : true,
+    "kitten_sleep_reaches_real_loop" : true,
+    "kitten_sleeping_drag_neither_lifts_nor_moves" : true,
+    "kitten_sleeping_drag_release_and_transparent_click_do_not_wake" : true,
+    "kitten_sleeping_suppresses_hover_and_affinity_card" : true,
+    "kitten_stable_lift_interval_loops" : true,
+    "kitten_stable_neck_reaches_cursor" : true,
+    "kitten_stays_awake_at_599_seconds" : true,
+    "kitten_synthetic_drag_keeps_drop_ground_offset" : true,
+    "kitten_synthetic_drag_selects_lift" : true,
+    "kitten_synthetic_release_restores_idle" : true,
+    "kitten_transition_finishes" : true,
+    "kitten_transparent_corner_passes_through" : true,
+    "kitten_wake_clip_ignores_another_click" : true,
+    "kitten_wake_returns_without_queued_pat" : true,
+    "kitten_water_daily_score" : true,
+    "kitten_water_decodes" : true,
+    "kitten_water_does_not_relock_after_decay" : true,
+    "kitten_water_ignores_old_end" : true,
+    "kitten_water_starts" : true,
+    "next_nap_begins_after_full_600_seconds" : true,
+    "nonactivating_pet_window" : true,
+    "nonhead_click_starts_only_wake" : true,
+    "paused_single_action_does_not_complete" : true,
+    "paused_single_action_time_is_stable" : true,
+    "response_bubble_expires" : true,
+    "response_bubble_is_available" : true,
+    "ring_feed_commits_adult_gift_and_single_action" : true,
+    "ring_feed_grows_adult_and_selects_adult_clip" : true,
+    "ring_feed_queues_one_event_with_committed_delta" : true,
+    "snapshot_affinity-controls.png_written" : true,
+    "snapshot_affinity-gain.png_written" : true,
+    "suspended_and_hidden_time_never_triggers_nap" : true,
+    "temporary_keychain_identity_entries_removed" : true,
+    "temporary_save_removed" : true,
+    "test_window_invisible_from_creation" : true,
+    "threshold_head_pat_commits_growth" : true,
+    "threshold_head_pat_is_accepted" : true,
+    "threshold_head_pat_plays_new_stage" : true,
+    "threshold_head_pat_preserves_committed_score" : true,
+    "threshold_head_pat_returns_after_real_end" : true,
+    "threshold_head_pat_shows_real_gain" : true,
+    "unlocked_kitten_affection_uses_kitten_nuzzle" : true,
+    "wake_starts_fresh_600_second_quiet_period" : true,
+    "youth_affection_daily_score" : true,
+    "youth_affection_decodes" : true,
+    "youth_affection_does_not_relock_after_decay" : true,
+    "youth_affection_ignores_old_end" : true,
+    "youth_affection_starts" : true,
+    "youth_care_totals_preserve_historical_unlocks" : true,
+    "youth_cursor_play_is_available" : true,
+    "youth_cursor_play_uses_walking_footage" : true,
+    "youth_cursor_shares_ball_daily_point_limit" : true,
+    "youth_drag_does_not_award_points" : true,
+    "youth_entering_drag_neither_lifts_nor_moves" : true,
+    "youth_entering_drag_release_and_transparent_click_do_not_wake" : true,
+    "youth_entering_suppresses_hover_and_affinity_card" : true,
+    "youth_feed_daily_score" : true,
+    "youth_feed_decodes" : true,
+    "youth_feed_does_not_relock_after_decay" : true,
+    "youth_feed_ignores_old_end" : true,
+    "youth_feed_starts" : true,
+    "youth_head_pat_awards_one_real_point" : true,
+    "youth_head_pat_delta_is_visible" : true,
+    "youth_head_pat_exposes_affinity_card" : true,
+    "youth_head_pat_is_accepted" : true,
+    "youth_head_pat_preserves_ground_anchor" : true,
+    "youth_head_pat_requests_transition" : true,
+    "youth_head_pat_return_preserves_ground_anchor" : true,
+    "youth_head_pat_returns_after_real_end" : true,
+    "youth_head_pat_score_is_durable" : true,
+    "youth_head_pat_updates_daily_count" : true,
+    "youth_head_pat_uses_stage_footage" : true,
+    "youth_held_lift_uses_stage_footage" : true,
+    "youth_hover_does_not_block_600_second_nap" : true,
+    "youth_idle_uses_current_appearance" : true,
+    "youth_lift_stays_in_configured_interval" : true,
+    "youth_manual_sleep_request_is_unavailable" : true,
+    "youth_moved_neck_reaches_cursor" : true,
+    "youth_nap_still_asleep_before_300s" : true,
+    "youth_natural_wake_at_300s" : true,
+    "youth_neck_anchor_follows_cursor_delta" : true,
+    "youth_nonhead_touch_resets_quiet_deadline_without_points" : true,
+    "youth_opaque_body_is_hittable" : true,
+    "youth_play_daily_score" : true,
+    "youth_play_decodes" : true,
+    "youth_play_does_not_relock_after_decay" : true,
+    "youth_play_ignores_old_end" : true,
+    "youth_play_starts" : true,
+    "youth_release_keeps_translated_ground_anchor" : true,
+    "youth_release_requests_transition" : true,
+    "youth_release_returns_to_idle" : true,
+    "youth_sleep_blocks_care_actions" : true,
+    "youth_sleep_loop_excludes_enter_and_exit" : true,
+    "youth_sleep_reaches_real_loop" : true,
+    "youth_sleeping_drag_neither_lifts_nor_moves" : true,
+    "youth_sleeping_drag_release_and_transparent_click_do_not_wake" : true,
+    "youth_sleeping_suppresses_hover_and_affinity_card" : true,
+    "youth_stable_lift_interval_loops" : true,
+    "youth_stable_neck_reaches_cursor" : true,
+    "youth_stays_awake_at_599_seconds" : true,
+    "youth_synthetic_drag_keeps_drop_ground_offset" : true,
+    "youth_synthetic_drag_selects_lift" : true,
+    "youth_synthetic_release_restores_idle" : true,
+    "youth_transition_finishes" : true,
+    "youth_transparent_corner_passes_through" : true,
+    "youth_wake_clip_ignores_another_click" : true,
+    "youth_wake_returns_without_queued_pat" : true,
+    "youth_water_daily_score" : true,
+    "youth_water_decodes" : true,
+    "youth_water_does_not_relock_after_decay" : true,
+    "youth_water_ignores_old_end" : true,
+    "youth_water_starts" : true
+  },
+  "duration_seconds" : 97.882987976074219,
+  "events" : [
+    {
+      "elapsed_seconds" : 0.48023796081542969,
+      "phase" : "idle",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 1.20169997215271,
+      "phase" : "hoverEntering",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 2.0948189496994019,
+      "phase" : "hoverLeaving",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 2.153580904006958,
+      "phase" : "idle",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 2.7306389808654785,
+      "phase" : "petPlaying",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 8.2883509397506714,
+      "phase" : "petPaused",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 9.1337859630584717,
+      "phase" : "petHidden",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 14.005245923995972,
+      "phase" : "petResumed",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 15.085524916648865,
+      "phase" : "liftPlaying",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 15.405048012733459,
+      "phase" : "released",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 15.694507956504822,
+      "phase" : "ordinary",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 16.004445910453796,
+      "phase" : "ordinary",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 16.295310974121094,
+      "phase" : "ordinary",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 16.596928000450134,
+      "phase" : "ordinary",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 17.133156895637512,
+      "phase" : "chase",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 17.412951946258545,
+      "phase" : "quietReady",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 17.630023002624512,
+      "phase" : "entering",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 23.586526989936829,
+      "phase" : "sleeping",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 32.929008007049561,
+      "phase" : "waking",
+      "stage" : "kitten"
+    },
+    {
+      "elapsed_seconds" : 33.007521986961365,
+      "phase" : "finishedStage",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 33.248425006866455,
+      "phase" : "idle",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 38.702555894851685,
+      "phase" : "petPlaying",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 39.783550977706909,
+      "phase" : "liftPlaying",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 40.149696946144104,
+      "phase" : "released",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 40.448655009269714,
+      "phase" : "ordinary",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 40.749218940734863,
+      "phase" : "ordinary",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 41.049374938011169,
+      "phase" : "ordinary",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 41.351248979568481,
+      "phase" : "ordinary",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 41.889557957649231,
+      "phase" : "chase",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 42.152406930923462,
+      "phase" : "quietReady",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 42.380620956420898,
+      "phase" : "entering",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 48.330370903015137,
+      "phase" : "sleeping",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 48.400137901306152,
+      "phase" : "resumedNap",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 57.679034948348999,
+      "phase" : "waking",
+      "stage" : "youth"
+    },
+    {
+      "elapsed_seconds" : 57.750193953514099,
+      "phase" : "finishedStage",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 58.004624962806702,
+      "phase" : "idle",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 63.452690958976746,
+      "phase" : "petPlaying",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 64.533558964729309,
+      "phase" : "liftPlaying",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 64.895498991012573,
+      "phase" : "released",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 65.199579000473022,
+      "phase" : "ordinary",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 65.49749493598938,
+      "phase" : "ordinary",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 65.796970963478088,
+      "phase" : "ordinary",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 66.096728920936584,
+      "phase" : "ordinary",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 66.640514969825745,
+      "phase" : "chase",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 66.898644924163818,
+      "phase" : "quietReady",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 67.129846930503845,
+      "phase" : "entering",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 73.083248972892761,
+      "phase" : "sleeping",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 73.143677949905396,
+      "phase" : "resumedNap",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 82.493811011314392,
+      "phase" : "waking",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 82.740830898284912,
+      "phase" : "repeatEntering",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 92.029085993766785,
+      "phase" : "repeatWaking",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 92.140378952026367,
+      "phase" : "finishedStage",
+      "stage" : "adult"
+    },
+    {
+      "elapsed_seconds" : 92.402612924575806,
+      "phase" : "growthReady",
+      "stage" : "adult"
+    }
+  ],
+  "final_phase" : "growthPlaying",
+  "final_stage" : "adult",
+  "geometry_diagnostics" : [
+    {
+      "actual" : [
+        863.48900000000003,
+        532.84100000000001
+      ],
+      "check" : "kitten_head_pat_preserves_ground_anchor",
+      "delta" : [
+        -0.17863794999993843,
+        0.20543155999996543
+      ],
+      "expected" : [
+        863.66763794999997,
+        532.63556844000004
+      ],
+      "frame" : [
+        785,
+        518,
+        171,
+        128
+      ],
+      "phase" : "idle",
+      "screens" : [
+        [
+          0,
+          77,
+          1728,
+          1007
+        ]
+      ],
+      "shot" : "S05",
+      "source_foot" : [
+        513,
+        737
+      ],
+      "source_scale" : 0.153,
+      "stage" : "kitten"
+    },
+    {
+      "actual" : [
+        863.66763794999997,
+        532.63556844000004
+      ],
+      "check" : "kitten_head_pat_return_preserves_ground_anchor",
+      "delta" : [
+        0,
+        0
+      ],
+      "expected" : [
+        863.66763794999997,
+        532.63556844000004
+      ],
+      "frame" : [
+        786,
+        522,
+        156,
+        117
+      ],
+      "phase" : "petResumed",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S03",
+      "source_foot" : [
+        555,
+        758
+      ],
+      "source_scale" : 0.13994169000000001,
+      "stage" : "kitten"
+    },
+    {
+      "actual" : [
+        883.66763794999997,
+        532.63556844000004
+      ],
+      "check" : "kitten_synthetic_drag_keeps_drop_ground_offset",
+      "delta" : [
+        0,
+        0
+      ],
+      "expected" : [
+        883.66763794999997,
+        532.63556844000004
+      ],
+      "frame" : [
+        806,
+        522,
+        156,
+        117
+      ],
+      "phase" : "petResumed",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S03",
+      "source_foot" : [
+        555,
+        758
+      ],
+      "source_scale" : 0.13994169000000001,
+      "stage" : "kitten"
+    },
+    {
+      "actual" : [
+        884.13200000000006,
+        580.39999999999998
+      ],
+      "check" : "kitten_stable_neck_reaches_cursor",
+      "delta" : [
+        0.13200000000006185,
+        -0.10000000000002274
+      ],
+      "expected" : [
+        884,
+        580.5
+      ],
+      "frame" : [
+        752,
+        411,
+        270,
+        202
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S06",
+      "source_foot" : [
+        543,
+        660
+      ],
+      "source_scale" : 0.24199999999999999,
+      "stage" : "kitten"
+    },
+    {
+      "actual" : [
+        908.13200000000006,
+        580.39999999999998
+      ],
+      "check" : "kitten_moved_neck_reaches_cursor",
+      "delta" : [
+        0.13200000000006185,
+        -0.10000000000002274
+      ],
+      "expected" : [
+        908,
+        580.5
+      ],
+      "frame" : [
+        776,
+        411,
+        270,
+        202
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S06",
+      "source_foot" : [
+        543,
+        660
+      ],
+      "source_scale" : 0.24199999999999999,
+      "stage" : "kitten"
+    },
+    {
+      "actual" : [
+        906.66763794999997,
+        495.63556843999999
+      ],
+      "check" : "kitten_release_keeps_translated_ground_anchor",
+      "delta" : [
+        0,
+        -5.6843418860808015e-14
+      ],
+      "expected" : [
+        906.66763794999997,
+        495.63556844000004
+      ],
+      "frame" : [
+        829,
+        485,
+        156,
+        117
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S03",
+      "source_foot" : [
+        555,
+        758
+      ],
+      "source_scale" : 0.13994169000000001,
+      "stage" : "kitten"
+    },
+    {
+      "actual" : [
+        862.59159999999997,
+        517.73209999999995
+      ],
+      "check" : "youth_head_pat_preserves_ground_anchor",
+      "delta" : [
+        -0.45242450000000645,
+        -0.40940933000001678
+      ],
+      "expected" : [
+        863.04402449999998,
+        518.14150932999996
+      ],
+      "frame" : [
+        760,
+        507,
+        203,
+        152
+      ],
+      "phase" : "idle",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S13",
+      "source_foot" : [
+        564,
+        775
+      ],
+      "source_scale" : 0.18190000000000001,
+      "stage" : "youth"
+    },
+    {
+      "actual" : [
+        863.04402449999998,
+        518.14150932999996
+      ],
+      "check" : "youth_head_pat_return_preserves_ground_anchor",
+      "delta" : [
+        0,
+        0
+      ],
+      "expected" : [
+        863.04402449999998,
+        518.14150932999996
+      ],
+      "frame" : [
+        761,
+        502,
+        207,
+        155
+      ],
+      "phase" : "petPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S11",
+      "source_foot" : [
+        550,
+        747
+      ],
+      "source_scale" : 0.18553459,
+      "stage" : "youth"
+    },
+    {
+      "actual" : [
+        883.04402449999998,
+        518.14150932999996
+      ],
+      "check" : "youth_synthetic_drag_keeps_drop_ground_offset",
+      "delta" : [
+        0,
+        0
+      ],
+      "expected" : [
+        883.04402449999998,
+        518.14150932999996
+      ],
+      "frame" : [
+        781,
+        502,
+        207,
+        155
+      ],
+      "phase" : "petPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S11",
+      "source_foot" : [
+        550,
+        747
+      ],
+      "source_scale" : 0.18553459,
+      "stage" : "youth"
+    },
+    {
+      "actual" : [
+        884.38199999999995,
+        579.44599999999991
+      ],
+      "check" : "youth_stable_neck_reaches_cursor",
+      "delta" : [
+        -0.11800000000005184,
+        -0.054000000000087311
+      ],
+      "expected" : [
+        884.5,
+        579.5
+      ],
+      "frame" : [
+        729,
+        353,
+        314,
+        236
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S14",
+      "source_foot" : [
+        552,
+        711
+      ],
+      "source_scale" : 0.28199999999999997,
+      "stage" : "youth"
+    },
+    {
+      "actual" : [
+        908.38199999999995,
+        579.44599999999991
+      ],
+      "check" : "youth_moved_neck_reaches_cursor",
+      "delta" : [
+        -0.11800000000005184,
+        -0.054000000000087311
+      ],
+      "expected" : [
+        908.5,
+        579.5
+      ],
+      "frame" : [
+        753,
+        353,
+        314,
+        236
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S14",
+      "source_foot" : [
+        552,
+        711
+      ],
+      "source_scale" : 0.28199999999999997,
+      "stage" : "youth"
+    },
+    {
+      "actual" : [
+        907.04402449999998,
+        472.14150933000002
+      ],
+      "check" : "youth_release_keeps_translated_ground_anchor",
+      "delta" : [
+        0,
+        5.6843418860808015e-14
+      ],
+      "expected" : [
+        907.04402449999998,
+        472.14150932999996
+      ],
+      "frame" : [
+        805,
+        456,
+        207,
+        155
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S11",
+      "source_foot" : [
+        550,
+        747
+      ],
+      "source_scale" : 0.18553459,
+      "stage" : "youth"
+    },
+    {
+      "actual" : [
+        856.42600000000004,
+        503.24099999999999
+      ],
+      "check" : "adult_head_pat_preserves_ground_anchor",
+      "delta" : [
+        0.46901000000002568,
+        -0.35039800000004107
+      ],
+      "expected" : [
+        855.95699000000002,
+        503.59139800000003
+      ],
+      "frame" : [
+        749,
+        493,
+        233,
+        175
+      ],
+      "phase" : "idle",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S22",
+      "source_foot" : [
+        514,
+        785
+      ],
+      "source_scale" : 0.20899999999999999,
+      "stage" : "adult"
+    },
+    {
+      "actual" : [
+        855.95699000000002,
+        503.59139800000003
+      ],
+      "check" : "adult_head_pat_return_preserves_ground_anchor",
+      "delta" : [
+        0,
+        0
+      ],
+      "expected" : [
+        855.95699000000002,
+        503.59139800000003
+      ],
+      "frame" : [
+        728,
+        478,
+        272,
+        204
+      ],
+      "phase" : "petPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S20",
+      "source_foot" : [
+        525,
+        729
+      ],
+      "source_scale" : 0.24372759999999999,
+      "stage" : "adult"
+    },
+    {
+      "actual" : [
+        875.95699000000002,
+        503.59139800000003
+      ],
+      "check" : "adult_synthetic_drag_keeps_drop_ground_offset",
+      "delta" : [
+        0,
+        0
+      ],
+      "expected" : [
+        875.95699000000002,
+        503.59139800000003
+      ],
+      "frame" : [
+        748,
+        478,
+        272,
+        204
+      ],
+      "phase" : "petPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S20",
+      "source_foot" : [
+        525,
+        729
+      ],
+      "source_scale" : 0.24372759999999999,
+      "stage" : "adult"
+    },
+    {
+      "actual" : [
+        884.40800000000002,
+        579.774
+      ],
+      "check" : "adult_stable_neck_reaches_cursor",
+      "delta" : [
+        0.40800000000001546,
+        -0.22599999999999909
+      ],
+      "expected" : [
+        884,
+        580
+      ],
+      "frame" : [
+        689,
+        321,
+        394,
+        296
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S23",
+      "source_foot" : [
+        559,
+        690
+      ],
+      "source_scale" : 0.35399999999999998,
+      "stage" : "adult"
+    },
+    {
+      "actual" : [
+        908.40800000000002,
+        579.774
+      ],
+      "check" : "adult_moved_neck_reaches_cursor",
+      "delta" : [
+        0.40800000000001546,
+        -0.22599999999999909
+      ],
+      "expected" : [
+        908,
+        580
+      ],
+      "frame" : [
+        713,
+        321,
+        394,
+        296
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S23",
+      "source_foot" : [
+        559,
+        690
+      ],
+      "source_scale" : 0.35399999999999998,
+      "stage" : "adult"
+    },
+    {
+      "actual" : [
+        904.95699000000002,
+        458.59139800000003
+      ],
+      "check" : "adult_release_keeps_translated_ground_anchor",
+      "delta" : [
+        -1.1368683772161603e-13,
+        0
+      ],
+      "expected" : [
+        904.95699000000013,
+        458.59139800000003
+      ],
+      "frame" : [
+        777,
+        433,
+        272,
+        204
+      ],
+      "phase" : "liftPlaying",
+      "screens" : [
+        [
+          0,
+          75,
+          1728,
+          1009
+        ]
+      ],
+      "shot" : "S20",
+      "source_foot" : [
+        525,
+        729
+      ],
+      "source_scale" : 0.24372759999999999,
+      "stage" : "adult"
+    }
+  ],
+  "interaction_hook_count" : 19,
+  "passed" : true,
+  "scope" : "T15 and T16 native AVPlayer clips, growth transitions, ring controls, in-process gestures, daily care quotas, the adult grant and its message. Injected monotonic time exercises the 600-second quiet deadline and 300\/480-second naps. The three appearances play real entry, sleep and exit video segments. Non-head alpha hits, drag rejection and wake clicks run through the native event handlers. Invisible windows, isolated temporary saves."
+}

@@ -1,0 +1,81 @@
+{
+  "app_active" : true,
+  "dragging" : false,
+  "events" : [
+    {
+      "action" : "launch",
+      "hidden" : false,
+      "paused" : false,
+      "pinned" : false,
+      "time" : 1796244906.4976311
+    },
+    {
+      "action" : "toggle_pin",
+      "hidden" : false,
+      "paused" : false,
+      "pinned" : true,
+      "time" : 1796244931.6243501
+    },
+    {
+      "action" : "toggle_pin",
+      "hidden" : false,
+      "paused" : false,
+      "pinned" : false,
+      "time" : 1796245013.019902
+    },
+    {
+      "action" : "quit",
+      "hidden" : false,
+      "paused" : false,
+      "pinned" : false,
+      "time" : 1796245092.0612969
+    }
+  ],
+  "frame" : [
+    786,
+    99,
+    156,
+    117
+  ],
+  "frontmost_bundle" : "com.apple.finder",
+  "hidden" : false,
+  "ignores_mouse" : true,
+  "is_key" : false,
+  "level" : -2147483602,
+  "loops" : 36,
+  "occlusion_visible" : true,
+  "on_active_space" : true,
+  "on_screen_window_order" : [
+    11,
+    3482,
+    3297,
+    1137,
+    3050,
+    3475,
+    3098,
+    3476,
+    3366,
+    47,
+    46,
+    45,
+    12,
+    3451,
+    3450,
+    22,
+    15,
+    27
+  ],
+  "paused" : false,
+  "pinned" : false,
+  "screens" : [
+    [
+      0,
+      0,
+      1728,
+      1117
+    ]
+  ],
+  "timestamp" : 1796245092.0664501,
+  "visible" : true,
+  "window_number" : 3450
+}
