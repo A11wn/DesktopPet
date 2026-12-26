@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "coordinate_origin": "top-left",
+  "purpose": "Preview placement; no final acceptance claim.",
+  "shots": [
+    {
+      "shot": "S01",
+      "input_sha256": "a1c753db5420f2bffe784c0eae1b302e19ba35c7801a2a3967121c515b252d62",
+      "source_foot_px": [
+        568,
+        753
+      ],
+      "source_scale_to_points": 0.24115755627009647,
+      "geometry_status": "provisional",
+      "manual_note": "闭门首帧alpha>32边界高度622px映射到约150pt；取箱体底部参考点，仅作静态对齐参考。"
+    },
+    {
+      "shot": "S02",
+      "input_sha256": "196a410a3c80216cbed7d6670db89c49d948782ad87eca2d349ffc6039dd9c52",
+      "source_foot_px": [
+        542,
+        722
+      ],
+      "source_scale_to_points": 0.24630541871921183,
+      "geometry_status": "provisional",
+      "manual_note": "闭门首帧alpha>32边界高度609px映射到约150pt；开门出猫全过程及S02→S03接续尚待对齐。"
+    },
+    {
+      "shot": "S03",
+      "input_sha256": "ad4c7ef2d3bf17a16e52664fe2b5eb1bcbc0036ceffb0dfdb7e374c0bd8ef0cb",
+      "source_foot_px": [
+        555,
+        742
+      ],
+      "source_scale_to_points": 0.13994169,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S04",
+      "input_sha256": "088c4ae30dae81f97d3451cb9f025d5e6bba1972a5d9fcd2a5d39bc58c3304f1",
+      "source_foot_px": [
+        710,
+        634
+      ],
+      "source_scale_to_points": 0.19009901,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S05",
+      "input_sha256": "5ef4358c6253ba897e90187756f11a13927580f2c1aa66c904bfadbd85d0a7a2",
+      "source_foot_px": [
+        513,
+        729
+      ],
+      "source_scale_to_points": 0.160535115,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S06",
+      "input_sha256": "dfe97bb52c9f67337f13e3a8dd8804b1a9481f69d60eb08f6b0065e6c7bda4a5",
+      "source_foot_px": [
+        543,
+        731
+      ],
+      "source_scale_to_points": 0.25876011,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S07",
+      "input_sha256": "52956a48cd7c1a363422ead0783b47a14813a1337531144ab13b2ab34d575774",
+      "source_foot_px": [
+        488,
+        527
+      ],
+      "source_scale_to_points": 0.157894735,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S08",
+      "input_sha256": "5b94b16824f73d1a638fa5d7fd968eefa653ce265434382ab560ecb789492188",
+      "source_foot_px": [
+        720,
+        669
+      ],
+      "source_scale_to_points": 0.13994169,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S09",
+      "input_sha256": "cc501a2b2819ec9e27cf90a3e0102a85f3e3b57c7df617469899deda202bb6cb",
+      "source_foot_px": [
+        545,
+        815
+      ],
+      "source_scale_to_points": 0.18972332015810275,
+      "geometry_status": "provisional",
+      "manual_note": "新版末帧坐姿耳尖约309px、脚底约815px，按506px对应幼年96pt临时标定；窝体随视频原位置移动，不代表已处理道具退场。"
+    },
+    {
+      "shot": "S10",
+      "input_sha256": "471f0fef84d029df8398942d9ce0d7021e15889e0408ac5a373a834e41ec5ca6",
+      "source_foot_px": [
+        615,
+        571
+      ],
+      "source_scale_to_points": 0.220689655,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S11",
+      "input_sha256": "f1825877871af017afa63c584641ed33a8edff59dc526505f73a90fd12b6d0ae",
+      "source_foot_px": [
+        550,
+        734
+      ],
+      "source_scale_to_points": 0.18553459,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S12",
+      "input_sha256": "b2ee039521aef79ac236af0e750c537207a43f7aaa143d4fc777fd4e1fa5d3d7",
+      "source_foot_px": [
+        664,
+        658
+      ],
+      "source_scale_to_points": 0.184375,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S13",
+      "input_sha256": "3cf3648782ffad382f27d491947e74e97061976e80969e9153bdd55599abea47",
+      "source_foot_px": [
+        564,
+        758
+      ],
+      "source_scale_to_points": 0.18153846,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S14",
+      "input_sha256": "f6ee11d2554a882ba4ca91805aedb1e06ff24a2d6b96b12cb37a109948cfdad6",
+      "source_foot_px": [
+        550,
+        758
+      ],
+      "source_scale_to_points": 0.275058275,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S15",
+      "input_sha256": "79f789ac14cd9197230ccded6c29e424b482ba409b386ecdabb0872e67569877",
+      "source_foot_px": [
+        414,
+        612
+      ],
+      "source_scale_to_points": 0.197986575,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S16",
+      "input_sha256": "9259f71ba16f4095c9ac47ce0b228cb864eb5131a52475174d3fb1fbe597f6f6",
+      "source_foot_px": [
+        733,
+        580
+      ],
+      "source_scale_to_points": 0.174814815,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S17",
+      "input_sha256": "c442980a5c821dce22f019565b2f4010ae67f2275a5c7802c86980c6079bb2a2",
+      "source_foot_px": [
+        650,
+        716
+      ],
+      "source_scale_to_points": 0.22348484848484848,
+      "geometry_status": "provisional",
+      "manual_note": "新版1280×720末帧坐姿耳尖约188px、脚底约716px，按528px对应尴尬期118pt临时标定；尾毛/脚底下边安全留白很窄。"
+    },
+    {
+      "shot": "S18",
+      "input_sha256": "69fa12aca68dbaaaadd99103ebfe6d3f5b14b36b49d15dbe3a9ef4dd72f54018",
+      "source_foot_px": [
+        663,
+        636
+      ],
+      "source_scale_to_points": 0.20884956,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S19",
+      "input_sha256": "556474cffe094639ad89b26b500c99559549f0a83ada4918d794a9d21953d7d4",
+      "source_foot_px": [
+        572,
+        739
+      ],
+      "source_scale_to_points": 0.197986575,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S20",
+      "input_sha256": "d04058a0fef5364aebf5885678defd84a0d85ba4c0f99215d4bd20b580ee8cd6",
+      "source_foot_px": [
+        525,
+        721
+      ],
+      "source_scale_to_points": 0.2437276,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S21",
+      "input_sha256": "5f5eea3973ff6bd17db28c6a95806fe19ded1d0d499d7298251b5da4c9d377dd",
+      "source_foot_px": [
+        839,
+        699
+      ],
+      "source_scale_to_points": 0.21656051,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S22",
+      "input_sha256": "9986f4b263a5961321872d82a3a378011d7456f849fbcda068e1bd76e11cbe1e",
+      "source_foot_px": [
+        514,
+        770
+      ],
+      "source_scale_to_points": 0.210852715,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S23",
+      "input_sha256": "39582a93f1a325978e46b43bff4be4b8b6303aef726cf7832a0d547a44d76bee",
+      "source_foot_px": [
+        559,
+        786
+      ],
+      "source_scale_to_points": 0.344303795,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S24",
+      "input_sha256": "8acb6ccb342a63b491b8702ab598169c7bf956701735fa2dc4046b4a8a5cefc4",
+      "source_foot_px": [
+        590,
+        789
+      ],
+      "source_scale_to_points": 0.2,
+      "geometry_status": "provisional",
+      "manual_note": "新版吃粮以碗底约789px定位地面，0.20pt/px作成年俯身姿的临时预览比例；须与S20待机头部大小和接点继续核对。"
+    },
+    {
+      "shot": "S25",
+      "input_sha256": "5ba2fe74c42a50c224cfbe09627d028cd53d296c4db59c665b891370d73adaf4",
+      "source_foot_px": [
+        598,
+        807
+      ],
+      "source_scale_to_points": 0.19,
+      "geometry_status": "provisional",
+      "manual_note": "新版喝水以碗底约807px定位地面，0.19pt/px作成年俯身姿的临时预览比例；须与S20待机头部大小和接点继续核对。"
+    },
+    {
+      "shot": "S26",
+      "input_sha256": "99ad2b34bcfdde89e38571c8700073f7b47221d5cce0721737681840233bb6d6",
+      "source_foot_px": [
+        730,
+        808
+      ],
+      "source_scale_to_points": 0.24817518248175183,
+      "geometry_status": "provisional",
+      "manual_note": "新版末帧坐姿耳尖约260px、前爪脚底约808px，按548px对应成年136pt临时标定；首帧尾巴下缘碰到源画布底边，缩放无法恢复画外内容。"
+    },
+    {
+      "shot": "S27",
+      "input_sha256": "32f6b39fe427de3f52644a5f3246122c8ebc202565c02e4d4f718111ed132247",
+      "source_foot_px": [
+        542,
+        682
+      ],
+      "source_scale_to_points": 0.21935484,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    },
+    {
+      "shot": "S28",
+      "input_sha256": "708ba0e66f5eb0ad4b2f935f395d78b8e17e5fc2913f80e0d4ea63089c37e0eb",
+      "source_foot_px": [
+        592,
+        727
+      ],
+      "source_scale_to_points": 0.26204239,
+      "geometry_status": "reference",
+      "manual_note": "沿用未改原片的旧T10脚点与缩放，仅作临时参考；完整动作接续与尺寸终验尚未完成。"
+    }
+  ],
+  "acceptance_status": "All placements are provisional or historical reference; action-transition acceptance is pending."
+}

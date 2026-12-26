@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mov binary
+*.mp4 binary
+*.webp binary
+*.png binary
+*.icns binary
+*.dsstore binary
